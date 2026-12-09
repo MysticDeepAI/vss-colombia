@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Revisión de frases</title>
+<style>
+  :root { --ink:#1b2430; --soft:#4a5565; --line:#cfd6de; --bg:#f4f6f8; --card:#fff; --acc:#0b5cad; --accbg:#e3effb; --ok:#17703f; --bad:#b42318; --mark:#ffe08a; }
+  * { box-sizing: border-box; }
+  html { font-size: 20px; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; line-height:1.45; }
+  main { max-width: 640px; margin: 0 auto; padding: 12px 14px 90px; }
+  h1 { font-size: 1.4rem; margin: 8px 0 10px; }
+  h2 { font-size: 1.2rem; margin: 0 0 10px; }
+  p { margin: 0 0 12px; }
+  .soft { color: var(--soft); font-size: .85rem; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px; margin: 12px 0; }
+  .top { display:flex; align-items:center; justify-content:space-between; gap:10px; }
+  .top .soft { font-size: .9rem; }
+  .size { min-height: 40px; padding: 4px 12px; font-size: .8rem; background:#fff; color: var(--acc); border-width: 2px; }
+  .bar { height: 10px; background: #dde2e8; border-radius: 99px; overflow: hidden; margin: 6px 0 4px; }
+  .bar > i { display:block; height:100%; background: var(--acc); }
+  .expr { font-size: 1.9rem; font-weight: 700; text-align: center; padding: 26px 8px; background: var(--accbg); border-radius: 12px; margin: 6px 0 16px; word-break: break-word; }
+  .phrase { font-size: 1.05rem; padding: 14px 16px; border-left: 5px solid var(--acc); background: #f8fafc; border-radius: 6px; margin: 6px 0 14px; }
+  mark { background: var(--mark); padding: 0 3px; border-radius: 3px; font-weight: 700; }
+  fieldset { border: 0; padding: 0; margin: 14px 0 4px; }
+  legend { font-weight: 700; padding: 0; margin-bottom: 10px; }
+  .opts { display: grid; gap: 10px; }
+  .opt { display:flex; align-items:center; gap:14px; border: 2px solid var(--line); border-radius: 12px; padding: 14px 16px; min-height: 58px; cursor: pointer; background:#fff; }
+  .opt input { width: 24px; height: 24px; flex: none; accent-color: var(--acc); }
+  .opt:has(input:checked) { border-color: var(--acc); background: var(--accbg); font-weight: 600; }
+  input[type=text], select, textarea { width:100%; font: inherit; padding: 13px; border: 2px solid var(--line); border-radius: 12px; background:#fff; color: var(--ink); }
+  textarea { min-height: 110px; resize: vertical; }
+  label.f { display:block; font-weight:700; margin: 16px 0 6px; }
+  details { margin-top: 14px; border-top: 1px solid var(--line); padding-top: 10px; }
+  summary { cursor: pointer; color: var(--acc); font-weight: 600; min-height: 36px; }
+  button { font: inherit; font-weight: 700; min-height: 58px; padding: 12px 20px; border-radius: 12px; border: 2px solid var(--acc); background: var(--acc); color:#fff; cursor:pointer; }
+  button.sec { background:#fff; color: var(--acc); }
+  .row { display:flex; gap:10px; margin-top: 18px; }
+  .row > button { flex: 1; }
+  .row > button.sec { flex: 0 0 34%; }
+  .err { color: var(--bad); font-weight: 700; margin-top: 10px; min-height: 1.3em; }
+  .status { position: fixed; left:0; right:0; bottom:0; background:#fff; border-top:1px solid var(--line); padding:8px 14px; font-size:.8rem; color:var(--soft); display:flex; justify-content:space-between; gap:10px; min-height: 36px; }
+  .status b.ok { color: var(--ok); } .status b.warn { color: var(--bad); }
+  textarea.out { font-family: ui-monospace, Menlo, monospace; font-size: .7rem; min-height: 160px; }
+  .hide { display:none; }
+</style>
+</head>
+<body>
+<main id="app"></main>
+<div class="status" id="status"></div>
+
+<script>
+"use strict";
+const PAIRS = /*PAIRS_JSON*/[];
+const CFG = /*CONFIG_JSON*/{};
+const COLS = /*COLS_JSON*/[];
+
+const COUNTRY_ORDER = ["México", "Argentina", "Colombia"];
+const COUNTRIES = COUNTRY_ORDER.filter(c => PAIRS.some(p => p.country === c));
+const AGES = ["18 a 29", "30 a 49", "50 a 64", "65 o más", "Prefiero no decir"];
+const PICKS = [["México", "México"], ["Argentina", "Argentina"], ["Colombia", "Colombia"], ["otro", "Otro país"], ["varios", "En varios países por igual"], ["no_conoce", "No la conozco"]];
+const NAT = [["natural", "✓  Sí, suena natural"], ["rara", "~  Suena un poco raro"], ["no", "✗  Así no se dice"]];
+const STEPS = ["blind", "natA", "natB", "comment"];
+const KEY = "revnat:" + (CFG.batch || "x");
+let storageOK = true;
+
+/* ---------- utilidades ---------- */
+const $ = (s, r) => (r || document).querySelector(s);
+const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const uuid = () => (window.crypto && crypto.randomUUID) ? crypto.randomUUID() : "id-" + Date.now().toString(36) + Math.random().toString(36).slice(2, 10);
+function hl(text, span) { const i = text.indexOf(span); return i < 0 ? esc(text) : esc(text.slice(0, i)) + "<mark>" + esc(span) + "</mark>" + esc(text.slice(i + span.length)); }
+function hash32(s) { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; }
+function rng(seed) { return () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+function shuffled(arr, seed) { const a = arr.slice(), r = rng(seed); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+
+/* ---------- estado ---------- */
+let S = loadState() || { reviewer: null, order: [], rows: [], sent: {}, big: false };
+let cur = null;       // tarjeta en curso: { pair, t0, shown_first, a }
+let step = 0;         // índice en STEPS
+let sending = false, lastErr = "";
+
+function loadState() { try { const s = JSON.parse(localStorage.getItem(KEY) || "null"); return s && s.rows ? s : null; } catch (e) { storageOK = false; return null; } }
+function saveState() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { storageOK = false; } }
+function applySize() { document.documentElement.style.fontSize = S.big ? "25px" : "20px"; }
+
+/* ---------- envío ---------- */
+function sendRows(rows) {
+  return new Promise((ok, fail) => {
+    if (window.google && google.script && google.script.run) {
+      google.script.run.withSuccessHandler(r => (r && r.ok) ? ok(r) : fail(new Error("respuesta inválida"))).withFailureHandler(fail).saveRows(JSON.stringify(rows));
+    } else if (CFG.endpoint) {
+      fetch(CFG.endpoint, { method: "POST", body: JSON.stringify({ rows }), redirect: "follow" })
+        .then(r => r.json()).then(r => r && r.ok ? ok(r) : fail(new Error("respuesta inválida"))).catch(fail);
+    } else { fail(new Error("sin destino configurado")); }
+  });
+}
+function pending() { return S.rows.filter(r => !S.sent[r.response_id]); }
+async function flush() {
+  if (sending) return;
+  sending = true; lastErr = ""; renderStatus();
+  try {
+    let p;
+    while ((p = pending()).length) {
+      const chunk = p.slice(0, 10);
+      await sendRows(chunk);
+      chunk.forEach(r => S.sent[r.response_id] = true);
+      saveState();
+    }
+  } catch (e) { lastErr = String((e && e.message) || e); }
+  sending = false; renderStatus(); updateEnd();
+}
+
+/* ---------- CSV de respaldo ---------- */
+function csvText() {
+  const q = v => '"' + String(v == null ? "" : v).replace(/"/g, '""') + '"';
+  return [COLS.map(q).join(",")].concat(S.rows.map(r => COLS.map(c => q(r[c])).join(","))).join("\n");
+}
+function downloadCsv() {
+  try {
+    const blob = new Blob(["﻿" + csvText()], { type: "text/csv;charset=utf-8" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob); a.download = "respuestas_" + (S.reviewer ? S.reviewer.id : "revisor") + ".csv";
+    document.body.appendChild(a); a.click(); a.remove();
+  } catch (e) { /* queda la caja de texto */ }
+}
+function showCsvBox() { const b = $("#csvbox"); if (!b) return; b.classList.remove("hide"); const t = $("textarea", b); t.value = csvText(); t.focus(); t.select(); }
+
+/* ---------- piezas de interfaz ---------- */
+const app = $("#app");
+const radios = (name, items, v) => `<div class="opts">` + items.map(([k, t]) => `<label class="opt"><input type="radio" name="${name}" value="${esc(k)}" ${v === k ? "checked" : ""}><span>${esc(t)}</span></label>`).join("") + `</div>`;
+const val = n => { const e = document.querySelector(`input[name="${n}"]:checked`); return e ? e.value : ""; };
+const err = m => { const e = $("#err"); if (e) e.textContent = m; };
+
+function renderStatus() {
+  const n = pending().length, st = $("#status");
+  let left = "";
+  if (sending && n) left = "Guardando…";
+  else if (!n && S.rows.length) left = '<b class="ok">✓ Guardado</b>';
+  else if (n) left = '<b class="warn">' + n + ' sin enviar</b>' + (lastErr ? " (revisar la conexión)" : "");
+  const right = storageOK ? "" : "Este navegador no guarda el avance: conviene terminar de una vez.";
+  st.innerHTML = "<span>" + left + "</span><span>" + right + "</span>";
+}
+
+function sizeButton() { return `<button class="sec size" id="size" type="button">${S.big ? "Letra normal" : "Letra grande"}</button>`; }
+function wireSize() { const b = $("#size"); if (b) b.onclick = () => { S.big = !S.big; applySize(); saveState(); b.textContent = S.big ? "Letra normal" : "Letra grande"; }; }
+
+/* ---------- bienvenida ---------- */
+function viewWelcome() {
+  const r = S.reviewer, prev = S.rows.length;
+  app.innerHTML = `
+    <div class="top"><h1>Revisión de frases</h1>${sizeButton()}</div>
+    <div class="card">
+      <p>Gracias por ayudar. Se mostrarán unas expresiones y unas frases. Solo hay que decir si suenan naturales y de qué país son. <b>No hay respuestas buenas ni malas.</b></p>
+      <p class="soft" style="margin:0">Cada ejemplo toma alrededor de 1 minuto. Se puede parar y seguir después desde el mismo teléfono o computador.</p>
+    </div>
+    <div class="card">
+      <fieldset style="margin-top:0"><legend>¿De qué país es?</legend>${radios("country", COUNTRIES.map(c => [c, c]), r && r.country)}</fieldset>
+      <label class="f" for="rid">Un apodo, para identificar las respuestas</label>
+      <input type="text" id="rid" autocomplete="off" maxlength="40" placeholder="por ejemplo: Rosa-MX" value="${esc(r ? r.id : "")}">
+      <details ${r && (r.region || r.age) ? "open" : ""}><summary>Datos opcionales</summary>
+        <label class="f" for="rage">Edad</label>
+        <select id="rage"><option value="">—</option>${AGES.map(a => `<option ${r && r.age === a ? "selected" : ""}>${a}</option>`).join("")}</select>
+        <label class="f" for="rregion">Ciudad donde vive</label>
+        <input type="text" id="rregion" autocomplete="off" maxlength="60" placeholder="por ejemplo: Guadalajara, Córdoba, Cali" value="${esc(r ? r.region : "")}">
+      </details>
+      <p class="soft" style="margin-top:14px">Se guardan las respuestas sin nombre, correo ni teléfono, y se usan solo en esta investigación. Al tocar el botón se acepta eso.</p>
+      <div class="err" id="err"></div>
+      <div class="row"><button id="go">${prev ? "Continuar" : "Aceptar y empezar"}</button></div>
+    </div>`;
+  wireSize();
+  $("#go").onclick = () => {
+    const country = val("country"), id = $("#rid").value.trim(), age = $("#rage").value, region = $("#rregion").value.trim();
+    if (!country) return err("Falta elegir el país.");
+    if (!id) return err("Falta escribir un apodo.");
+    if (S.reviewer && S.rows.length && (S.reviewer.id !== id || S.reviewer.country !== country))
+      return err("Este teléfono o computador ya tiene respuestas de «" + S.reviewer.id + "» (" + S.reviewer.country + "). Usar el mismo apodo y país, o abrir la página en otro dispositivo.");
+    const same = S.reviewer && S.reviewer.id === id && S.reviewer.country === country;
+    S.reviewer = { id, country, region, age };
+    if (!S.order.length || !same) S.order = shuffled(PAIRS.filter(p => p.country === country).map(p => p.id), hash32(id + "|" + country + "|" + (CFG.batch || "")));
+    saveState(); nextCard();
+  };
+}
+
+/* ---------- tarjetas ---------- */
+function nextCard() {
+  const done = new Set(S.rows.map(r => r.pair_id));
+  const nextId = S.order.find(id => !done.has(id));
+  if (!nextId) return viewEnd();
+  const p = PAIRS.find(x => x.id === nextId);
+  cur = { pair: p, t0: Date.now(), shown_first: hash32(S.reviewer.id + p.id) % 2 ? "cue" : "neutral", a: {} };
+  step = 0; viewCard();
+}
+
+function header() {
+  const total = S.order.length, n = S.rows.length;
+  return `<div class="top"><span class="soft"><b>Ejemplo ${Math.min(n + 1, total)} de ${total}</b></span>${sizeButton()}</div><div class="bar"><i style="width:${Math.round(100 * n / total)}%"></i></div>`;
+}
+
+function viewCard() {
+  const p = cur.pair, a = cur.a, st = STEPS[step];
+  const first = cur.shown_first === "cue" ? ["cue", "neutral"] : ["neutral", "cue"];
+  const phraseHtml = k => k === "cue" ? hl(p.cue, p.cue_es) : hl(p.neutral, p.neutral_es);
+  let body = "";
+  if (st === "blind") {
+    body = `<h2>¿En qué país se usa esta expresión?</h2>
+      <div class="expr">${esc(p.cue_es)}</div>
+      ${radios("pick", PICKS, a.pick)}
+      <p class="soft" style="margin-top:12px">Elegir el país donde más se usa. Responder con lo primero que venga a la mente.</p>`;
+  } else if (st === "natA" || st === "natB") {
+    const k = st === "natA" ? first[0] : first[1], v = st === "natA" ? a.nat_first : a.nat_second;
+    body = `<h2>${st === "natA" ? "Primera frase" : "Segunda frase"}</h2>
+      <div class="phrase">${phraseHtml(k)}</div>
+      <fieldset><legend>¿Esta frase suena natural?</legend>${radios("nat", NAT, v)}</fieldset>
+      <p class="soft">Lo resaltado es lo que cambia entre las dos frases de este ejemplo.</p>`;
+  } else {
+    body = `<h2>¿Algo más que comentar?</h2>
+      <p class="soft">Es opcional. Por ejemplo: cómo se diría mejor, o si algo más en las frases delata de qué país son.</p>
+      <textarea id="comment" aria-label="Comentarios">${esc(a.comment || "")}</textarea>`;
+  }
+  const last = step === STEPS.length - 1;
+  app.innerHTML = header() + `<div class="card">${body}<div class="err" id="err"></div>
+    <div class="row">${step > 1 ? '<button class="sec" id="back">Atrás</button>' : ""}<button id="next">${last ? "Guardar y seguir" : "Siguiente"}</button></div></div>`;
+  wireSize();
+  const back = $("#back"); if (back) back.onclick = () => { collect(false); step--; viewCard(); };
+  $("#next").onclick = () => { if (!collect(true)) return; if (last) finishCard(); else { step++; viewCard(); } };
+  window.scrollTo(0, 0);
+}
+
+// recoge la respuesta del paso actual; con strict valida y devuelve false si falta algo
+function collect(strict) {
+  const a = cur.a, st = STEPS[step];
+  if (st === "blind") { a.pick = val("pick"); if (!a.pick) { if (strict) err("Falta elegir una opción."); return false; } }
+  else if (st === "natA") { a.nat_first = val("nat"); if (!a.nat_first) { if (strict) err("Falta elegir una opción."); return false; } }
+  else if (st === "natB") { a.nat_second = val("nat"); if (!a.nat_second) { if (strict) err("Falta elegir una opción."); return false; } }
+  else { a.comment = $("#comment").value.trim(); }
+  return true;
+}
+
+function finishCard() {
+  const a = cur.a, p = cur.pair, cueFirst = cur.shown_first === "cue";
+  const row = {
+    response_id: uuid(), timestamp: new Date().toISOString(), batch: CFG.batch || "", app_version: CFG.version || "",
+    reviewer_id: S.reviewer.id, reviewer_country: S.reviewer.country, reviewer_region: S.reviewer.region, reviewer_age_range: S.reviewer.age || "",
+    pair_id: p.id, pair_country: p.country, pair_hash: p.hash, order_index: S.order.indexOf(p.id) + 1,
+    q1_country_pick: a.pick, shown_first: cur.shown_first,
+    q2_cue_natural: cueFirst ? a.nat_first : a.nat_second, q2_neutral_natural: cueFirst ? a.nat_second : a.nat_first,
+    comment: a.comment || "", seconds_on_card: Math.round((Date.now() - cur.t0) / 1000)
+  };
+  S.rows.push(row); saveState(); flush(); nextCard();
+}
+
+function viewEnd() {
+  const n = pending().length;
+  app.innerHTML = `<div class="top"><h1>¡Muchas gracias!</h1>${sizeButton()}</div>
+    <div class="card"><p>Se revisaron los ${S.order.length} ejemplos. Esta ayuda sirve muchísimo.</p>
+      <p id="endstate">${endText()}</p>
+      <div id="endbtns" class="${n && !sending ? "" : "hide"}">
+        <div class="row"><button id="retry" class="sec" style="flex:1">Reintentar envío</button></div>
+        <div class="row"><button id="dl" class="sec" style="flex:1">Copiar respaldo</button></div>
+      </div>
+      <div id="csvbox" class="hide"><p class="soft">Copiar todo este texto y mandarlo por mensaje a quien envió el enlace.</p><textarea class="out" readonly></textarea></div>
+    </div>`;
+  wireSize();
+  $("#retry").onclick = () => flush();
+  $("#dl").onclick = () => { downloadCsv(); showCsvBox(); };
+  renderStatus();
+}
+function updateEnd() { const s = $("#endstate"); if (!s) return; s.innerHTML = endText(); $("#endbtns").classList.toggle("hide", sending || !pending().length); }
+function endText() { const n = pending().length; if (sending) return "Guardando las respuestas…"; return n ? '<b class="warn">Falta enviar ' + n + (n === 1 ? ' respuesta.' : ' respuestas.') + '</b> Tocar «Reintentar envío». Si sigue sin funcionar, tocar «Copiar respaldo» y mandar el texto por mensaje.' : "Todas las respuestas quedaron guardadas."; }
+
+/* ---------- arranque ---------- */
+applySize();
+renderStatus();
+viewWelcome();
+flush();
+addEventListener("pagehide", saveState);
+document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") saveState(); });
+</script>
+</body>
+</html>
