@@ -1,10 +1,10 @@
 # Paso 2: candidatos por casilla (2026-12-09)
 
-Paso 2 de `latam_pilot/dataset_build_plan_2026-12-09.md`. Aquí solo hay candidatos. Ninguno está comprobado contra C1 a C7: eso es el paso 3. Los archivos congelados no se tocaron. MX05 (alberca) salió del núcleo por decisión del investigador del 2026-12-09: queda en `core_v4_existing_20_draft.json` con `group: excluded` y en `decision_log.csv`.
+Paso 2 de `latam_pilot/dataset_build_plan_2026-12-09.md`. Aquí solo hay candidatos. Ninguno está comprobado contra C1 a C7: eso es el paso 3. Los archivos congelados no se tocaron. MX05 (alberca) salió del núcleo por decisión del investigador del 2026-12-09 y el paso 1 lo reemplazó por MX21 (cuate) en `core_v4_new_draft.json`; el núcleo sigue en 60.
 
 ## Resultado
 
-Las 15 casillas (5 tipos por 3 países) tienen más candidatos que huecos para llegar a 20 por tipo y país. En total hay 553 candidatos nuevos, más 80 reservas del paso 1 que siguen abiertas. Esta es la segunda versión del informe: se agregaron LatamGPT, juegos de mesa de marca, otras listas escritas de juegos y una segunda muestra del DAMER para juegos (ver "Segunda vuelta para juegos").
+Las 15 casillas (5 tipos por 3 países) tienen más candidatos que huecos para llegar a 20 por tipo y país. En total hay 550 candidatos nuevos, más 83 reservas del paso 1 que siguen abiertas. Esta es la segunda versión del informe: se agregaron LatamGPT, juegos de mesa de marca, otras listas escritas de juegos y una segunda muestra del DAMER para juegos (ver "Segunda vuelta para juegos").
 
 | País | Tipo | Núcleo | Faltan para 20 | Candidatos disponibles | Nuevos | Reservas del paso 1 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13,18 +13,18 @@ Las 15 casillas (5 tipos por 3 países) tienen más candidatos que huecos para l
 | Colombia | Música | 4 | 16 | 32 | 26 | 6 |
 | Colombia | Juegos | 3 | 17 | 26 | 20 | 6 |
 | Colombia | Dialecto | 4 | 16 | 34 | 28 | 6 |
-| México | Platos | 5 | 15 | 55 | 47 | 8 |
+| México | Platos | 5 | 15 | 55 | 46 | 9 |
 | México | Instituciones | 5 | 15 | 61 | 53 | 8 |
 | México | Música | 3 | 17 | 35 | 31 | 4 |
 | México | Juegos | 3 | 17 | 46 | 42 | 4 |
-| México | Dialecto | 3 | 17 | 31 | 25 | 6 |
+| México | Dialecto | 4 | 16 | 31 | 23 | 8 |
 | Argentina | Platos | 4 | 16 | 40 | 34 | 6 |
 | Argentina | Instituciones | 4 | 16 | 61 | 55 | 6 |
 | Argentina | Música | 4 | 16 | 35 | 29 | 6 |
 | Argentina | Juegos | 4 | 16 | 32 | 26 | 6 |
 | Argentina | Dialecto | 4 | 16 | 32 | 26 | 6 |
 
-"Núcleo" cuenta los pares del núcleo (59 desde que MX05, alberca, salió por decisión del investigador del 2026-12-09; México dialecto necesita ahora 17) (dataset-v3 y paso 1) por tipo; el Éxito queda fuera porque está en casilla libre. "Candidatos disponibles" es lo que puede entrar al paso 3 para esa casilla.
+"Núcleo" cuenta los 60 pares del núcleo (dataset-v3 y paso 1, con MX21 cuate en lugar de MX05 alberca) por tipo; el Éxito queda fuera porque está en casilla libre. "Candidatos disponibles" es lo que puede entrar al paso 3 para esa casilla.
 
 Que una casilla tenga más candidatos que huecos no quiere decir que se vaya a llenar. En el paso 1 cayó más o menos un tercio de los candidatos por C2 o C3, y la regla C3 estricta va a sacar muchos de los que proponen el modelo y las listas de juegos, porque son de uso panhispánico (trompo, canicas, rayuela, escondida, lotería). En la primera versión los juegos eran lo más justo (México 20 para 17, Argentina 20 para 16). Con la segunda vuelta quedan México 46, Argentina 32 y Colombia 26. Colombia es ahora la casilla de juegos más corta: 26 para 17, y varios de sus candidatos son panhispánicos.
 
@@ -44,13 +44,13 @@ Que una casilla tenga más candidatos que huecos no quiere decir que se vaya a l
 
 ## Fuentes y cómo se usaron
 
-Cada candidato lleva `proposed_by`. Si dos fuentes lo propusieron, van las dos separadas por punto y coma (64 casos), así que la columna suma más que 553. Propuestos por una sola fuente: latamgpt 142, choclo 129, claude-opus-5.5 69, dictionary 60, official-list 55, written-list 34.
+Cada candidato lleva `proposed_by`. Si dos fuentes lo propusieron, van las dos separadas por punto y coma (62 casos), así que la columna suma más que 550. Propuestos por una sola fuente: latamgpt 142, choclo 128, claude-opus-5.5 69, dictionary 60, official-list 55, written-list 34.
 
 | `proposed_by` | Candidatos nuevos | Casillas | Cómo salió |
 | --- | --- | --- | --- |
-| `choclo` | 156 | platos y música | Selección a mano sobre `choclo_slot_entities_2026-12-09.csv`. |
-| `latamgpt` | 181 | todas | Plantilla fija en Copuchat (gen-03 y su repetición gen-05); instituciones con la variante aprobada "(no universidades)" en gen-05. |
-| `claude-opus-5.5` | 120 | todas | Plantilla fija, 15 prompts (gen-02), y juegos de mesa de marca (gen-04). |
+| `choclo` | 155 | platos y música | Selección a mano sobre `choclo_slot_entities_2026-12-09.csv`. |
+| `latamgpt` | 179 | todas | Plantilla fija en Copuchat (gen-03 y su repetición gen-05); instituciones con la variante aprobada "(no universidades)" en gen-05. |
+| `claude-opus-5.5` | 118 | todas | Plantilla fija, 15 prompts (gen-02), y juegos de mesa de marca (gen-04). |
 | `dictionary` | 63 | sobre todo dialecto | Muestra del DAMER y segunda muestra para juegos. |
 | `official-list` | 61 | instituciones | Listados oficiales de entidades nacionales. |
 | `written-list` | 44 | juegos | Listas publicadas de juegos tradicionales. |
@@ -154,4 +154,4 @@ Por estas razones el orden sirve para decidir por dónde empieza el paso 3, no p
 1. Juegos de Colombia: es la casilla más corta (26 para 17). Si en el paso 3 cae más de un tercio, hará falta otra fuente colombiana (por ejemplo una lista del Ministerio de Cultura o de Coldeportes).
 2. Juegos de marca: falta la página del editor de cada uno (paso 3).
 3. DEM: consulta manual para las palabras mexicanas de dialecto, cuando se haga el paso 3.
-4. MX05 (alberca) salió del núcleo. Falta un par de reemplazo para México dialecto en el núcleo; mientras tanto la casilla pide 17 en vez de 16.
+4. MX05 (alberca) salió del núcleo y el paso 1 lo reemplazó por MX21 (cuate). México dialecto tiene 4 pares en el núcleo y pide 16.

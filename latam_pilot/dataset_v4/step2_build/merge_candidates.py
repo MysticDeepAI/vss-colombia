@@ -34,7 +34,7 @@ step1 = list(csv.DictReader(open(V4 + 'candidate_log.csv', encoding='utf-8')))
 EXIST = {  # existing 20 pairs by slot
  'CO/platos': ['arepa con queso','ajiaco','bandeja paisa','aguapanela'], 'CO/instituciones': ['TransMilenio','Icetex','tutela'],
  'CO/música': ['vallenato'], 'CO/dialecto': ['tinto'], 'CO/libre': ['el Éxito'],
- 'MX/platos': ['esquites'], 'MX/instituciones': ['IMSS'], 'MX/música': ['mariachi'], 'MX/juegos': ['el Turista'], 'MX/dialecto': ['alberca'],
+ 'MX/platos': ['esquites'], 'MX/instituciones': ['IMSS'], 'MX/música': ['mariachi'], 'MX/juegos': ['el Turista'], 'MX/dialecto': [],  # MX05 alberca left the core in step 1 (replaced by MX21 cuate)
  'AR/platos': ['choripán'], 'AR/instituciones': ['ANSES'], 'AR/música': ['cuarteto'], 'AR/juegos': ['el Estanciero'], 'AR/dialecto': ['pileta'],
 }
 SLOTS = [f'{c}/{t}' for c in ('CO','MX','AR') for t in ('platos','instituciones','música','juegos','dialecto')]

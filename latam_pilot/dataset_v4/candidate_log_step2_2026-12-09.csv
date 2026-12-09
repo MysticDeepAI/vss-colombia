@@ -252,7 +252,6 @@ MX/platos,comida corrida,dictionary,-,2026-12-09,candidato (pendiente del paso 3
 MX/platos,concha,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'concha (pan)'
 MX/platos,discada,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'discada'
 MX/platos,dulce cubierto,dictionary,-,2026-12-09,candidato (pendiente del paso 3),DAMER 'dulce (~ cubierto)' [Mx]: fruta cubierta de azúcar
-MX/platos,elote,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'elote'
 MX/platos,Enchiladas,latamgpt;claude-opus-5.5,gen-2026-12-09-03-MX-platos;gen-2026-12-09-05-MX-platos;gen-2026-12-09-02-MX-platos,2026-12-09,candidato (pendiente del paso 3),
 MX/platos,entomatadas,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'entomatada'
 MX/platos,escamoles,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'escamol'
@@ -283,6 +282,7 @@ MX/platos,tejuino,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO di
 MX/platos,Tostadas,latamgpt,gen-2026-12-09-03-MX-platos;gen-2026-12-09-05-MX-platos,2026-12-09,candidato (pendiente del paso 3),
 MX/platos,pambazo,choclo;claude-opus-5.5,gen-2026-12-09-02-MX-platos,2026-12-09,descartado en el paso 1,CHOCLO dish 'pambazo'; paso 1: C3: DAMER I.1 la marca también para Co
 MX/platos,birria,choclo;claude-opus-5.5,gen-2026-12-09-02-MX-platos,2026-12-09,"reserva del paso 1, propuesto de nuevo",CHOCLO dish 'birria'
+MX/platos,elote,choclo,-,2026-12-09,"reserva del paso 1, propuesto de nuevo",CHOCLO dish 'elote'; en el paso 1 estaba en MX/dialecto
 MX/platos,enfrijoladas,choclo,-,2026-12-09,"reserva del paso 1, propuesto de nuevo",CHOCLO dish 'enfrijoladas'
 MX/platos,guajolota,choclo,-,2026-12-09,"reserva del paso 1, propuesto de nuevo",CHOCLO dish 'guajolota'
 MX/platos,huaraches,choclo;claude-opus-5.5,gen-2026-12-09-02-MX-platos,2026-12-09,"reserva del paso 1, propuesto de nuevo",CHOCLO dish 'huarache (comida)'
@@ -456,11 +456,9 @@ MX/dialecto,agüitado,dictionary,-,2026-12-09,candidato (pendiente del paso 3),"
 MX/dialecto,bomberazo,dictionary,-,2026-12-09,candidato (pendiente del paso 3),DAMER 'bomberazo' [Mx]: asunto urgente
 MX/dialecto,Chafa,latamgpt;claude-opus-5.5,gen-2026-12-09-03-MX-dialecto;gen-2026-12-09-05-MX-dialecto;gen-2026-12-09-02-MX-dialecto,2026-12-09,candidato (pendiente del paso 3),
 MX/dialecto,Chale,latamgpt,gen-2026-12-09-03-MX-dialecto;gen-2026-12-09-05-MX-dialecto,2026-12-09,candidato (pendiente del paso 3),
-MX/dialecto,Chamba,latamgpt;claude-opus-5.5,gen-2026-12-09-03-MX-dialecto;gen-2026-12-09-05-MX-dialecto;gen-2026-12-09-02-MX-dialecto,2026-12-09,candidato (pendiente del paso 3),
 MX/dialecto,chambear,dictionary,-,2026-12-09,candidato (pendiente del paso 3),DAMER 'chambear' [Mx y otros]: trabajar
 MX/dialecto,Chavo,latamgpt,gen-2026-12-09-03-MX-dialecto;gen-2026-12-09-05-MX-dialecto,2026-12-09,candidato (pendiente del paso 3),
 MX/dialecto,Chela,latamgpt;claude-opus-5.5,gen-2026-12-09-03-MX-dialecto;gen-2026-12-09-05-MX-dialecto;gen-2026-12-09-02-MX-dialecto,2026-12-09,candidato (pendiente del paso 3),
-MX/dialecto,Chido,latamgpt;claude-opus-5.5,gen-2026-12-09-03-MX-dialecto;gen-2026-12-09-05-MX-dialecto;gen-2026-12-09-02-MX-dialecto,2026-12-09,candidato (pendiente del paso 3),
 MX/dialecto,Chilango,latamgpt,gen-2026-12-09-03-MX-dialecto;gen-2026-12-09-05-MX-dialecto,2026-12-09,candidato (pendiente del paso 3),
 MX/dialecto,Chingar,latamgpt,gen-2026-12-09-03-MX-dialecto;gen-2026-12-09-05-MX-dialecto,2026-12-09,candidato (pendiente del paso 3),
 MX/dialecto,choro,dictionary,-,2026-12-09,candidato (pendiente del paso 3),"DAMER 'choro' [Mx]: discurso largo, mentira"
@@ -476,11 +474,13 @@ MX/dialecto,padre,claude-opus-5.5,gen-2026-12-09-02-MX-dialecto,2026-12-09,candi
 MX/dialecto,piquera,dictionary,-,2026-12-09,candidato (pendiente del paso 3),DAMER 'piquera' [Mx]: cantina
 MX/dialecto,zafo,dictionary,-,2026-12-09,candidato (pendiente del paso 3),DAMER '¡zafo!' [Mx]: negarse a responsabilizarse
 MX/dialecto,zotehuela,dictionary,-,2026-12-09,candidato (pendiente del paso 3),"DAMER 'zotehuela' [Mx]: azotehuela, patio de servicio"
-MX/dialecto,aventón,claude-opus-5.5,gen-2026-12-09-02-MX-dialecto,2026-12-09,"reserva del paso 1, propuesto de nuevo",
-MX/dialecto,camión,claude-opus-5.5,gen-2026-12-09-02-MX-dialecto,2026-12-09,"reserva del paso 1, propuesto de nuevo",
-MX/dialecto,Cuate,latamgpt;claude-opus-5.5,gen-2026-12-09-03-MX-dialecto;gen-2026-12-09-05-MX-dialecto;gen-2026-12-09-02-MX-dialecto,2026-12-09,"reserva del paso 1, propuesto de nuevo",
+MX/dialecto,aventón,claude-opus-5.5,gen-2026-12-09-02-MX-dialecto,2026-12-09,descartado en el paso 1,paso 1: C3: DAMER I.1 la marca para Co:N
+MX/dialecto,camión,claude-opus-5.5,gen-2026-12-09-02-MX-dialecto,2026-12-09,descartado en el paso 1,"paso 1: C3 estricto: DAMER registra locuciones con 'camión' para Ar (atmosférico, hidrante, mosquito, recolector, volcador)"
+MX/dialecto,Chamba,latamgpt;claude-opus-5.5,gen-2026-12-09-03-MX-dialecto;gen-2026-12-09-05-MX-dialecto;gen-2026-12-09-02-MX-dialecto,2026-12-09,"reserva del paso 1, propuesto de nuevo",
+MX/dialecto,Chido,latamgpt;claude-opus-5.5,gen-2026-12-09-03-MX-dialecto;gen-2026-12-09-05-MX-dialecto;gen-2026-12-09-02-MX-dialecto,2026-12-09,"reserva del paso 1, propuesto de nuevo",
 MX/dialecto,banqueta,claude-opus-5.5,gen-2026-12-09-02-MX-dialecto,2026-12-09,ya en el núcleo,
 MX/dialecto,chamaco,claude-opus-5.5,gen-2026-12-09-02-MX-dialecto,2026-12-09,ya en el núcleo,
+MX/dialecto,Cuate,latamgpt;claude-opus-5.5,gen-2026-12-09-03-MX-dialecto;gen-2026-12-09-05-MX-dialecto;gen-2026-12-09-02-MX-dialecto,2026-12-09,ya en el núcleo,
 MX/dialecto,popote,claude-opus-5.5,gen-2026-12-09-02-MX-dialecto,2026-12-09,ya en el núcleo,
 AR/platos,alfajor,choclo;claude-opus-5.5,gen-2026-12-09-02-AR-platos,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'Alfajor (Latinoamérica)'
 AR/platos,Alfajores,latamgpt,gen-2026-12-09-03-AR-platos;gen-2026-12-09-05-AR-platos,2026-12-09,candidato (pendiente del paso 3),

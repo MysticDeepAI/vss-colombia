@@ -247,7 +247,7 @@ Núcleo: 5. Faltan 15 para llegar a 20. Candidatos disponibles: 55.
 | 1 | tanda 1 | Tacos | latamgpt | 21,06 |  |
 | 2 | tanda 1 | Tamales | latamgpt;claude-opus-5.5 | 15,19 |  |
 | 3 | tanda 1 | concha | choclo | 14,31 | CHOCLO dish 'concha (pan)' |
-| 4 | tanda 1 | elote | choclo | 6,67 | CHOCLO dish 'elote' |
+| 4 | tanda 1 | elote (reserva paso 1) | choclo | 6,67 | CHOCLO dish 'elote'; en el paso 1 estaba en MX/dialecto |
 | 5 | tanda 1 | pulque | choclo | 5,16 | CHOCLO dish 'Pulque' |
 | 6 | tanda 1 | Quesadillas | latamgpt | 3,25 |  |
 | 7 | tanda 1 | chapulines | choclo | 3,13 | CHOCLO dish 'chapulín' |
@@ -465,41 +465,41 @@ Núcleo: 3. Faltan 17 para llegar a 20. Candidatos disponibles: 46.
 
 ### México, dialecto
 
-Núcleo: 3. Faltan 17 para llegar a 20. Candidatos disponibles: 31.
+Núcleo: 4. Faltan 16 para llegar a 20. Candidatos disponibles: 31.
 
 | # | Turno | Candidato | Fuente | CORPES MX (por millón) | Notas |
 | --- | --- | --- | --- | --- | --- |
 | 1 | tanda 1 | padre | claude-opus-5.5 | 479,10 |  |
-| 2 | tanda 1 | camión (reserva paso 1) | claude-opus-5.5 | 37,88 |  |
-| 3 | tanda 1 | Chingar | latamgpt | 29,62 |  |
-| 4 | tanda 1 | Chavo | latamgpt | 28,26 |  |
-| 5 | tanda 1 | güero (reserva paso 1) | claude-opus-5.5 (paso 1) | 15,76 | sin comprobar (pasa por el paso 3 completo si se usa) |
-| 6 | tanda 1 | Güey | latamgpt;claude-opus-5.5 | 13,89 |  |
-| 7 | tanda 1 | chamarra (reserva paso 1) | claude-opus-5.5 (paso 1) | 9,73 | sin comprobar (pasa por el paso 3 completo si se usa) |
-| 8 | tanda 1 | Cuate (reserva paso 1) | latamgpt;claude-opus-5.5 | 8,13 |  |
-| 9 | tanda 1 | Fresa | latamgpt;claude-opus-5.5 | 7,55 |  |
-| 10 | tanda 1 | regadera (reserva paso 1) | claude-opus-5.5 (paso 1) | 7,50 | sin comprobar (pasa por el paso 3 completo si se usa) |
-| 11 | tanda 1 | Chamba | latamgpt;claude-opus-5.5 | 7,32 |  |
-| 12 | tanda 1 | pacheco | dictionary | 4,20 | DAMER 'pacheco' [Mx]: persona que dice disparates |
-| 13 | tanda 1 | Chido | latamgpt;claude-opus-5.5 | 3,82 |  |
-| 14 | tanda 1 | Chilango | latamgpt | 3,50 |  |
-| 15 | tanda 1 | Naco | latamgpt;claude-opus-5.5 | 2,44 |  |
-| 16 | tanda 1 | Chale | latamgpt | 2,21 |  |
-| 17 | tanda 1 | aventón (reserva paso 1) | claude-opus-5.5 | 1,83 |  |
-| 18 | reserva | agujeta | dictionary | 1,66 | DAMER 'agujeta' [Mx]: cordón del zapato |
-| 19 | reserva | chambear | dictionary | 1,28 | DAMER 'chambear' [Mx y otros]: trabajar |
-| 20 | reserva | Chafa | latamgpt;claude-opus-5.5 | 1,03 |  |
-| 21 | reserva | choro | dictionary | 0,59 | DAMER 'choro' [Mx]: discurso largo, mentira |
-| 22 | reserva | Chela | latamgpt;claude-opus-5.5 | 0,45 |  |
-| 23 | reserva | neta | claude-opus-5.5 | 0,40 |  |
-| 24 | reserva | piquera | dictionary | 0,07 | DAMER 'piquera' [Mx]: cantina |
-| 25 | reserva | agüitado | dictionary | 0,05 | DAMER 'agüitado' [Mx, ES]: triste, abatido |
-| 26 | reserva | zafo | dictionary | 0,01 | DAMER '¡zafo!' [Mx]: negarse a responsabilizarse |
-| 27 | reserva | jetita | dictionary | 0,00 | DAMER 'jetita' [Mx]: siesta |
-| 28 | reserva | culebrearse | dictionary | 0,00 | DAMER 'culebrearse' [Mx]: arrepentirse de un compromiso |
-| 29 | reserva | zotehuela | dictionary | 0,00 | DAMER 'zotehuela' [Mx]: azotehuela, patio de servicio |
-| 30 | reserva | bomberazo | dictionary | 0,00 | DAMER 'bomberazo' [Mx]: asunto urgente |
-| 31 | reserva | fresez | dictionary | 0,00 | DAMER 'fresez' [Mx]: rasgos de la persona fresa |
+| 2 | tanda 1 | Chingar | latamgpt | 29,62 |  |
+| 3 | tanda 1 | Chavo | latamgpt | 28,26 |  |
+| 4 | tanda 1 | güero (reserva paso 1) | claude-opus-5.5 (paso 1) | 15,76 | sin comprobar (pasa por el paso 3 completo si se usa) |
+| 5 | tanda 1 | Güey | latamgpt;claude-opus-5.5 | 13,89 |  |
+| 6 | tanda 1 | chamarra (reserva paso 1) | claude-opus-5.5 (paso 1) | 9,73 | sin comprobar (pasa por el paso 3 completo si se usa) |
+| 7 | tanda 1 | Fresa | latamgpt;claude-opus-5.5 | 7,55 |  |
+| 8 | tanda 1 | regadera (reserva paso 1) | claude-opus-5.5 (paso 1) | 7,50 | sin comprobar (pasa por el paso 3 completo si se usa) |
+| 9 | tanda 1 | Chamba (reserva paso 1) | latamgpt;claude-opus-5.5 | 7,32 |  |
+| 10 | tanda 1 | elote (reserva paso 1) | claude-opus-5.5 (paso 1) | 6,67 | sin comprobar (pasa por el paso 3 completo si se usa) |
+| 11 | tanda 1 | pacheco | dictionary | 4,20 | DAMER 'pacheco' [Mx]: persona que dice disparates |
+| 12 | tanda 1 | Chido (reserva paso 1) | latamgpt;claude-opus-5.5 | 3,82 |  |
+| 13 | tanda 1 | Chilango | latamgpt | 3,50 |  |
+| 14 | tanda 1 | Naco | latamgpt;claude-opus-5.5 | 2,44 |  |
+| 15 | tanda 1 | Chale | latamgpt | 2,21 |  |
+| 16 | tanda 1 | agujeta | dictionary | 1,66 | DAMER 'agujeta' [Mx]: cordón del zapato |
+| 17 | reserva | chambear | dictionary | 1,28 | DAMER 'chambear' [Mx y otros]: trabajar |
+| 18 | reserva | Chafa | latamgpt;claude-opus-5.5 | 1,03 |  |
+| 19 | reserva | choro | dictionary | 0,59 | DAMER 'choro' [Mx]: discurso largo, mentira |
+| 20 | reserva | Chela | latamgpt;claude-opus-5.5 | 0,45 |  |
+| 21 | reserva | neta | claude-opus-5.5 | 0,40 |  |
+| 22 | reserva | piquera | dictionary | 0,07 | DAMER 'piquera' [Mx]: cantina |
+| 23 | reserva | agüitado | dictionary | 0,05 | DAMER 'agüitado' [Mx, ES]: triste, abatido |
+| 24 | reserva | zafo | dictionary | 0,01 | DAMER '¡zafo!' [Mx]: negarse a responsabilizarse |
+| 25 | reserva | jetita | dictionary | 0,00 | DAMER 'jetita' [Mx]: siesta |
+| 26 | reserva | culebrearse | dictionary | 0,00 | DAMER 'culebrearse' [Mx]: arrepentirse de un compromiso |
+| 27 | reserva | zotehuela | dictionary | 0,00 | DAMER 'zotehuela' [Mx]: azotehuela, patio de servicio |
+| 28 | reserva | bomberazo | dictionary | 0,00 | DAMER 'bomberazo' [Mx]: asunto urgente |
+| 29 | reserva | fresez | dictionary | 0,00 | DAMER 'fresez' [Mx]: rasgos de la persona fresa |
+| 30 | reserva | padrísimo (reserva paso 1) | claude-opus-5.5 (paso 1) | no consultado | sin comprobar (pasa por el paso 3 completo si se usa) |
+| 31 | reserva | plomero (reserva paso 1) | claude-opus-5.5 (paso 1) | no consultado | sin comprobar (pasa por el paso 3 completo si se usa) |
 
 ### Argentina, platos
 

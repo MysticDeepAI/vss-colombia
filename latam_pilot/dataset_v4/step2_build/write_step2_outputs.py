@@ -27,11 +27,6 @@ for s,l in EXIST.items():
     if s in CORE: CORE[s]+=len(l)
 for r in step1:
     if r['resultado'].startswith('seleccionado'): CORE[r['casilla']] += 1
-# Researcher decision 2026-12-09: MX05 (alberca) leaves the core (strict C3: DAMER marks it for Co).
-# Its slot needs one more pair.
-EXCLUDED = {'MX/dialecto': ['alberca']}
-for s_, l_ in EXCLUDED.items():
-    CORE[s_] -= len(l_); NEED[s_] += len(l_)
 
 C4 = re.compile(r'poblan|tolimense|santandere|sinaloense|yucatec|tapat|cuyan|misioner|duranguense|jaroch|huastec|norteñ|chocoan|caqueteñ|boyacense|antioque|santafere|argentin|colombi|mexican', re.I)
 
