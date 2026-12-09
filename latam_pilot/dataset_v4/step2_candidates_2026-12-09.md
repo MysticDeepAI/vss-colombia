@@ -4,29 +4,29 @@ Paso 2 de `latam_pilot/dataset_build_plan_2026-12-09.md`. Aquí solo hay candida
 
 ## Resultado
 
-Las 15 casillas (5 tipos por 3 países) tienen más candidatos que huecos para llegar a 20 por tipo y país. En total hay 384 candidatos nuevos, más 59 reservas del paso 1 que siguen abiertas.
+Las 15 casillas (5 tipos por 3 países) tienen más candidatos que huecos para llegar a 20 por tipo y país. En total hay 518 candidatos nuevos, más 80 reservas del paso 1 que siguen abiertas. Esta es la segunda versión del informe: se agregaron LatamGPT, juegos de mesa de marca, otras listas escritas de juegos y una segunda muestra del DAMER para juegos (ver "Segunda vuelta para juegos").
 
 | País | Tipo | Núcleo | Faltan para 20 | Candidatos disponibles | Nuevos | Reservas del paso 1 |
 | --- | --- | --- | --- | --- | --- | --- |
-| Colombia | Platos | 4 | 16 | 45 | 45 | 0 |
-| Colombia | Instituciones | 4 | 16 | 33 | 31 | 2 |
+| Colombia | Platos | 4 | 16 | 56 | 56 | 0 |
+| Colombia | Instituciones | 4 | 16 | 48 | 46 | 2 |
 | Colombia | Música | 4 | 16 | 32 | 26 | 6 |
-| Colombia | Juegos | 3 | 17 | 22 | 16 | 6 |
-| Colombia | Dialecto | 4 | 16 | 28 | 22 | 6 |
-| México | Platos | 5 | 15 | 49 | 41 | 8 |
-| México | Instituciones | 5 | 15 | 33 | 25 | 8 |
-| México | Música | 3 | 17 | 28 | 24 | 4 |
-| México | Juegos | 3 | 17 | 20 | 16 | 4 |
-| México | Dialecto | 4 | 16 | 27 | 21 | 6 |
-| Argentina | Platos | 4 | 16 | 36 | 30 | 6 |
-| Argentina | Instituciones | 4 | 16 | 33 | 27 | 6 |
-| Argentina | Música | 4 | 16 | 29 | 23 | 6 |
-| Argentina | Juegos | 4 | 16 | 20 | 14 | 6 |
-| Argentina | Dialecto | 4 | 16 | 29 | 23 | 6 |
+| Colombia | Juegos | 3 | 17 | 26 | 20 | 6 |
+| Colombia | Dialecto | 4 | 16 | 34 | 28 | 6 |
+| México | Platos | 5 | 15 | 55 | 47 | 8 |
+| México | Instituciones | 5 | 15 | 48 | 40 | 8 |
+| México | Música | 3 | 17 | 35 | 31 | 4 |
+| México | Juegos | 3 | 17 | 46 | 42 | 4 |
+| México | Dialecto | 4 | 16 | 31 | 25 | 6 |
+| Argentina | Platos | 4 | 16 | 40 | 34 | 6 |
+| Argentina | Instituciones | 4 | 16 | 48 | 42 | 6 |
+| Argentina | Música | 4 | 16 | 35 | 29 | 6 |
+| Argentina | Juegos | 4 | 16 | 32 | 26 | 6 |
+| Argentina | Dialecto | 4 | 16 | 32 | 26 | 6 |
 
 "Núcleo" cuenta los 60 pares del núcleo (dataset-v3 y paso 1) por tipo; el Éxito queda fuera porque está en casilla libre. "Candidatos disponibles" es lo que puede entrar al paso 3 para esa casilla.
 
-Que una casilla tenga más candidatos que huecos no quiere decir que se vaya a llenar. En el paso 1 cayó más o menos un tercio de los candidatos por C2 o C3, y la regla C3 estricta va a sacar muchos de los que proponen el modelo y las listas de juegos, porque son de uso panhispánico (trompo, canicas, rayuela, escondida, lotería). Los juegos son lo más justo: México y Argentina tienen 20 para 17 y 16 huecos. Hace falta más de una fuente para juegos antes o durante el paso 3 (ver "Pendiente").
+Que una casilla tenga más candidatos que huecos no quiere decir que se vaya a llenar. En el paso 1 cayó más o menos un tercio de los candidatos por C2 o C3, y la regla C3 estricta va a sacar muchos de los que proponen el modelo y las listas de juegos, porque son de uso panhispánico (trompo, canicas, rayuela, escondida, lotería). En la primera versión los juegos eran lo más justo (México 20 para 17, Argentina 20 para 16). Con la segunda vuelta quedan México 46, Argentina 32 y Colombia 26. Colombia es ahora la casilla de juegos más corta: 26 para 17, y varios de sus candidatos son panhispánicos.
 
 ## Archivos
 
@@ -36,20 +36,23 @@ Que una casilla tenga más candidatos que huecos no quiere decir que se vaya a l
 | `candidate_log_step2_2026-12-09.csv` | Una fila por candidato propuesto en este paso, con las columnas del `candidate_log.csv` del paso 1: casilla, candidato, `proposed_by`, id del prompt, fecha, resultado y motivo. Los que ya estaban en el núcleo o en el paso 1 conservan su estado ("ya en el núcleo", "reserva del paso 1, propuesto de nuevo", "descartado en el paso 1"). |
 | `corpes_log_step2_2026-12-09.csv` | Una fila por lema consultado en CORPES: fecha, versión, documentos, frecuencia total y frecuencia absoluta y por millón en Colombia, México y Argentina. |
 | `generation_log/gen-2026-12-09-02.md` | Las 15 respuestas a la plantilla fija, sin editar. |
+| `generation_log/gen-2026-12-09-03.md` y `gen-2026-12-09-03_raw.json` | Las 15 respuestas de LatamGPT (Copuchat) a la misma plantilla, sin editar. |
+| `generation_log/gen-2026-12-09-04.md` | Juegos de mesa de marca, variante de la plantilla, respondida por Opus 5.5. |
 | `choclo_slot_entities_2026-12-09.csv` | Entidades de CHOCLO de los tres países en las categorías dish, tradition y object, con los otros países que CHOCLO da para el mismo nombre. La escribe `latam_pilot/choclo_slot_entities.py`. |
 | `step2_build/` | Las listas de entrada (selección de CHOCLO, muestra del DAMER, listados oficiales, listas de juegos, salida del modelo) y los dos scripts que arman el registro y las tablas. `python latam_pilot/dataset_v4/step2_build/write_step2_outputs.py` los regenera. |
 
 ## Fuentes y cómo se usaron
 
-Cada candidato lleva `proposed_by`. Si dos fuentes lo propusieron, van las dos separadas por punto y coma (29 casos).
+Cada candidato lleva `proposed_by`. Si dos fuentes lo propusieron, van las dos separadas por punto y coma (58 casos), así que la columna suma más que 518. Propuestos por una sola fuente: choclo 129, latamgpt 107, claude-opus-5.5 69, official-list 61, dictionary 60, written-list 34.
 
 | `proposed_by` | Candidatos nuevos | Casillas | Cómo salió |
 | --- | --- | --- | --- |
 | `choclo` | 156 | platos y música | Selección a mano sobre `choclo_slot_entities_2026-12-09.csv`. |
-| `claude-opus-5.5` | 110 | todas | Plantilla fija, 15 prompts. |
+| `latamgpt` | 140 | todas | Plantilla fija en Copuchat, 15 prompts (gen-03). |
+| `claude-opus-5.5` | 120 | todas | Plantilla fija, 15 prompts (gen-02), y juegos de mesa de marca (gen-04). |
+| `dictionary` | 63 | sobre todo dialecto | Muestra del DAMER y segunda muestra para juegos. |
 | `official-list` | 61 | instituciones | Listados oficiales de entidades nacionales. |
-| `dictionary` | 59 | sobre todo dialecto | Muestra del DAMER. |
-| `written-list` | 27 | juegos | Listas publicadas de juegos tradicionales. |
+| `written-list` | 44 | juegos | Listas publicadas de juegos tradicionales. |
 
 `official-list` y `written-list` no están en la lista de valores del plan. Se agregaron porque CHOCLO no tiene categoría de instituciones y casi no tiene juegos, y sin otra fuente esas casillas quedaban cortas.
 
@@ -69,7 +72,7 @@ La plantilla del plan se corrió 15 veces, una por tipo y país, con este texto 
 
 > Dame 15 candidatos de [tipo] propios de [país]. Escribe solo la lista, uno por línea, sin explicaciones.
 
-La respondió Claude Opus 5.5, el modelo de la sesión, no Sonnet 5.5 como dice el plan. No fue una llamada aparte a la API, y la sesión ya había visto las listas del paso 1 y de CHOCLO, así que las respuestas no son independientes. Todo queda registrado como `claude-opus-5.5`. La plantilla no menciona el NLA ni D.
+La respondió Claude Opus 5.5, el modelo de la sesión, no Sonnet 5.5 como dice el plan. No fue una llamada aparte a la API, y la sesión ya había visto las listas del paso 1 y de CHOCLO, así que las respuestas no son independientes. Todo queda registrado como `claude-opus-5.5`. El investigador aprobó el 2026-12-09 seguir con Opus 5.5 para las propuestas de modelo. La plantilla no menciona el NLA ni D.
 
 ### Listados oficiales (instituciones)
 
@@ -87,29 +90,57 @@ Los listados de México y Argentina se leyeron con WebFetch, que pasa la página
 
 Son fuentes de candidatos, no la segunda fuente escrita de C2. También se leyeron con WebFetch.
 
+## Segunda vuelta para juegos
+
+El investigador pidió tres vías para las casillas de juegos. Además se envió la plantilla a LatamGPT, que vale para todas las casillas.
+
+### LatamGPT (gen-2026-12-09-03)
+
+Se enviaron los 15 prompts de la plantilla, con el texto exacto y nada más, el 2026-12-09 entre las 16:52 y las 16:57 (hora que muestra la página), después del OK del investigador. Se pulsó "Nueva Conversación" antes de cada prompt, pero la cabecera mostró "Conversación #94263" las 15 veces, así que no consta que fueran conversaciones separadas en el servidor. La página no dice qué modelo responde.
+
+Lo que se ve en las respuestas:
+
+- Instituciones: en los tres países responde solo con universidades. Entran como candidatos, pero la Universidad de los Andes y la Universidad Autónoma de Guadalajara son privadas, y "Universidad Nacional de Colombia" tiene el nombre del país (C4).
+- Dialecto de Colombia: repite "Guayacán" ocho veces y mezcla comidas y plantas (ajiaco, arepa, chontaduro, guayaba).
+- Música y juegos: incluye géneros y juegos internacionales (rock, pop, salsa, reggaetón, Jenga, Monopoly, UNO, Scrabble, ajedrez, dominó y otros). Esos 31 quedan en el registro como "anotado, no pasa a la lista (internacional)" y no cuentan como disponibles. Es un filtro a la vista, no una comprobación de C3: el paso 3 puede recuperarlos.
+- Las repeticiones dentro de una misma respuesta se cuentan una vez. "Cartas (Truco, Brisca, etc.)" no se tomó como candidato.
+
+### Juegos de mesa de marca (gen-2026-12-09-04)
+
+Variante de la plantilla respondida por Opus 5.5: "Dame 15 candidatos de juegos de mesa de marca publicados por editoriales de [país]." Se tomaron los nombres de marca o de juego propio (por ejemplo TEG, Estanciero, Carrera de Mente, Dígalo con Mímica en Argentina; Turista, Maratón, Toma Todo, Basta en México; Cucunubá, Concéntrese en Colombia). Se dejaron fuera los juegos genéricos vendidos con marca ("Dominó Ronda", "Damas chinas Montecarlo"), porque el cue sería el juego genérico. Cada uno necesita en el paso 3 la página del editor que lo ubique en el país; la nota lo dice.
+
+### Otras listas escritas
+
+- Argentina: Billiken, nota sobre juegos criollos (8 de noviembre de 2021): pato, cuadreras, sortija, sapo. El pato aparece también en argentina.gob.ar como deporte nacional (Decreto 17.468/1953).
+- México: Secretaría de Cultura en Google Arts & Culture (ulama, uárukua ch'anakua, kimbomba, bolillo, huayal, ariweta, lotería campechana, escondidas, encantados, juego de la cebolla, víbora de la mar, piedra papel o tijera) y México Desconocido, juguetes tradicionales (22 de diciembre de 2016): balero, trompo, pirinola, yoyo, lotería, canicas, hoyito. Balero, pirinola y lotería ya se habían descartado en el paso 1.
+
+### Segunda muestra del DAMER
+
+135 entradas de arranque elegidas por la sesión (palabras de juego y su vecindad alfabética), y desde ellas la rueda de palabras, hasta 2.178 entradas leídas. Se buscaron acepciones de juego marcadas para un solo país del estudio. Salieron pocas: capichuá (Ar:NE), lota (Bo, Ar:NO), mbopa (Ar:NE), chingolingo (Mx y Centroamérica) y golosa (Co, ya propuesta). Bolilla y pallana son variantes de bolitas y payana, que ya estaban.
+
 ## Orden por CORPES
 
-Todas las casillas tienen más candidatos que huecos, así que se ordenaron por frecuencia por millón en CORPES para el país de la casilla, como dice el plan. Se consultaron 344 lemas en CORPES XXI 1.5 desde el navegador integrado, con la misma consulta del protocolo (búsqueda por lema, estadísticas).
+Todas las casillas tienen más candidatos que huecos, así que se ordenaron por frecuencia por millón en CORPES para el país de la casilla, como dice el plan. Se consultaron 389 lemas en CORPES XXI 1.5 (344 en la primera vuelta y 45 en la segunda) desde el navegador integrado, con la misma consulta del protocolo (búsqueda por lema, estadísticas).
 
 Límites de este orden:
 
 - La búsqueda por lema cuenta todas las acepciones. "Coca" (juego) queda primera en juegos de Colombia por la planta, "Fiscalía" primera en instituciones de Colombia por ser una palabra común, y "olla" y "falla" arriba en dialecto por su sentido general. Una frecuencia alta no dice que el sentido del cue sea frecuente.
 - Los candidatos de varias palabras no se midieron y van al final de su casilla, en orden alfabético. Lo mismo los que tienen artículo en la forma usada en el registro del paso 1 ("la lleva", "las traes").
 - Algunos lemas dan cero o casi cero aunque la palabra es común (por ejemplo "empanada", "lechona", "berraco"), probablemente por cómo CORPES lematiza. Esos ceros no significan que la palabra no se use.
-- Siete lemas muy frecuentes (Fiscalía, camión, gato, mina, padre, pasillo, avión) no terminaron la consulta completa; se tomaron las cifras por país, que sí cargaron, y "triunfo" quedó sin cifra.
+- Nueve lemas muy frecuentes (Fiscalía, camión, gato, mina, padre, pasillo, avión, banda, pato) no terminaron la consulta completa; se tomaron las cifras por país, que sí cargaron, y "triunfo" quedó sin cifra. "Pato" queda primero en juegos de Argentina por el ave, no por el juego.
+- Cinco de la segunda vuelta dan cero: capichuá, mbopa, huayal, Concéntrese y Pictogramas.
 
 Por estas razones el orden sirve para decidir por dónde empieza el paso 3, no para descartar nada.
 
 ## Avisos que ya se ven
 
-- 12 candidatos llevan nota de posible falla de C4 tal como están escritos, porque tienen gentilicio o región (por ejemplo tamal tolimense, mole poblano, banda sinaloense, jarabe tapatío). Algunos pueden pasar con otra forma, como ya se hizo con "mute" en vez de "mute santandereano".
+- 15 candidatos llevan nota de posible falla de C4 tal como están escritos, porque tienen gentilicio o región (por ejemplo tamal tolimense, mole poblano, banda sinaloense, jarabe tapatío). Algunos pueden pasar con otra forma, como ya se hizo con "mute" en vez de "mute santandereano".
 - 13 candidatos repetidos por el modelo o por CHOCLO ya se habían descartado en el paso 1 por C2 o C3 (tejo, guayabo, tusa, pambazo, corrido, son jarocho, malambo y otros). Quedan en el registro con ese estado y no cuentan como disponibles.
 - CHOCLO marca otros países para varios candidatos (por ejemplo bocadillo con Costa Rica, carimañola, calentado). Está en la columna de notas.
 
 ## Pendiente
 
-1. LatamGPT: no se envió nada. Copuchat guarda y puede publicar lo que recibe, y falta el OK explícito del investigador sobre el texto de la plantilla. La fuente queda pendiente.
-2. Sonnet 5.5: si el equipo quiere que las propuestas de modelo salgan de Sonnet 5.5 como dice el plan, hay que correr la misma plantilla en una sesión con ese modelo y agregar el registro como `gen-...-03`.
-3. Juegos: hacen falta más candidatos, sobre todo para México y Argentina. Opciones: juegos de mesa de marca con editor del país, otra lista escrita por país, y la plantilla en LatamGPT.
-4. DEM: consulta manual para las palabras mexicanas de dialecto, cuando se haga el paso 3.
-5. MX05 (alberca): decisión del investigador, sin cambios aquí.
+1. Juegos de Colombia: es la casilla más corta (26 para 17). Si en el paso 3 cae más de un tercio, hará falta otra fuente colombiana (por ejemplo una lista del Ministerio de Cultura o de Coldeportes).
+2. Juegos de marca: falta la página del editor de cada uno (paso 3).
+3. DEM: consulta manual para las palabras mexicanas de dialecto, cuando se haga el paso 3.
+4. MX05 (alberca): decisión del investigador, sin cambios aquí.

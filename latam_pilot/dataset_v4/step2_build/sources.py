@@ -171,3 +171,48 @@ GAMES = [
  ("AR/juegos","gallinita ciega","LA GALLINITA CIEGA"),("AR/juegos","saltar a la soga","SALTAR A LA SOGA"),("AR/juegos","la escondida","LA ESCONDIDA"),
  ("AR/juegos","payana","La Payana"),("AR/juegos","rayuela","LA RAYUELA"),("AR/juegos","la mancha","Manchas"),
 ]
+
+# Second round for the games slots (2026-12-09, researcher asked for three ways to fill them).
+# (a) Other written lists, one source per row.
+GAMES2_SRC = {
+ "billiken": "Billiken, nota sobre juegos criollos tradicionales, 8 de noviembre de 2021, leída 2026-12-09",
+ "argentina-pato": "argentina.gob.ar/pais/pato: el pato, deporte nacional por el Decreto 17.468/1953, leída 2026-12-09",
+ "cultura-mx": "Secretaría de Cultura de México en Google Arts & Culture, juegos tradicionales de México, leída 2026-12-09",
+ "mxdesc-juguetes": "México Desconocido, juguetes tradicionales mexicanos, 22 de diciembre de 2016, leída 2026-12-09",
+}
+GAMES2 = [
+ ("AR/juegos","pato","billiken","Pato"),("AR/juegos","pato","argentina-pato","Pato"),
+ ("AR/juegos","carreras cuadreras","billiken","Cuadreras"),("AR/juegos","sortija","billiken","Sortija"),
+ ("AR/juegos","sapo","billiken","Sapo"),
+ ("MX/juegos","ulama","cultura-mx","Ulamaliztli"),("MX/juegos","uárukua ch'anakua","cultura-mx","Uárukua ch'anakua (pelota purépecha)"),
+ ("MX/juegos","timbomba","cultura-mx","Kimbomba"),("MX/juegos","bolillo","cultura-mx","Bolillo"),
+ ("MX/juegos","huayal","cultura-mx","Huayal"),("MX/juegos","ariweta","cultura-mx","Ariweta"),
+ ("MX/juegos","lotería campechana","cultura-mx","Lotería campechana"),("MX/juegos","escondidas","cultura-mx","Escondidas"),
+ ("MX/juegos","encantados","cultura-mx","Encantados"),("MX/juegos","juego de la cebolla","cultura-mx","Juego de la cebolla"),
+ ("MX/juegos","la víbora de la mar","cultura-mx","Víbora de la mar"),("MX/juegos","piedra, papel o tijera","cultura-mx","Piedra, papel o tijera"),
+ ("MX/juegos","balero","mxdesc-juguetes","Balero"),("MX/juegos","trompo","mxdesc-juguetes","Trompo"),
+ ("MX/juegos","pirinola","mxdesc-juguetes","Pirinola"),("MX/juegos","yoyo","mxdesc-juguetes","Yoyo"),
+ ("MX/juegos","lotería","mxdesc-juguetes","Lotería"),("MX/juegos","canicas","mxdesc-juguetes","Canicas"),
+ ("MX/juegos","hoyito","mxdesc-juguetes","Hoyito"),
+]
+
+# (b) Brand board games, gen-2026-12-09-04 (Opus 5.5). Generic games sold under a brand
+# ("Dominó Ronda", "Damas chinas Montecarlo") are left out: the cue would be the generic game.
+# Each kept name needs the publisher's page in step 3.
+BRAND = {
+ "CO/juegos": ["Parqués", "Cucunubá", "Tejo de mesa", "Concéntrese"],
+ "MX/juegos": ["Turista", "Maratón", "Lotería Don Clemente", "Toma Todo", "Basta", "Futbolito"],
+ "AR/juegos": ["TEG", "Estanciero", "Carrera de Mente", "Burako", "Dígalo con Mímica", "Tutti Frutti", "Pictogramas", "Generala", "Chinchón"],
+}
+
+# (c) DAMER, second sample for the games slots: 135 seed words chosen by the session (game words
+# and the alphabetic word wheel around them), 2,178 entries read on 2026-12-09 in the built-in browser.
+# Kept: a game sense marked for exactly one study country (strict C3). 'bolilla' (= bolitas) and
+# 'pallana' (= payana) are variants of names already in the list; 'golosa' was already proposed.
+DAMER2 = [
+ ("AR/juegos","capichuá","capichuá","Ar:NE","juego infantil de cinco piedras"),
+ ("AR/juegos","lota","lota","Bo, Ar:NO","juego casero de cartones con números"),
+ ("AR/juegos","mbopa","mbopa","Ar:NE","juego infantil de persecución"),
+ ("MX/juegos","chingolingo","chingolingo","Mx, Gu, Ho, ES","juego de dados"),
+ ("CO/juegos","golosa","golosa","Co","rayuela"),
+]

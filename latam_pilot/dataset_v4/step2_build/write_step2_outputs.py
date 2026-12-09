@@ -37,6 +37,7 @@ def lemma_of(c):
 
 def freq(c, country):
     l = lemma_of(c)
+    if l not in corpes and lemma_of(c.lower()) in corpes: l = lemma_of(c.lower())
     if len(l.split()) > 1: return None, 'varias palabras: sin medir'
     r = corpes.get(l)
     if r is None: return None, 'no consultado'
@@ -53,6 +54,7 @@ for d in merged:
     elif prior.startswith('reserva'): res = 'reserva del paso 1, propuesto de nuevo'
     elif prior.startswith('descartado'): res = 'descartado en el paso 1'
     else: res = 'candidato (pendiente del paso 3)'
+    if d['src'] == ['latamgpt'] and any('no pasa a la lista' in n for n in d['notes']): res = 'anotado, no pasa a la lista (internacional)'
     notes = list(d['notes'])
     if prior and d['prior_slot'] != slot: notes.append(f"en el paso 1 estaba en {d['prior_slot']}")
     if prior.startswith('descartado') and d['prior_why']: notes.append('paso 1: ' + d['prior_why'])

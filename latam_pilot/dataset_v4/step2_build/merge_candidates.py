@@ -9,7 +9,7 @@ import csv, os, sys, unicodedata, re, json
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from choclo_picks import PICKS
-from sources import MODEL, DAMER, OFFICIAL, GAMES
+from sources import MODEL, DAMER, OFFICIAL, GAMES, GAMES2, BRAND, DAMER2
 V4 = os.path.join(HERE, '..', '')
 
 def norm(s):
@@ -24,7 +24,7 @@ ALIAS = {'huaraches':'huarache','sopes':'sope','tlacoyos':'tlacoyo','gorditas':'
  'escamoles':'escamol','entomatadas':'entomatada','marquesitas':'marquesita','empanadas':'empanada','tallarines':'tallarin','facturas':'factura',
  'chiles en nogada':'chile en nogada','fugazza':'fugazzeta','fugazzetta':'fugazzeta','fugazza con queso':'fugazzeta','conicet':'conicet','turista':'turista',
  'estanciero':'estanciero','camion':'camion','gato cuyano':'gato','tacos al pastor':'taco al pastor','canicas':'canica','bolitas':'bolita','pelanga':'pelanga',
- 'mute santandereano':'mute','chirimia':'chirimia','arepa con queso':'arepa con queso'}
+ 'mute santandereano':'mute','kimbomba':'timbomba','buraco':'burako','arepas':'arepa','juego de las escondidas':'escondida','juego de las canicas':'canica','juego de la rana':'rana','escondidas':'escondida','yo-yo':'yoyo','chirimia':'chirimia','arepa con queso':'arepa con queso'}
 def key(s):
     n = norm(s)
     return ALIAS.get(n, n)
@@ -74,6 +74,30 @@ for (slot, cand, name) in OFFICIAL:
     add(slot, cand, 'official-list', '', f"listado oficial: {name}")
 for (slot, cand, name) in GAMES:
     add(slot, cand, 'written-list', '', f"lista escrita de juegos: '{name}'")
+for (slot, cand, sid, name) in GAMES2:
+    add(slot, cand, 'written-list', '', f"lista escrita ({sid}): '{name}'")
+for slot, l in BRAND.items():
+    for cand in l:
+        add(slot, cand, 'claude-opus-5.5', f"gen-2026-12-09-04-{slot[:2]}-juegos-marca", 'juego de mesa de marca: falta la página del editor (paso 3)')
+# DAMER, second sample (session-chosen seeds, see the step-2 report): games marked for one study country.
+for (slot, cand, head, marks, gloss) in DAMER2:
+    add(slot, cand, 'dictionary', '', f"DAMER '{head}' [{marks}]: {gloss}")
+# LatamGPT stream: gen-2026-12-09-03 (Copuchat). Every item is logged. International genres and
+# brand games with no tie to one country are logged but kept out of the slot lists.
+LG_INTL = {'merengue','salsa','reggaeton','rock','pop','hip-hop','ludo','damas','ajedrez','domino','jenga','monopoly','scrabble',
+           'parchis','uno','canasta','clue','pictionary','bolero','flan','churros','ceviche','juego de la oca','el juego de la oca'}
+LG_TYPE = {'platos':'platos','instituciones':'instituciones','musica':'música','juegos':'juegos','dialecto':'dialecto'}
+lg = json.load(open(os.path.join(V4, 'generation_log', 'gen-2026-12-09-03_raw.json'), encoding='utf-8'))
+LG_SKIP = {'Cartas (Truco, Brisca, etc.)': 'no es un candidato único'}
+for pid, v in lg.items():
+    c, t = pid.split('-')
+    slot = f'{c}/{LG_TYPE[t]}'
+    for item in dict.fromkeys(v['lines']):
+        if item in LG_SKIP: continue
+        cand = item
+        note = ''
+        if norm(cand) in LG_INTL: note = 'LatamGPT: internacional o compartido, sin vínculo con un solo país (anotado, no pasa a la lista)'
+        add(slot, cand, 'latamgpt', f'gen-2026-12-09-03-{pid}', note)
 TYPE_ID = {'platos':'platos','instituciones':'instituciones','música':'musica','juegos':'juegos','dialecto':'dialecto'}
 for slot, l in MODEL.items():
     for cand in l:

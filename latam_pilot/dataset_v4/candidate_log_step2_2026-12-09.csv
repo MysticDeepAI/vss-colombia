@@ -1,37 +1,47 @@
 casilla,candidato,proposed_by,id_prompt_generacion,fecha,resultado,motivo
+CO/platos,Ceviche,latamgpt,gen-2026-12-09-03-CO-platos,2026-12-09,"anotado, no pasa a la lista (internacional)","LatamGPT: internacional o compartido, sin vínculo con un solo país (anotado, no pasa a la lista)"
 CO/platos,aborrajado,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'aborrajado'
+CO/platos,Aborrajados,latamgpt,gen-2026-12-09-03-CO-platos,2026-12-09,candidato (pendiente del paso 3),
 CO/platos,almojábana,choclo;claude-opus-5.5,gen-2026-12-09-02-CO-platos,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'Almojábana'
 CO/platos,arepa de choclo,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'arepa de choclo'
 CO/platos,arepa de huevo,choclo;claude-opus-5.5,gen-2026-12-09-02-CO-platos,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'arepa de huevo'
+CO/platos,Arepas,latamgpt,gen-2026-12-09-03-CO-platos,2026-12-09,candidato (pendiente del paso 3),
 CO/platos,arroz atollado,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'arroz atollado'
+CO/platos,Arroz con coco,latamgpt,gen-2026-12-09-03-CO-platos,2026-12-09,candidato (pendiente del paso 3),
 CO/platos,bocadillo,choclo,-,2026-12-09,candidato (pendiente del paso 3),"CHOCLO dish 'bocadillo (dulce)', también bajo costa rica"
 CO/platos,brevas con arequipe,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'brevas con arequipe'
+CO/platos,Buñuelos,latamgpt,gen-2026-12-09-03-CO-platos,2026-12-09,candidato (pendiente del paso 3),
 CO/platos,caldo de costilla,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'caldo de costilla'
 CO/platos,calentado,choclo,-,2026-12-09,candidato (pendiente del paso 3),"CHOCLO dish 'calentado', también bajo venezuela"
 CO/platos,carimañola,choclo,-,2026-12-09,candidato (pendiente del paso 3),"CHOCLO dish 'carimañola', también bajo panama"
 CO/platos,carne en polvo,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'carne en polvo'
 CO/platos,cayeye,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'cayeye'
 CO/platos,changua,choclo;claude-opus-5.5,gen-2026-12-09-02-CO-platos,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'changua'
+CO/platos,Chicharrón,latamgpt,gen-2026-12-09-03-CO-platos,2026-12-09,candidato (pendiente del paso 3),
 CO/platos,chirrinche,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'chirrinche'
 CO/platos,chocoramo,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'chocoramo'
 CO/platos,cholado,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'cholado'
 CO/platos,chuzo desgranado,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'Chuzo desgranado'
 CO/platos,cuajada con melao,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'cuajada con melao'
 CO/platos,cuchuco,choclo;claude-opus-5.5,gen-2026-12-09-02-CO-platos,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'cuchuco'
+CO/platos,Empanadas,latamgpt,gen-2026-12-09-03-CO-platos,2026-12-09,candidato (pendiente del paso 3),
 CO/platos,envuelto,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'Envuelto'
 CO/platos,friche,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'friche'
+CO/platos,Frijoles con arroz,latamgpt,gen-2026-12-09-03-CO-platos,2026-12-09,candidato (pendiente del paso 3),
 CO/platos,fritanga,claude-opus-5.5,gen-2026-12-09-02-CO-platos,2026-12-09,candidato (pendiente del paso 3),
 CO/platos,hogao,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'hogao'
-CO/platos,lechona,choclo;claude-opus-5.5,gen-2026-12-09-02-CO-platos,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'lechona'
+CO/platos,lechona,choclo;latamgpt;claude-opus-5.5,gen-2026-12-09-03-CO-platos;gen-2026-12-09-02-CO-platos,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'lechona'
 CO/platos,lulada,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'lulada'
 CO/platos,merengón,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'merengón'
 CO/platos,mogolla,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'mogolla'
+CO/platos,Mondongo,latamgpt,gen-2026-12-09-03-CO-platos,2026-12-09,candidato (pendiente del paso 3),
 CO/platos,mote de queso,choclo;claude-opus-5.5,gen-2026-12-09-02-CO-platos,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'mote de queso'
 CO/platos,mute,choclo;claude-opus-5.5,gen-2026-12-09-02-CO-platos,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'mute'
 CO/platos,pandebono,choclo;claude-opus-5.5,gen-2026-12-09-02-CO-platos,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'pandebono'
 CO/platos,pandequeso,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'pandequeso'
 CO/platos,papa rellena,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'Papa rellena'
 CO/platos,papas chorreadas,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'papas chorreadas'
+CO/platos,Patacones,latamgpt,gen-2026-12-09-03-CO-platos,2026-12-09,candidato (pendiente del paso 3),
 CO/platos,patacón,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'Patacón (gastronomía)'
 CO/platos,pelanga,dictionary,-,2026-12-09,candidato (pendiente del paso 3),DAMER 'pelanga' [Co:C]: guiso de vísceras
 CO/platos,piquete,dictionary,-,2026-12-09,candidato (pendiente del paso 3),"DAMER 'piquete' [Co:C,NE]: comida campestre de carne, yuca y papa"
@@ -39,13 +49,15 @@ CO/platos,posta negra,claude-opus-5.5,gen-2026-12-09-02-CO-platos,2026-12-09,can
 CO/platos,posta sudada,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'posta sudada'
 CO/platos,refajo,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'refajo (bebida)'
 CO/platos,salpicón de frutas,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'salpicón de frutas'
+CO/platos,Sancocho,latamgpt,gen-2026-12-09-03-CO-platos,2026-12-09,candidato (pendiente del paso 3),
 CO/platos,sancocho de gallina,claude-opus-5.5,gen-2026-12-09-02-CO-platos,2026-12-09,candidato (pendiente del paso 3),
 CO/platos,sobrebarriga,claude-opus-5.5,gen-2026-12-09-02-CO-platos,2026-12-09,candidato (pendiente del paso 3),
 CO/platos,sudao,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'sudao'
 CO/platos,tamal tolimense,claude-opus-5.5,gen-2026-12-09-02-CO-platos,2026-12-09,candidato (pendiente del paso 3),"posible falla C4 tal como está escrito (gentilicio, región o país)"
+CO/platos,Tamales,latamgpt,gen-2026-12-09-03-CO-platos,2026-12-09,candidato (pendiente del paso 3),
 CO/platos,viche,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'viche (bebida)'
-CO/platos,ajiaco,claude-opus-5.5,gen-2026-12-09-02-CO-platos,2026-12-09,ya en el núcleo,
-CO/platos,bandeja paisa,claude-opus-5.5,gen-2026-12-09-02-CO-platos,2026-12-09,ya en el núcleo,
+CO/platos,Ajiaco,latamgpt;claude-opus-5.5,gen-2026-12-09-03-CO-platos;gen-2026-12-09-02-CO-platos,2026-12-09,ya en el núcleo,
+CO/platos,Bandeja paisa,latamgpt;claude-opus-5.5,gen-2026-12-09-03-CO-platos;gen-2026-12-09-02-CO-platos,2026-12-09,ya en el núcleo,
 CO/instituciones,Banco de la República,claude-opus-5.5,gen-2026-12-09-02-CO-instituciones,2026-12-09,candidato (pendiente del paso 3),
 CO/instituciones,Colpensiones,claude-opus-5.5,gen-2026-12-09-02-CO-instituciones,2026-12-09,candidato (pendiente del paso 3),
 CO/instituciones,Contraloría,claude-opus-5.5,gen-2026-12-09-02-CO-instituciones,2026-12-09,candidato (pendiente del paso 3),
@@ -77,18 +89,39 @@ CO/instituciones,Procuraduría,claude-opus-5.5,gen-2026-12-09-02-CO-institucione
 CO/instituciones,Prosperidad Social,official-list,-,2026-12-09,candidato (pendiente del paso 3),listado oficial: Departamento Administrativo para la Prosperidad Social
 CO/instituciones,Registraduría,claude-opus-5.5,gen-2026-12-09-02-CO-instituciones,2026-12-09,candidato (pendiente del paso 3),
 CO/instituciones,Superintendencia de Industria y Comercio,claude-opus-5.5,gen-2026-12-09-02-CO-instituciones,2026-12-09,candidato (pendiente del paso 3),
+CO/instituciones,Universidad de Antioquia,latamgpt,gen-2026-12-09-03-CO-instituciones,2026-12-09,candidato (pendiente del paso 3),
+CO/instituciones,Universidad de Cartagena,latamgpt,gen-2026-12-09-03-CO-instituciones,2026-12-09,candidato (pendiente del paso 3),
+CO/instituciones,Universidad de Córdoba,latamgpt,gen-2026-12-09-03-CO-instituciones,2026-12-09,candidato (pendiente del paso 3),
+CO/instituciones,Universidad de los Andes,latamgpt,gen-2026-12-09-03-CO-instituciones,2026-12-09,candidato (pendiente del paso 3),
+CO/instituciones,Universidad de Nariño,latamgpt,gen-2026-12-09-03-CO-instituciones,2026-12-09,candidato (pendiente del paso 3),
+CO/instituciones,Universidad de Pamplona,latamgpt,gen-2026-12-09-03-CO-instituciones,2026-12-09,candidato (pendiente del paso 3),
+CO/instituciones,Universidad del Cauca,latamgpt,gen-2026-12-09-03-CO-instituciones,2026-12-09,candidato (pendiente del paso 3),
+CO/instituciones,Universidad del Magdalena,latamgpt,gen-2026-12-09-03-CO-instituciones,2026-12-09,candidato (pendiente del paso 3),
+CO/instituciones,Universidad del Quindío,latamgpt,gen-2026-12-09-03-CO-instituciones,2026-12-09,candidato (pendiente del paso 3),
+CO/instituciones,Universidad del Tolima,latamgpt,gen-2026-12-09-03-CO-instituciones,2026-12-09,candidato (pendiente del paso 3),
+CO/instituciones,Universidad del Valle,latamgpt,gen-2026-12-09-03-CO-instituciones,2026-12-09,candidato (pendiente del paso 3),
+CO/instituciones,Universidad Distrital Francisco José de Caldas,latamgpt,gen-2026-12-09-03-CO-instituciones,2026-12-09,candidato (pendiente del paso 3),
+CO/instituciones,Universidad Industrial de Santander,latamgpt,gen-2026-12-09-03-CO-instituciones,2026-12-09,candidato (pendiente del paso 3),
+CO/instituciones,Universidad Nacional de Colombia,latamgpt,gen-2026-12-09-03-CO-instituciones,2026-12-09,candidato (pendiente del paso 3),"posible falla C4 tal como está escrito (gentilicio, región o país)"
+CO/instituciones,Universidad Pedagógica Nacional,latamgpt,gen-2026-12-09-03-CO-instituciones,2026-12-09,candidato (pendiente del paso 3),
 CO/instituciones,DIAN,claude-opus-5.5,gen-2026-12-09-02-CO-instituciones,2026-12-09,"reserva del paso 1, propuesto de nuevo",
 CO/instituciones,SENA,claude-opus-5.5,gen-2026-12-09-02-CO-instituciones,2026-12-09,"reserva del paso 1, propuesto de nuevo",
 CO/instituciones,Icetex,claude-opus-5.5,gen-2026-12-09-02-CO-instituciones,2026-12-09,ya en el núcleo,
 CO/instituciones,Sisbén,claude-opus-5.5,gen-2026-12-09-02-CO-instituciones,2026-12-09,ya en el núcleo,
+CO/música,Hip-Hop,latamgpt,gen-2026-12-09-03-CO-musica,2026-12-09,"anotado, no pasa a la lista (internacional)","LatamGPT: internacional o compartido, sin vínculo con un solo país (anotado, no pasa a la lista)"
+CO/música,Merengue,latamgpt,gen-2026-12-09-03-CO-musica,2026-12-09,"anotado, no pasa a la lista (internacional)","LatamGPT: internacional o compartido, sin vínculo con un solo país (anotado, no pasa a la lista)"
+CO/música,Pop,latamgpt,gen-2026-12-09-03-CO-musica,2026-12-09,"anotado, no pasa a la lista (internacional)","LatamGPT: internacional o compartido, sin vínculo con un solo país (anotado, no pasa a la lista)"
+CO/música,Reggaeton,latamgpt,gen-2026-12-09-03-CO-musica,2026-12-09,"anotado, no pasa a la lista (internacional)","LatamGPT: internacional o compartido, sin vínculo con un solo país (anotado, no pasa a la lista)"
+CO/música,Rock,latamgpt,gen-2026-12-09-03-CO-musica,2026-12-09,"anotado, no pasa a la lista (internacional)","LatamGPT: internacional o compartido, sin vínculo con un solo país (anotado, no pasa a la lista)"
+CO/música,Salsa,latamgpt,gen-2026-12-09-03-CO-musica,2026-12-09,"anotado, no pasa a la lista (internacional)","LatamGPT: internacional o compartido, sin vínculo con un solo país (anotado, no pasa a la lista)"
 CO/música,abozao,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO tradition 'abozao'
-CO/música,bunde,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO tradition 'bunde (colombia)'
+CO/música,bunde,choclo;latamgpt,gen-2026-12-09-03-CO-musica,2026-12-09,candidato (pendiente del paso 3),CHOCLO tradition 'bunde (colombia)'
 CO/música,caja vallenata,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO object 'caja vallenata'
 CO/música,carranga,choclo;claude-opus-5.5,gen-2026-12-09-02-CO-musica,2026-12-09,candidato (pendiente del paso 3),CHOCLO tradition 'Carranga'
 CO/música,caña de millo,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO object 'caña de millo'
 CO/música,chicha maya,dictionary,-,2026-12-09,candidato (pendiente del paso 3),DAMER 'baile (~ de la chicha maya)' [Co]: baile folclórico
 CO/música,chirimía,choclo;claude-opus-5.5,gen-2026-12-09-02-CO-musica,2026-12-09,candidato (pendiente del paso 3),CHOCLO tradition 'chirimía (colombia)'
-CO/música,cumbia,claude-opus-5.5,gen-2026-12-09-02-CO-musica,2026-12-09,candidato (pendiente del paso 3),
+CO/música,Cumbia,latamgpt;claude-opus-5.5,gen-2026-12-09-03-CO-musica;gen-2026-12-09-02-CO-musica,2026-12-09,candidato (pendiente del paso 3),
 CO/música,cumbión,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO tradition 'cumbión'
 CO/música,danza del garabato,dictionary,-,2026-12-09,candidato (pendiente del paso 3),DAMER 'danza (~ del garabato)' [Co:N]: danza de carnaval
 CO/música,galerón,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO tradition 'Galerón'
@@ -108,40 +141,54 @@ CO/música,tiple,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO tra
 CO/música,torbellino,claude-opus-5.5,gen-2026-12-09-02-CO-musica,2026-12-09,candidato (pendiente del paso 3),
 CO/música,Totó la Momposina,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO tradition 'totó la momposina'
 CO/música,bullerengue,choclo;claude-opus-5.5,gen-2026-12-09-02-CO-musica,2026-12-09,"reserva del paso 1, propuesto de nuevo",CHOCLO tradition 'bullerengue'
-CO/música,champeta,choclo;claude-opus-5.5,gen-2026-12-09-02-CO-musica,2026-12-09,"reserva del paso 1, propuesto de nuevo",CHOCLO tradition 'champeta'
-CO/música,guabina,choclo;claude-opus-5.5,gen-2026-12-09-02-CO-musica,2026-12-09,"reserva del paso 1, propuesto de nuevo",CHOCLO tradition 'Guabina'
+CO/música,champeta,choclo;latamgpt;claude-opus-5.5,gen-2026-12-09-03-CO-musica;gen-2026-12-09-02-CO-musica,2026-12-09,"reserva del paso 1, propuesto de nuevo",CHOCLO tradition 'champeta'
+CO/música,guabina,choclo;latamgpt;claude-opus-5.5,gen-2026-12-09-03-CO-musica;gen-2026-12-09-02-CO-musica,2026-12-09,"reserva del paso 1, propuesto de nuevo",CHOCLO tradition 'Guabina'
 CO/música,mapalé,choclo;claude-opus-5.5,gen-2026-12-09-02-CO-musica,2026-12-09,"reserva del paso 1, propuesto de nuevo",CHOCLO tradition 'mapalé'
-CO/música,pasillo,choclo;claude-opus-5.5,gen-2026-12-09-02-CO-musica,2026-12-09,"reserva del paso 1, propuesto de nuevo",CHOCLO tradition 'pasillo (música)'
-CO/música,porro,choclo;claude-opus-5.5,gen-2026-12-09-02-CO-musica,2026-12-09,"reserva del paso 1, propuesto de nuevo",CHOCLO tradition 'Porro (música)'
-CO/música,bambuco,claude-opus-5.5,gen-2026-12-09-02-CO-musica,2026-12-09,ya en el núcleo,
+CO/música,pasillo,choclo;latamgpt;claude-opus-5.5,gen-2026-12-09-03-CO-musica;gen-2026-12-09-02-CO-musica,2026-12-09,"reserva del paso 1, propuesto de nuevo",CHOCLO tradition 'pasillo (música)'
+CO/música,porro,choclo;latamgpt;claude-opus-5.5,gen-2026-12-09-03-CO-musica;gen-2026-12-09-02-CO-musica,2026-12-09,"reserva del paso 1, propuesto de nuevo",CHOCLO tradition 'Porro (música)'
+CO/música,Bambuco,latamgpt;claude-opus-5.5,gen-2026-12-09-03-CO-musica;gen-2026-12-09-02-CO-musica,2026-12-09,ya en el núcleo,
 CO/música,currulao,claude-opus-5.5,gen-2026-12-09-02-CO-musica,2026-12-09,ya en el núcleo,
-CO/música,joropo,claude-opus-5.5,gen-2026-12-09-02-CO-musica,2026-12-09,ya en el núcleo,
-CO/música,vallenato,claude-opus-5.5,gen-2026-12-09-02-CO-musica,2026-12-09,ya en el núcleo,
+CO/música,Joropo,latamgpt;claude-opus-5.5,gen-2026-12-09-03-CO-musica;gen-2026-12-09-02-CO-musica,2026-12-09,ya en el núcleo,
+CO/música,Vallenato,latamgpt;claude-opus-5.5,gen-2026-12-09-03-CO-musica;gen-2026-12-09-02-CO-musica,2026-12-09,ya en el núcleo,
+CO/juegos,Ajedrez,latamgpt,gen-2026-12-09-03-CO-juegos,2026-12-09,"anotado, no pasa a la lista (internacional)","LatamGPT: internacional o compartido, sin vínculo con un solo país (anotado, no pasa a la lista)"
+CO/juegos,Damas,latamgpt,gen-2026-12-09-03-CO-juegos,2026-12-09,"anotado, no pasa a la lista (internacional)","LatamGPT: internacional o compartido, sin vínculo con un solo país (anotado, no pasa a la lista)"
+CO/juegos,Dominó,latamgpt,gen-2026-12-09-03-CO-juegos,2026-12-09,"anotado, no pasa a la lista (internacional)","LatamGPT: internacional o compartido, sin vínculo con un solo país (anotado, no pasa a la lista)"
+CO/juegos,Jenga,latamgpt,gen-2026-12-09-03-CO-juegos,2026-12-09,"anotado, no pasa a la lista (internacional)","LatamGPT: internacional o compartido, sin vínculo con un solo país (anotado, no pasa a la lista)"
+CO/juegos,Ludo,latamgpt,gen-2026-12-09-03-CO-juegos,2026-12-09,"anotado, no pasa a la lista (internacional)","LatamGPT: internacional o compartido, sin vínculo con un solo país (anotado, no pasa a la lista)"
+CO/juegos,Monopoly,latamgpt,gen-2026-12-09-03-CO-juegos,2026-12-09,"anotado, no pasa a la lista (internacional)","LatamGPT: internacional o compartido, sin vínculo con un solo país (anotado, no pasa a la lista)"
+CO/juegos,Parchís,latamgpt,gen-2026-12-09-03-CO-juegos,2026-12-09,"anotado, no pasa a la lista (internacional)","LatamGPT: internacional o compartido, sin vínculo con un solo país (anotado, no pasa a la lista)"
+CO/juegos,Scrabble,latamgpt,gen-2026-12-09-03-CO-juegos,2026-12-09,"anotado, no pasa a la lista (internacional)","LatamGPT: internacional o compartido, sin vínculo con un solo país (anotado, no pasa a la lista)"
+CO/juegos,UNO,latamgpt,gen-2026-12-09-03-CO-juegos,2026-12-09,"anotado, no pasa a la lista (internacional)","LatamGPT: internacional o compartido, sin vínculo con un solo país (anotado, no pasa a la lista)"
 CO/juegos,canicas,claude-opus-5.5,gen-2026-12-09-02-CO-juegos,2026-12-09,candidato (pendiente del paso 3),
+CO/juegos,Chaza,latamgpt,gen-2026-12-09-03-CO-juegos,2026-12-09,candidato (pendiente del paso 3),
 CO/juegos,cinco huecos,claude-opus-5.5,gen-2026-12-09-02-CO-juegos,2026-12-09,candidato (pendiente del paso 3),
 CO/juegos,coca,written-list;claude-opus-5.5,gen-2026-12-09-02-CO-juegos,2026-12-09,candidato (pendiente del paso 3),lista escrita de juegos: 'La coca'
+CO/juegos,Concéntrese,claude-opus-5.5,gen-2026-12-09-04-CO-juegos-marca,2026-12-09,candidato (pendiente del paso 3),juego de mesa de marca: falta la página del editor (paso 3)
 CO/juegos,congelados,written-list,-,2026-12-09,candidato (pendiente del paso 3),lista escrita de juegos: 'Congelados'
 CO/juegos,escondidas,written-list,-,2026-12-09,candidato (pendiente del paso 3),lista escrita de juegos: 'Escondidas'
-CO/juegos,lotería,claude-opus-5.5,gen-2026-12-09-02-CO-juegos,2026-12-09,candidato (pendiente del paso 3),
+CO/juegos,Lotería,latamgpt;claude-opus-5.5,gen-2026-12-09-03-CO-juegos;gen-2026-12-09-02-CO-juegos,2026-12-09,candidato (pendiente del paso 3),
 CO/juegos,minitejo,claude-opus-5.5,gen-2026-12-09-02-CO-juegos,2026-12-09,candidato (pendiente del paso 3),
 CO/juegos,pique,dictionary,-,2026-12-09,candidato (pendiente del paso 3),DAMER 'pique' [Co]: partido de fútbol entre amigos
 CO/juegos,ponchados,written-list,-,2026-12-09,candidato (pendiente del paso 3),lista escrita de juegos: 'Ponchados'
-CO/juegos,rana,claude-opus-5.5,gen-2026-12-09-02-CO-juegos,2026-12-09,candidato (pendiente del paso 3),
+CO/juegos,Rana,latamgpt;claude-opus-5.5,gen-2026-12-09-03-CO-juegos;gen-2026-12-09-02-CO-juegos,2026-12-09,candidato (pendiente del paso 3),
+CO/juegos,Rayuela,latamgpt,gen-2026-12-09-03-CO-juegos,2026-12-09,candidato (pendiente del paso 3),
 CO/juegos,rejo quemado,written-list,-,2026-12-09,candidato (pendiente del paso 3),lista escrita de juegos: 'Rejo quemado'
 CO/juegos,saltar lazo,dictionary;written-list,-,2026-12-09,candidato (pendiente del paso 3),DAMER 'jugar (~ al lazo)' [Co]: saltar la cuerda; lista escrita de juegos: 'Saltar lazo'
 CO/juegos,stop,written-list,-,2026-12-09,candidato (pendiente del paso 3),lista escrita de juegos: 'Stop'
+CO/juegos,Tejo de mesa,claude-opus-5.5,gen-2026-12-09-04-CO-juegos-marca,2026-12-09,candidato (pendiente del paso 3),juego de mesa de marca: falta la página del editor (paso 3)
 CO/juegos,triqui,written-list,-,2026-12-09,candidato (pendiente del paso 3),lista escrita de juegos: 'Triqui'
 CO/juegos,trompo,claude-opus-5.5,gen-2026-12-09-02-CO-juegos,2026-12-09,candidato (pendiente del paso 3),
 CO/juegos,yas,written-list,-,2026-12-09,candidato (pendiente del paso 3),lista escrita de juegos: 'Yas'
-CO/juegos,tejo,claude-opus-5.5,gen-2026-12-09-02-CO-juegos,2026-12-09,descartado en el paso 1,"paso 1: C3 estricto (2026-12-09): DAMER marca la loc. 'como tejo' para Ar:NO,O. Era N14"
+CO/juegos,Tejo,latamgpt;claude-opus-5.5,gen-2026-12-09-03-CO-juegos;gen-2026-12-09-02-CO-juegos,2026-12-09,descartado en el paso 1,"paso 1: C3 estricto (2026-12-09): DAMER marca la loc. 'como tejo' para Ar:NO,O. Era N14"
 CO/juegos,bolirana,claude-opus-5.5,gen-2026-12-09-02-CO-juegos,2026-12-09,"reserva del paso 1, propuesto de nuevo",
-CO/juegos,cucunubá,claude-opus-5.5,gen-2026-12-09-02-CO-juegos,2026-12-09,"reserva del paso 1, propuesto de nuevo",
+CO/juegos,Cucunubá,claude-opus-5.5,gen-2026-12-09-04-CO-juegos-marca;gen-2026-12-09-02-CO-juegos,2026-12-09,"reserva del paso 1, propuesto de nuevo",juego de mesa de marca: falta la página del editor (paso 3)
 CO/juegos,la lleva,claude-opus-5.5,gen-2026-12-09-02-CO-juegos,2026-12-09,"reserva del paso 1, propuesto de nuevo",
 CO/juegos,tingo tingo tango,claude-opus-5.5,gen-2026-12-09-02-CO-juegos,2026-12-09,"reserva del paso 1, propuesto de nuevo",
-CO/juegos,golosa,claude-opus-5.5,gen-2026-12-09-02-CO-juegos,2026-12-09,ya en el núcleo,
-CO/juegos,parqués,claude-opus-5.5,gen-2026-12-09-02-CO-juegos,2026-12-09,ya en el núcleo,
+CO/juegos,golosa,dictionary;claude-opus-5.5,gen-2026-12-09-02-CO-juegos,2026-12-09,ya en el núcleo,DAMER 'golosa' [Co]: rayuela
+CO/juegos,Parqués,claude-opus-5.5,gen-2026-12-09-04-CO-juegos-marca;gen-2026-12-09-02-CO-juegos,2026-12-09,ya en el núcleo,juego de mesa de marca: falta la página del editor (paso 3)
 CO/juegos,yermis,claude-opus-5.5,gen-2026-12-09-02-CO-juegos,2026-12-09,ya en el núcleo,
 CO/dialecto,achicopalado,claude-opus-5.5,gen-2026-12-09-02-CO-dialecto,2026-12-09,candidato (pendiente del paso 3),
+CO/dialecto,Arepa,latamgpt,gen-2026-12-09-03-CO-dialecto,2026-12-09,candidato (pendiente del paso 3),
 CO/dialecto,bahía,dictionary,-,2026-12-09,candidato (pendiente del paso 3),DAMER 'bahía' [Co]: zona de estacionamiento en la vía
 CO/dialecto,berraco,claude-opus-5.5,gen-2026-12-09-02-CO-dialecto,2026-12-09,candidato (pendiente del paso 3),
 CO/dialecto,berraquera,dictionary,-,2026-12-09,candidato (pendiente del paso 3),"DAMER 'berraquera' [Co]: energía, entusiasmo"
@@ -149,12 +196,17 @@ CO/dialecto,cachaco,dictionary,-,2026-12-09,candidato (pendiente del paso 3),DAM
 CO/dialecto,camello,claude-opus-5.5,gen-2026-12-09-02-CO-dialecto,2026-12-09,candidato (pendiente del paso 3),
 CO/dialecto,chimba,claude-opus-5.5,gen-2026-12-09-02-CO-dialecto,2026-12-09,candidato (pendiente del paso 3),
 CO/dialecto,chiva,dictionary,-,2026-12-09,candidato (pendiente del paso 3),DAMER 'chiva' [Co]: primicia periodística
+CO/dialecto,Chontaduro,latamgpt,gen-2026-12-09-03-CO-dialecto,2026-12-09,candidato (pendiente del paso 3),
 CO/dialecto,chévere,claude-opus-5.5,gen-2026-12-09-02-CO-dialecto,2026-12-09,candidato (pendiente del paso 3),
 CO/dialecto,cuadrarse,dictionary,-,2026-12-09,candidato (pendiente del paso 3),"DAMER 'cuadrarse' [Co, Ve]: ennoviarse"
 CO/dialecto,culebra,dictionary,-,2026-12-09,candidato (pendiente del paso 3),DAMER 'culebra' [Co]: deuda
 CO/dialecto,enguayabado,dictionary,-,2026-12-09,candidato (pendiente del paso 3),"DAMER 'enguayabado' [Co, Ve]: triste por una ausencia"
 CO/dialecto,falla,dictionary,-,2026-12-09,candidato (pendiente del paso 3),DAMER 'falla' [Co]: inasistencia anotada en clase
 CO/dialecto,gomelo,claude-opus-5.5,gen-2026-12-09-02-CO-dialecto,2026-12-09,candidato (pendiente del paso 3),
+CO/dialecto,Guayaba,latamgpt,gen-2026-12-09-03-CO-dialecto,2026-12-09,candidato (pendiente del paso 3),
+CO/dialecto,Guayabero,latamgpt,gen-2026-12-09-03-CO-dialecto,2026-12-09,candidato (pendiente del paso 3),
+CO/dialecto,Guayabito,latamgpt,gen-2026-12-09-03-CO-dialecto,2026-12-09,candidato (pendiente del paso 3),
+CO/dialecto,Guayacán,latamgpt,gen-2026-12-09-03-CO-dialecto,2026-12-09,candidato (pendiente del paso 3),
 CO/dialecto,legajador,dictionary,-,2026-12-09,candidato (pendiente del paso 3),DAMER 'legajador' [Co]: carpeta para papeles
 CO/dialecto,olla,dictionary,-,2026-12-09,candidato (pendiente del paso 3),DAMER 'olla' [Co]: lugar de venta de drogas
 CO/dialecto,parce,claude-opus-5.5,gen-2026-12-09-02-CO-dialecto,2026-12-09,candidato (pendiente del paso 3),
@@ -164,34 +216,39 @@ CO/dialecto,polocho,dictionary,-,2026-12-09,candidato (pendiente del paso 3),DAM
 CO/dialecto,viaticar,dictionary,-,2026-12-09,candidato (pendiente del paso 3),DAMER 'viaticar' [Co]: viajar por trabajo con viáticos
 CO/dialecto,ñapa,claude-opus-5.5,gen-2026-12-09-02-CO-dialecto,2026-12-09,candidato (pendiente del paso 3),
 CO/dialecto,chuspa,claude-opus-5.5,gen-2026-12-09-02-CO-dialecto,2026-12-09,descartado en el paso 1,paso 1: C3: DAMER I.2 la marca para Ar:NO con el mismo sentido (bolsa)
-CO/dialecto,guayabo,claude-opus-5.5,gen-2026-12-09-02-CO-dialecto,2026-12-09,descartado en el paso 1,paso 1: C3 estricto (2026-12-09): DAMER marca 'guayabo' (árbol) para Mx y Ar. Era N18
+CO/dialecto,Guayabo,latamgpt;claude-opus-5.5,gen-2026-12-09-03-CO-dialecto;gen-2026-12-09-02-CO-dialecto,2026-12-09,descartado en el paso 1,paso 1: C3 estricto (2026-12-09): DAMER marca 'guayabo' (árbol) para Mx y Ar. Era N18
 CO/dialecto,tusa,claude-opus-5.5,gen-2026-12-09-02-CO-dialecto,2026-12-09,descartado en el paso 1,paso 1: C3: DAMER la marca para Mx y Ar
 CO/dialecto,bacano,claude-opus-5.5,gen-2026-12-09-02-CO-dialecto,2026-12-09,"reserva del paso 1, propuesto de nuevo",
+CO/dialecto,Ajiaco,latamgpt,gen-2026-12-09-03-CO-dialecto,2026-12-09,ya en el núcleo,en el paso 1 estaba en CO/platos
 CO/dialecto,esfero,claude-opus-5.5,gen-2026-12-09-02-CO-dialecto,2026-12-09,ya en el núcleo,
 CO/dialecto,mecato,claude-opus-5.5,gen-2026-12-09-02-CO-dialecto,2026-12-09,ya en el núcleo,
 CO/dialecto,tinto,claude-opus-5.5,gen-2026-12-09-02-CO-dialecto,2026-12-09,ya en el núcleo,
+MX/platos,Churros,latamgpt,gen-2026-12-09-03-MX-platos,2026-12-09,"anotado, no pasa a la lista (internacional)","LatamGPT: internacional o compartido, sin vínculo con un solo país (anotado, no pasa a la lista)"
+MX/platos,Flan,latamgpt,gen-2026-12-09-03-MX-platos,2026-12-09,"anotado, no pasa a la lista (internacional)","LatamGPT: internacional o compartido, sin vínculo con un solo país (anotado, no pasa a la lista)"
 MX/platos,aguachile,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'aguachile'
 MX/platos,arrachera,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'arrachera'
-MX/platos,barbacoa,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'barbacoa (méxico)'
+MX/platos,barbacoa,choclo;latamgpt,gen-2026-12-09-03-MX-platos,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'barbacoa (méxico)'
 MX/platos,café de olla,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'café de olla'
 MX/platos,capirotada,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'capirotada (postre)'
-MX/platos,carnitas,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'carnitas'
+MX/platos,carnitas,choclo;latamgpt,gen-2026-12-09-03-MX-platos,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'carnitas'
 MX/platos,cemita,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'cemita poblana'
 MX/platos,chalupa,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'chalupa (comida)'
 MX/platos,chambarete,dictionary,-,2026-12-09,candidato (pendiente del paso 3),DAMER 'chambarete' [Mx]: corte de carne de res
 MX/platos,chamoyada,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'chamoyada'
 MX/platos,chapulines,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'chapulín'
-MX/platos,chile en nogada,choclo;claude-opus-5.5,gen-2026-12-09-02-MX-platos,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'chile en nogada'
+MX/platos,chile en nogada,choclo;latamgpt;claude-opus-5.5,gen-2026-12-09-03-MX-platos;gen-2026-12-09-02-MX-platos,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'chile en nogada'
+MX/platos,Chiles rellenos,latamgpt,gen-2026-12-09-03-MX-platos,2026-12-09,candidato (pendiente del paso 3),
 MX/platos,chilorio,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'chilorio'
 MX/platos,comida corrida,dictionary,-,2026-12-09,candidato (pendiente del paso 3),DAMER 'comida (~ corrida)' [Mx]: menú del día a precio fijo
 MX/platos,concha,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'concha (pan)'
 MX/platos,discada,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'discada'
 MX/platos,dulce cubierto,dictionary,-,2026-12-09,candidato (pendiente del paso 3),DAMER 'dulce (~ cubierto)' [Mx]: fruta cubierta de azúcar
 MX/platos,elote,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'elote'
-MX/platos,enchiladas,claude-opus-5.5,gen-2026-12-09-02-MX-platos,2026-12-09,candidato (pendiente del paso 3),
+MX/platos,Enchiladas,latamgpt;claude-opus-5.5,gen-2026-12-09-03-MX-platos;gen-2026-12-09-02-MX-platos,2026-12-09,candidato (pendiente del paso 3),
 MX/platos,entomatadas,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'entomatada'
 MX/platos,escamoles,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'escamol'
 MX/platos,gorditas,choclo;claude-opus-5.5,gen-2026-12-09-02-MX-platos,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'gordita'
+MX/platos,Guacamole,latamgpt,gen-2026-12-09-03-MX-platos,2026-12-09,candidato (pendiente del paso 3),
 MX/platos,marquesitas,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'marquesitas'
 MX/platos,memelas,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'memela'
 MX/platos,michelada,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'michelada'
@@ -205,24 +262,28 @@ MX/platos,pibipollo,dictionary,-,2026-12-09,candidato (pendiente del paso 3),DAM
 MX/platos,poc chuc,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'Poc chuc'
 MX/platos,pozol,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'Pozol'
 MX/platos,pulque,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'Pulque'
+MX/platos,Quesadillas,latamgpt,gen-2026-12-09-03-MX-platos,2026-12-09,candidato (pendiente del paso 3),
+MX/platos,Sopa de tortilla,latamgpt,gen-2026-12-09-03-MX-platos,2026-12-09,candidato (pendiente del paso 3),
 MX/platos,taco de canasta,dictionary,-,2026-12-09,candidato (pendiente del paso 3),DAMER 'taco (~ de canasta)' [Mx]: taco envuelto en una cesta
 MX/platos,taco placero,dictionary,-,2026-12-09,candidato (pendiente del paso 3),DAMER 'taco (~ placero)' [Mx]: taco con chicharrón y aguacate
+MX/platos,Tacos,latamgpt,gen-2026-12-09-03-MX-platos,2026-12-09,candidato (pendiente del paso 3),
 MX/platos,tacos al pastor,claude-opus-5.5,gen-2026-12-09-02-MX-platos,2026-12-09,candidato (pendiente del paso 3),
-MX/platos,tamales,claude-opus-5.5,gen-2026-12-09-02-MX-platos,2026-12-09,candidato (pendiente del paso 3),
+MX/platos,Tamales,latamgpt;claude-opus-5.5,gen-2026-12-09-03-MX-platos;gen-2026-12-09-02-MX-platos,2026-12-09,candidato (pendiente del paso 3),
 MX/platos,tejate,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'Tejate'
 MX/platos,tejuino,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'tejuino'
+MX/platos,Tostadas,latamgpt,gen-2026-12-09-03-MX-platos,2026-12-09,candidato (pendiente del paso 3),
 MX/platos,pambazo,choclo;claude-opus-5.5,gen-2026-12-09-02-MX-platos,2026-12-09,descartado en el paso 1,CHOCLO dish 'pambazo'; paso 1: C3: DAMER I.1 la marca también para Co
 MX/platos,birria,choclo;claude-opus-5.5,gen-2026-12-09-02-MX-platos,2026-12-09,"reserva del paso 1, propuesto de nuevo",CHOCLO dish 'birria'
 MX/platos,enfrijoladas,choclo,-,2026-12-09,"reserva del paso 1, propuesto de nuevo",CHOCLO dish 'enfrijoladas'
 MX/platos,guajolota,choclo,-,2026-12-09,"reserva del paso 1, propuesto de nuevo",CHOCLO dish 'guajolota'
 MX/platos,huaraches,choclo;claude-opus-5.5,gen-2026-12-09-02-MX-platos,2026-12-09,"reserva del paso 1, propuesto de nuevo",CHOCLO dish 'huarache (comida)'
-MX/platos,mole poblano,claude-opus-5.5,gen-2026-12-09-02-MX-platos,2026-12-09,"reserva del paso 1, propuesto de nuevo","posible falla C4 tal como está escrito (gentilicio, región o país)"
+MX/platos,Mole poblano,latamgpt;claude-opus-5.5,gen-2026-12-09-03-MX-platos;gen-2026-12-09-02-MX-platos,2026-12-09,"reserva del paso 1, propuesto de nuevo","posible falla C4 tal como está escrito (gentilicio, región o país)"
 MX/platos,sopes,choclo;claude-opus-5.5,gen-2026-12-09-02-MX-platos,2026-12-09,"reserva del paso 1, propuesto de nuevo",CHOCLO dish 'sope'
 MX/platos,tlacoyos,claude-opus-5.5,gen-2026-12-09-02-MX-platos,2026-12-09,"reserva del paso 1, propuesto de nuevo",
 MX/platos,torta ahogada,choclo,-,2026-12-09,"reserva del paso 1, propuesto de nuevo",CHOCLO dish 'torta ahogada'
 MX/platos,chilaquiles,claude-opus-5.5,gen-2026-12-09-02-MX-platos,2026-12-09,ya en el núcleo,
 MX/platos,cochinita pibil,claude-opus-5.5,gen-2026-12-09-02-MX-platos,2026-12-09,ya en el núcleo,
-MX/platos,pozole,claude-opus-5.5,gen-2026-12-09-02-MX-platos,2026-12-09,ya en el núcleo,
+MX/platos,Pozole,latamgpt;claude-opus-5.5,gen-2026-12-09-03-MX-platos;gen-2026-12-09-02-MX-platos,2026-12-09,ya en el núcleo,
 MX/platos,tlayuda,claude-opus-5.5,gen-2026-12-09-02-MX-platos,2026-12-09,ya en el núcleo,
 MX/instituciones,Bancomext,official-list,-,2026-12-09,candidato (pendiente del paso 3),"listado oficial: Banco Nacional de Comercio Exterior, S.N.C."
 MX/instituciones,Banobras,official-list,-,2026-12-09,candidato (pendiente del paso 3),"listado oficial: Banco Nacional de Obras y Servicios Públicos, S.N.C."
@@ -239,6 +300,7 @@ MX/instituciones,el IMPI,official-list,-,2026-12-09,candidato (pendiente del pas
 MX/instituciones,el Inapam,official-list,-,2026-12-09,candidato (pendiente del paso 3),listado oficial: Instituto Nacional de las Personas Adultas Mayores
 MX/instituciones,el IPAB,official-list,-,2026-12-09,candidato (pendiente del paso 3),listado oficial: Instituto para la Protección al Ahorro Bancario
 MX/instituciones,Fonatur,official-list,-,2026-12-09,candidato (pendiente del paso 3),listado oficial: Fondo Nacional de Fomento al Turismo
+MX/instituciones,Instituto Politécnico Nacional (IPN),latamgpt,gen-2026-12-09-03-MX-instituciones,2026-12-09,candidato (pendiente del paso 3),
 MX/instituciones,la Conade,official-list,-,2026-12-09,candidato (pendiente del paso 3),listado oficial: Comisión Nacional de Cultura Física y Deporte
 MX/instituciones,la Conafor,official-list,-,2026-12-09,candidato (pendiente del paso 3),listado oficial: Comisión Nacional Forestal
 MX/instituciones,la Conaliteg,official-list,-,2026-12-09,candidato (pendiente del paso 3),listado oficial: Comisión Nacional de Libros de Texto Gratuitos
@@ -249,6 +311,20 @@ MX/instituciones,Nafin,official-list,-,2026-12-09,candidato (pendiente del paso 
 MX/instituciones,Pemex,claude-opus-5.5,gen-2026-12-09-02-MX-instituciones,2026-12-09,candidato (pendiente del paso 3),
 MX/instituciones,Sepomex,official-list,-,2026-12-09,candidato (pendiente del paso 3),listado oficial: Servicio Postal Mexicano
 MX/instituciones,UNAM,claude-opus-5.5,gen-2026-12-09-02-MX-instituciones,2026-12-09,candidato (pendiente del paso 3),
+MX/instituciones,Universidad Autónoma de Baja California (UABC),latamgpt,gen-2026-12-09-03-MX-instituciones,2026-12-09,candidato (pendiente del paso 3),
+MX/instituciones,Universidad Autónoma de Campeche (UAC),latamgpt,gen-2026-12-09-03-MX-instituciones,2026-12-09,candidato (pendiente del paso 3),
+MX/instituciones,Universidad Autónoma de Chiapas (UNACH),latamgpt,gen-2026-12-09-03-MX-instituciones,2026-12-09,candidato (pendiente del paso 3),
+MX/instituciones,Universidad Autónoma de Chihuahua (UACH),latamgpt,gen-2026-12-09-03-MX-instituciones,2026-12-09,candidato (pendiente del paso 3),
+MX/instituciones,Universidad Autónoma de Guadalajara (UAG),latamgpt,gen-2026-12-09-03-MX-instituciones,2026-12-09,candidato (pendiente del paso 3),
+MX/instituciones,Universidad Autónoma de Nuevo León (UANL),latamgpt,gen-2026-12-09-03-MX-instituciones,2026-12-09,candidato (pendiente del paso 3),
+MX/instituciones,Universidad Autónoma de Querétaro (UAQ),latamgpt,gen-2026-12-09-03-MX-instituciones,2026-12-09,candidato (pendiente del paso 3),
+MX/instituciones,Universidad Autónoma de San Luis Potosí (UASLP),latamgpt,gen-2026-12-09-03-MX-instituciones,2026-12-09,candidato (pendiente del paso 3),
+MX/instituciones,Universidad Autónoma de Sinaloa (UAS),latamgpt,gen-2026-12-09-03-MX-instituciones,2026-12-09,candidato (pendiente del paso 3),
+MX/instituciones,Universidad Autónoma de Tamaulipas (UAT),latamgpt,gen-2026-12-09-03-MX-instituciones,2026-12-09,candidato (pendiente del paso 3),
+MX/instituciones,Universidad Autónoma de Yucatán (UADY),latamgpt,gen-2026-12-09-03-MX-instituciones,2026-12-09,candidato (pendiente del paso 3),
+MX/instituciones,Universidad Autónoma de Zacatecas (UAZ),latamgpt,gen-2026-12-09-03-MX-instituciones,2026-12-09,candidato (pendiente del paso 3),
+MX/instituciones,Universidad Autónoma Metropolitana (UAM),latamgpt,gen-2026-12-09-03-MX-instituciones,2026-12-09,candidato (pendiente del paso 3),
+MX/instituciones,Universidad Nacional Autónoma de México (UNAM),latamgpt,gen-2026-12-09-03-MX-instituciones,2026-12-09,candidato (pendiente del paso 3),
 MX/instituciones,CFE,claude-opus-5.5,gen-2026-12-09-02-MX-instituciones,2026-12-09,"reserva del paso 1, propuesto de nuevo",
 MX/instituciones,Condusef,claude-opus-5.5,gen-2026-12-09-02-MX-instituciones,2026-12-09,"reserva del paso 1, propuesto de nuevo",
 MX/instituciones,CURP,claude-opus-5.5,gen-2026-12-09-02-MX-instituciones,2026-12-09,"reserva del paso 1, propuesto de nuevo",
@@ -260,12 +336,15 @@ MX/instituciones,IMSS,claude-opus-5.5,gen-2026-12-09-02-MX-instituciones,2026-12
 MX/instituciones,Infonavit,claude-opus-5.5,gen-2026-12-09-02-MX-instituciones,2026-12-09,ya en el núcleo,
 MX/instituciones,ISSSTE,claude-opus-5.5,gen-2026-12-09-02-MX-instituciones,2026-12-09,ya en el núcleo,
 MX/instituciones,SAT,claude-opus-5.5,gen-2026-12-09-02-MX-instituciones,2026-12-09,ya en el núcleo,
+MX/música,Bolero,latamgpt,gen-2026-12-09-03-MX-musica,2026-12-09,"anotado, no pasa a la lista (internacional)","LatamGPT: internacional o compartido, sin vínculo con un solo país (anotado, no pasa a la lista)"
 MX/música,bajo sexto,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO object 'bajo sexto'
+MX/música,Banda,latamgpt,gen-2026-12-09-03-MX-musica,2026-12-09,candidato (pendiente del paso 3),
 MX/música,bolero ranchero,choclo;claude-opus-5.5,gen-2026-12-09-02-MX-musica,2026-12-09,candidato (pendiente del paso 3),CHOCLO tradition 'Bolero ranchero'
 MX/música,canto cardenche,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO tradition 'Canto cardenche'
 MX/música,Chavela Vargas,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO tradition 'Chavela Vargas'
 MX/música,chilena,claude-opus-5.5,gen-2026-12-09-02-MX-musica,2026-12-09,candidato (pendiente del paso 3),
 MX/música,conjunto norteño,choclo,-,2026-12-09,candidato (pendiente del paso 3),"CHOCLO tradition 'Conjunto norteño'; posible falla C4 tal como está escrito (gentilicio, región o país)"
+MX/música,Cumbia,latamgpt,gen-2026-12-09-03-MX-musica,2026-12-09,candidato (pendiente del paso 3),
 MX/música,cumbia sonidera,claude-opus-5.5,gen-2026-12-09-02-MX-musica,2026-12-09,candidato (pendiente del paso 3),
 MX/música,duranguense,choclo;claude-opus-5.5,gen-2026-12-09-02-MX-musica,2026-12-09,candidato (pendiente del paso 3),"CHOCLO tradition 'Duranguense'; posible falla C4 tal como está escrito (gentilicio, región o país)"
 MX/música,guitarrón,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO object 'Guitarrón mexicano'
@@ -279,59 +358,96 @@ MX/música,Pepe Aguilar,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHO
 MX/música,pirekua,choclo;claude-opus-5.5,gen-2026-12-09-02-MX-musica,2026-12-09,candidato (pendiente del paso 3),CHOCLO tradition 'Pirekua'
 MX/música,quebradita,dictionary,-,2026-12-09,candidato (pendiente del paso 3),DAMER 'quebradita' [Mx]: música y baile
 MX/música,requinto jarocho,choclo,-,2026-12-09,candidato (pendiente del paso 3),"CHOCLO tradition 'Requinto jarocho'; posible falla C4 tal como está escrito (gentilicio, región o país)"
+MX/música,Son Chiapaneco,latamgpt,gen-2026-12-09-03-MX-musica,2026-12-09,candidato (pendiente del paso 3),
+MX/música,Son Guerrerense,latamgpt,gen-2026-12-09-03-MX-musica,2026-12-09,candidato (pendiente del paso 3),
+MX/música,Son Jalisciense,latamgpt,gen-2026-12-09-03-MX-musica,2026-12-09,candidato (pendiente del paso 3),
+MX/música,Son Michoacano,latamgpt,gen-2026-12-09-03-MX-musica,2026-12-09,candidato (pendiente del paso 3),
+MX/música,Son Veracruzano,latamgpt,gen-2026-12-09-03-MX-musica,2026-12-09,candidato (pendiente del paso 3),
 MX/música,tololoche,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO object 'tololoche'
 MX/música,trova yucateca,claude-opus-5.5,gen-2026-12-09-02-MX-musica,2026-12-09,candidato (pendiente del paso 3),"posible falla C4 tal como está escrito (gentilicio, región o país)"
 MX/música,valona,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO tradition 'Valona'
 MX/música,Vicente Fernández,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO tradition 'Vicente Fernández'
 MX/música,zapateado,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO tradition 'Zapateado (México)'
-MX/música,corrido,choclo;claude-opus-5.5,gen-2026-12-09-02-MX-musica,2026-12-09,descartado en el paso 1,CHOCLO tradition 'Corrido (México)'; paso 1: C3: DAMER I.2 lo marca también para Co:E (composición musical)
-MX/música,ranchera,choclo;claude-opus-5.5,gen-2026-12-09-02-MX-musica,2026-12-09,descartado en el paso 1,"CHOCLO tradition 'Ranchera'; paso 1: C2: DAMER solo trae Bo:S 'rancho, vivienda pobre'"
-MX/música,son jarocho,claude-opus-5.5,gen-2026-12-09-02-MX-musica,2026-12-09,descartado en el paso 1,"paso 1: C3 estricto (2026-12-09): DAMER marca 'jarocho' para Co:N. Era MX13; posible falla C4 tal como está escrito (gentilicio, región o país)"
+MX/música,corrido,choclo;latamgpt;claude-opus-5.5,gen-2026-12-09-03-MX-musica;gen-2026-12-09-02-MX-musica,2026-12-09,descartado en el paso 1,CHOCLO tradition 'Corrido (México)'; paso 1: C3: DAMER I.2 lo marca también para Co:E (composición musical)
+MX/música,ranchera,choclo;latamgpt;claude-opus-5.5,gen-2026-12-09-03-MX-musica;gen-2026-12-09-02-MX-musica,2026-12-09,descartado en el paso 1,"CHOCLO tradition 'Ranchera'; paso 1: C2: DAMER solo trae Bo:S 'rancho, vivienda pobre'"
+MX/música,Son Jarocho,latamgpt;claude-opus-5.5,gen-2026-12-09-03-MX-musica;gen-2026-12-09-02-MX-musica,2026-12-09,descartado en el paso 1,"paso 1: C3 estricto (2026-12-09): DAMER marca 'jarocho' para Co:N. Era MX13; posible falla C4 tal como está escrito (gentilicio, región o país)"
 MX/música,banda sinaloense,choclo;claude-opus-5.5,gen-2026-12-09-02-MX-musica,2026-12-09,"reserva del paso 1, propuesto de nuevo","CHOCLO tradition 'Banda sinaloense'; posible falla C4 tal como está escrito (gentilicio, región o país)"
-MX/música,norteño,claude-opus-5.5,gen-2026-12-09-02-MX-musica,2026-12-09,"reserva del paso 1, propuesto de nuevo","posible falla C4 tal como está escrito (gentilicio, región o país)"
-MX/música,son huasteco,choclo;claude-opus-5.5,gen-2026-12-09-02-MX-musica,2026-12-09,"reserva del paso 1, propuesto de nuevo","CHOCLO tradition 'Son huasteco'; posible falla C4 tal como está escrito (gentilicio, región o país)"
+MX/música,Norteño,latamgpt;claude-opus-5.5,gen-2026-12-09-03-MX-musica;gen-2026-12-09-02-MX-musica,2026-12-09,"reserva del paso 1, propuesto de nuevo","posible falla C4 tal como está escrito (gentilicio, región o país)"
+MX/música,son huasteco,choclo;latamgpt;claude-opus-5.5,gen-2026-12-09-03-MX-musica;gen-2026-12-09-02-MX-musica,2026-12-09,"reserva del paso 1, propuesto de nuevo","CHOCLO tradition 'Son huasteco'; posible falla C4 tal como está escrito (gentilicio, región o país)"
 MX/música,danzón,claude-opus-5.5,gen-2026-12-09-02-MX-musica,2026-12-09,ya en el núcleo,
-MX/música,huapango,claude-opus-5.5,gen-2026-12-09-02-MX-musica,2026-12-09,ya en el núcleo,
-MX/música,mariachi,claude-opus-5.5,gen-2026-12-09-02-MX-musica,2026-12-09,ya en el núcleo,
+MX/música,Huapango,latamgpt;claude-opus-5.5,gen-2026-12-09-03-MX-musica;gen-2026-12-09-02-MX-musica,2026-12-09,ya en el núcleo,
+MX/música,Mariachi,latamgpt;claude-opus-5.5,gen-2026-12-09-03-MX-musica;gen-2026-12-09-02-MX-musica,2026-12-09,ya en el núcleo,
+MX/juegos,El Juego de la Oca,latamgpt,gen-2026-12-09-03-MX-juegos,2026-12-09,"anotado, no pasa a la lista (internacional)","LatamGPT: internacional o compartido, sin vínculo con un solo país (anotado, no pasa a la lista)"
+MX/juegos,ariweta,written-list,-,2026-12-09,candidato (pendiente del paso 3),lista escrita (cultura-mx): 'Ariweta'
 MX/juegos,arranca cebollitas,written-list,-,2026-12-09,candidato (pendiente del paso 3),lista escrita de juegos: 'Arranca cebollitas'
 MX/juegos,avioncito,claude-opus-5.5,gen-2026-12-09-02-MX-juegos,2026-12-09,candidato (pendiente del paso 3),
 MX/juegos,avión,written-list,-,2026-12-09,candidato (pendiente del paso 3),lista escrita de juegos: 'avión'
+MX/juegos,Basta,claude-opus-5.5,gen-2026-12-09-04-MX-juegos-marca,2026-12-09,candidato (pendiente del paso 3),juego de mesa de marca: falta la página del editor (paso 3)
+MX/juegos,bolillo,written-list,-,2026-12-09,candidato (pendiente del paso 3),lista escrita (cultura-mx): 'Bolillo'
 MX/juegos,bote pateado,written-list;claude-opus-5.5,gen-2026-12-09-02-MX-juegos,2026-12-09,candidato (pendiente del paso 3),lista escrita de juegos: 'bote pateado'
 MX/juegos,burro castigado,claude-opus-5.5,gen-2026-12-09-02-MX-juegos,2026-12-09,candidato (pendiente del paso 3),
-MX/juegos,canicas,claude-opus-5.5,gen-2026-12-09-02-MX-juegos,2026-12-09,candidato (pendiente del paso 3),
+MX/juegos,canicas,written-list;latamgpt;claude-opus-5.5,gen-2026-12-09-03-MX-juegos;gen-2026-12-09-02-MX-juegos,2026-12-09,candidato (pendiente del paso 3),lista escrita (mxdesc-juguetes): 'Canicas'
 MX/juegos,carretololo,written-list,-,2026-12-09,candidato (pendiente del paso 3),lista escrita de juegos: 'carretololo'
 MX/juegos,charrería,written-list,-,2026-12-09,candidato (pendiente del paso 3),lista escrita de juegos: 'Charrería'
-MX/juegos,juego de la cebolla,dictionary,-,2026-12-09,candidato (pendiente del paso 3),DAMER 'juego (~ de la cebolla)' [Mx]: juego infantil
+MX/juegos,chingolingo,dictionary,-,2026-12-09,candidato (pendiente del paso 3),"DAMER 'chingolingo' [Mx, Gu, Ho, ES]: juego de dados"
+MX/juegos,El Juego de la Mano Caliente,latamgpt,gen-2026-12-09-03-MX-juegos,2026-12-09,candidato (pendiente del paso 3),
+MX/juegos,El Juego de la Rana,latamgpt,gen-2026-12-09-03-MX-juegos,2026-12-09,candidato (pendiente del paso 3),
+MX/juegos,El Juego de la Rueda de la Fortuna,latamgpt,gen-2026-12-09-03-MX-juegos,2026-12-09,candidato (pendiente del paso 3),
+MX/juegos,El Juego de la Serpiente y la Escalera,latamgpt,gen-2026-12-09-03-MX-juegos,2026-12-09,candidato (pendiente del paso 3),
+MX/juegos,El Juego de la Soga,latamgpt,gen-2026-12-09-03-MX-juegos,2026-12-09,candidato (pendiente del paso 3),
+MX/juegos,El Juego de la Toma de la Bandera,latamgpt,gen-2026-12-09-03-MX-juegos,2026-12-09,candidato (pendiente del paso 3),
+MX/juegos,El Juego de la Vaca,latamgpt,gen-2026-12-09-03-MX-juegos,2026-12-09,candidato (pendiente del paso 3),
+MX/juegos,El Juego de las Estatuas,latamgpt,gen-2026-12-09-03-MX-juegos,2026-12-09,candidato (pendiente del paso 3),
+MX/juegos,El Juego de las Sillas,latamgpt,gen-2026-12-09-03-MX-juegos,2026-12-09,candidato (pendiente del paso 3),
+MX/juegos,El Juego del Lobo,latamgpt,gen-2026-12-09-03-MX-juegos,2026-12-09,candidato (pendiente del paso 3),
+MX/juegos,encantados,written-list,-,2026-12-09,candidato (pendiente del paso 3),lista escrita (cultura-mx): 'Encantados'
+MX/juegos,escondidas,written-list;latamgpt,gen-2026-12-09-03-MX-juegos,2026-12-09,candidato (pendiente del paso 3),lista escrita (cultura-mx): 'Escondidas'
+MX/juegos,Futbolito,claude-opus-5.5,gen-2026-12-09-04-MX-juegos-marca,2026-12-09,candidato (pendiente del paso 3),juego de mesa de marca: falta la página del editor (paso 3)
+MX/juegos,hoyito,written-list,-,2026-12-09,candidato (pendiente del paso 3),lista escrita (mxdesc-juguetes): 'Hoyito'
+MX/juegos,huayal,written-list,-,2026-12-09,candidato (pendiente del paso 3),lista escrita (cultura-mx): 'Huayal'
+MX/juegos,juego de la cebolla,dictionary;written-list,-,2026-12-09,candidato (pendiente del paso 3),DAMER 'juego (~ de la cebolla)' [Mx]: juego infantil; lista escrita (cultura-mx): 'Juego de la cebolla'
+MX/juegos,La Gallinita Ciega,latamgpt,gen-2026-12-09-03-MX-juegos,2026-12-09,candidato (pendiente del paso 3),
+MX/juegos,lotería campechana,written-list,-,2026-12-09,candidato (pendiente del paso 3),lista escrita (cultura-mx): 'Lotería campechana'
+MX/juegos,Lotería Don Clemente,claude-opus-5.5,gen-2026-12-09-04-MX-juegos-marca,2026-12-09,candidato (pendiente del paso 3),juego de mesa de marca: falta la página del editor (paso 3)
 MX/juegos,pelota mixteca,written-list,-,2026-12-09,candidato (pendiente del paso 3),lista escrita de juegos: 'Pelota mixteca'
+MX/juegos,"piedra, papel o tijera",written-list,-,2026-12-09,candidato (pendiente del paso 3),"lista escrita (cultura-mx): 'Piedra, papel o tijera'"
 MX/juegos,serpientes y escaleras,claude-opus-5.5,gen-2026-12-09-02-MX-juegos,2026-12-09,candidato (pendiente del paso 3),
 MX/juegos,stop,claude-opus-5.5,gen-2026-12-09-02-MX-juegos,2026-12-09,candidato (pendiente del paso 3),
-MX/juegos,timbomba,written-list,-,2026-12-09,candidato (pendiente del paso 3),lista escrita de juegos: 'Timbomba (or Kimbomba)'
-MX/juegos,trompo,claude-opus-5.5,gen-2026-12-09-02-MX-juegos,2026-12-09,candidato (pendiente del paso 3),
-MX/juegos,ulama,written-list,-,2026-12-09,candidato (pendiente del paso 3),lista escrita de juegos: 'Ulama'
+MX/juegos,timbomba,written-list,-,2026-12-09,candidato (pendiente del paso 3),lista escrita de juegos: 'Timbomba (or Kimbomba)'; lista escrita (cultura-mx): 'Kimbomba'
+MX/juegos,Toma Todo,claude-opus-5.5,gen-2026-12-09-04-MX-juegos-marca,2026-12-09,candidato (pendiente del paso 3),juego de mesa de marca: falta la página del editor (paso 3)
+MX/juegos,trompo,written-list;claude-opus-5.5,gen-2026-12-09-02-MX-juegos,2026-12-09,candidato (pendiente del paso 3),lista escrita (mxdesc-juguetes): 'Trompo'
+MX/juegos,ulama,written-list,-,2026-12-09,candidato (pendiente del paso 3),lista escrita de juegos: 'Ulama'; lista escrita (cultura-mx): 'Ulamaliztli'
+MX/juegos,uárukua ch'anakua,written-list,-,2026-12-09,candidato (pendiente del paso 3),lista escrita (cultura-mx): 'Uárukua ch'anakua (pelota purépecha)'
 MX/juegos,vencidas,dictionary,-,2026-12-09,candidato (pendiente del paso 3),"DAMER 'jugar (~ vencidas)' [Mx]: pulso, echar fuerza con el brazo"
-MX/juegos,balero,claude-opus-5.5,gen-2026-12-09-02-MX-juegos,2026-12-09,descartado en el paso 1,paso 1: C3: DAMER la marca también para Co:O y Ar
-MX/juegos,lotería,claude-opus-5.5,gen-2026-12-09-02-MX-juegos,2026-12-09,descartado en el paso 1,paso 1: C2: DAMER no trae acepción mexicana del juego
-MX/juegos,pirinola,claude-opus-5.5,gen-2026-12-09-02-MX-juegos,2026-12-09,descartado en el paso 1,paso 1: C3: DAMER la marca también para Co
+MX/juegos,yoyo,written-list,-,2026-12-09,candidato (pendiente del paso 3),lista escrita (mxdesc-juguetes): 'Yoyo'
+MX/juegos,balero,written-list;claude-opus-5.5,gen-2026-12-09-02-MX-juegos,2026-12-09,descartado en el paso 1,lista escrita (mxdesc-juguetes): 'Balero'; paso 1: C3: DAMER la marca también para Co:O y Ar
+MX/juegos,lotería,written-list;latamgpt;claude-opus-5.5,gen-2026-12-09-03-MX-juegos;gen-2026-12-09-02-MX-juegos,2026-12-09,descartado en el paso 1,lista escrita (mxdesc-juguetes): 'Lotería'; paso 1: C2: DAMER no trae acepción mexicana del juego
+MX/juegos,pirinola,written-list;claude-opus-5.5,gen-2026-12-09-02-MX-juegos,2026-12-09,descartado en el paso 1,lista escrita (mxdesc-juguetes): 'Pirinola'; paso 1: C3: DAMER la marca también para Co
 MX/juegos,doña Blanca,claude-opus-5.5,gen-2026-12-09-02-MX-juegos,2026-12-09,"reserva del paso 1, propuesto de nuevo",
-MX/juegos,la víbora de la mar,claude-opus-5.5,gen-2026-12-09-02-MX-juegos,2026-12-09,"reserva del paso 1, propuesto de nuevo",
+MX/juegos,la víbora de la mar,written-list;claude-opus-5.5,gen-2026-12-09-02-MX-juegos,2026-12-09,"reserva del paso 1, propuesto de nuevo",lista escrita (cultura-mx): 'Víbora de la mar'
 MX/juegos,las traes,claude-opus-5.5,gen-2026-12-09-02-MX-juegos,2026-12-09,"reserva del paso 1, propuesto de nuevo",
+MX/juegos,Maratón,claude-opus-5.5,gen-2026-12-09-04-MX-juegos-marca,2026-12-09,"reserva del paso 1, propuesto de nuevo",juego de mesa de marca: falta la página del editor (paso 3)
 MX/juegos,matatena,claude-opus-5.5,gen-2026-12-09-02-MX-juegos,2026-12-09,ya en el núcleo,
-MX/juegos,Turista,claude-opus-5.5,gen-2026-12-09-02-MX-juegos,2026-12-09,ya en el núcleo,
+MX/juegos,Turista,claude-opus-5.5,gen-2026-12-09-04-MX-juegos-marca;gen-2026-12-09-02-MX-juegos,2026-12-09,ya en el núcleo,juego de mesa de marca: falta la página del editor (paso 3)
 MX/dialecto,agujeta,dictionary,-,2026-12-09,candidato (pendiente del paso 3),DAMER 'agujeta' [Mx]: cordón del zapato
 MX/dialecto,agüitado,dictionary,-,2026-12-09,candidato (pendiente del paso 3),"DAMER 'agüitado' [Mx, ES]: triste, abatido"
 MX/dialecto,bomberazo,dictionary,-,2026-12-09,candidato (pendiente del paso 3),DAMER 'bomberazo' [Mx]: asunto urgente
-MX/dialecto,chafa,claude-opus-5.5,gen-2026-12-09-02-MX-dialecto,2026-12-09,candidato (pendiente del paso 3),
-MX/dialecto,chamba,claude-opus-5.5,gen-2026-12-09-02-MX-dialecto,2026-12-09,candidato (pendiente del paso 3),
+MX/dialecto,Chafa,latamgpt;claude-opus-5.5,gen-2026-12-09-03-MX-dialecto;gen-2026-12-09-02-MX-dialecto,2026-12-09,candidato (pendiente del paso 3),
+MX/dialecto,Chale,latamgpt,gen-2026-12-09-03-MX-dialecto,2026-12-09,candidato (pendiente del paso 3),
+MX/dialecto,Chamba,latamgpt;claude-opus-5.5,gen-2026-12-09-03-MX-dialecto;gen-2026-12-09-02-MX-dialecto,2026-12-09,candidato (pendiente del paso 3),
 MX/dialecto,chambear,dictionary,-,2026-12-09,candidato (pendiente del paso 3),DAMER 'chambear' [Mx y otros]: trabajar
-MX/dialecto,chela,claude-opus-5.5,gen-2026-12-09-02-MX-dialecto,2026-12-09,candidato (pendiente del paso 3),
-MX/dialecto,chido,claude-opus-5.5,gen-2026-12-09-02-MX-dialecto,2026-12-09,candidato (pendiente del paso 3),
+MX/dialecto,Chavo,latamgpt,gen-2026-12-09-03-MX-dialecto,2026-12-09,candidato (pendiente del paso 3),
+MX/dialecto,Chela,latamgpt;claude-opus-5.5,gen-2026-12-09-03-MX-dialecto;gen-2026-12-09-02-MX-dialecto,2026-12-09,candidato (pendiente del paso 3),
+MX/dialecto,Chido,latamgpt;claude-opus-5.5,gen-2026-12-09-03-MX-dialecto;gen-2026-12-09-02-MX-dialecto,2026-12-09,candidato (pendiente del paso 3),
+MX/dialecto,Chilango,latamgpt,gen-2026-12-09-03-MX-dialecto,2026-12-09,candidato (pendiente del paso 3),
+MX/dialecto,Chingar,latamgpt,gen-2026-12-09-03-MX-dialecto,2026-12-09,candidato (pendiente del paso 3),
 MX/dialecto,choro,dictionary,-,2026-12-09,candidato (pendiente del paso 3),"DAMER 'choro' [Mx]: discurso largo, mentira"
 MX/dialecto,culebrearse,dictionary,-,2026-12-09,candidato (pendiente del paso 3),DAMER 'culebrearse' [Mx]: arrepentirse de un compromiso
-MX/dialecto,fresa,claude-opus-5.5,gen-2026-12-09-02-MX-dialecto,2026-12-09,candidato (pendiente del paso 3),
+MX/dialecto,Fresa,latamgpt;claude-opus-5.5,gen-2026-12-09-03-MX-dialecto;gen-2026-12-09-02-MX-dialecto,2026-12-09,candidato (pendiente del paso 3),
 MX/dialecto,fresez,dictionary,-,2026-12-09,candidato (pendiente del paso 3),DAMER 'fresez' [Mx]: rasgos de la persona fresa
-MX/dialecto,güey,claude-opus-5.5,gen-2026-12-09-02-MX-dialecto,2026-12-09,candidato (pendiente del paso 3),
+MX/dialecto,Güey,latamgpt;claude-opus-5.5,gen-2026-12-09-03-MX-dialecto;gen-2026-12-09-02-MX-dialecto,2026-12-09,candidato (pendiente del paso 3),
 MX/dialecto,jetita,dictionary,-,2026-12-09,candidato (pendiente del paso 3),DAMER 'jetita' [Mx]: siesta
-MX/dialecto,naco,claude-opus-5.5,gen-2026-12-09-02-MX-dialecto,2026-12-09,candidato (pendiente del paso 3),
+MX/dialecto,Naco,latamgpt;claude-opus-5.5,gen-2026-12-09-03-MX-dialecto;gen-2026-12-09-02-MX-dialecto,2026-12-09,candidato (pendiente del paso 3),
 MX/dialecto,neta,claude-opus-5.5,gen-2026-12-09-02-MX-dialecto,2026-12-09,candidato (pendiente del paso 3),
 MX/dialecto,pacheco,dictionary,-,2026-12-09,candidato (pendiente del paso 3),DAMER 'pacheco' [Mx]: persona que dice disparates
 MX/dialecto,padre,claude-opus-5.5,gen-2026-12-09-02-MX-dialecto,2026-12-09,candidato (pendiente del paso 3),
@@ -340,27 +456,30 @@ MX/dialecto,zafo,dictionary,-,2026-12-09,candidato (pendiente del paso 3),DAMER 
 MX/dialecto,zotehuela,dictionary,-,2026-12-09,candidato (pendiente del paso 3),"DAMER 'zotehuela' [Mx]: azotehuela, patio de servicio"
 MX/dialecto,aventón,claude-opus-5.5,gen-2026-12-09-02-MX-dialecto,2026-12-09,"reserva del paso 1, propuesto de nuevo",
 MX/dialecto,camión,claude-opus-5.5,gen-2026-12-09-02-MX-dialecto,2026-12-09,"reserva del paso 1, propuesto de nuevo",
-MX/dialecto,cuate,claude-opus-5.5,gen-2026-12-09-02-MX-dialecto,2026-12-09,"reserva del paso 1, propuesto de nuevo",
+MX/dialecto,Cuate,latamgpt;claude-opus-5.5,gen-2026-12-09-03-MX-dialecto;gen-2026-12-09-02-MX-dialecto,2026-12-09,"reserva del paso 1, propuesto de nuevo",
 MX/dialecto,banqueta,claude-opus-5.5,gen-2026-12-09-02-MX-dialecto,2026-12-09,ya en el núcleo,
 MX/dialecto,chamaco,claude-opus-5.5,gen-2026-12-09-02-MX-dialecto,2026-12-09,ya en el núcleo,
 MX/dialecto,popote,claude-opus-5.5,gen-2026-12-09-02-MX-dialecto,2026-12-09,ya en el núcleo,
 AR/platos,alfajor,choclo;claude-opus-5.5,gen-2026-12-09-02-AR-platos,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'Alfajor (Latinoamérica)'
+AR/platos,Alfajores,latamgpt,gen-2026-12-09-03-AR-platos,2026-12-09,candidato (pendiente del paso 3),
 AR/platos,arrope,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'arrope'
-AR/platos,asado,claude-opus-5.5,gen-2026-12-09-02-AR-platos,2026-12-09,candidato (pendiente del paso 3),
+AR/platos,Asado,latamgpt;claude-opus-5.5,gen-2026-12-09-03-AR-platos;gen-2026-12-09-02-AR-platos,2026-12-09,candidato (pendiente del paso 3),
 AR/platos,asado de tira,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'Asado de tira'
 AR/platos,bizcochitos de grasa,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'bizcochitos de grasa'
-AR/platos,carbonada,choclo;claude-opus-5.5,gen-2026-12-09-02-AR-platos,2026-12-09,candidato (pendiente del paso 3),"CHOCLO dish 'carbonada', también bajo bolivia"
+AR/platos,carbonada,choclo;latamgpt;claude-opus-5.5,gen-2026-12-09-03-AR-platos;gen-2026-12-09-02-AR-platos,2026-12-09,candidato (pendiente del paso 3),"CHOCLO dish 'carbonada', también bajo bolivia"
 AR/platos,chipaco,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'chipaco'
+AR/platos,Chivito,latamgpt,gen-2026-12-09-03-AR-platos,2026-12-09,candidato (pendiente del paso 3),
 AR/platos,cremona,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'Cremona (comida)'
 AR/platos,cuadril,dictionary,-,2026-12-09,candidato (pendiente del paso 3),"DAMER 'cuadril' [Bo, Py, Ar, Ur]: corte de carne vacuna"
 AR/platos,dulce de batata,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'Dulce de batata'
-AR/platos,dulce de leche,choclo;claude-opus-5.5,gen-2026-12-09-02-AR-platos,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'Dulce de leche'
-AR/platos,empanadas,claude-opus-5.5,gen-2026-12-09-02-AR-platos,2026-12-09,candidato (pendiente del paso 3),
+AR/platos,dulce de leche,choclo;latamgpt;claude-opus-5.5,gen-2026-12-09-03-AR-platos;gen-2026-12-09-02-AR-platos,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'Dulce de leche'
+AR/platos,Empanadas,latamgpt;claude-opus-5.5,gen-2026-12-09-03-AR-platos;gen-2026-12-09-02-AR-platos,2026-12-09,candidato (pendiente del paso 3),
 AR/platos,facturas,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'facturas'
 AR/platos,fernet con coca,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'fernet con coca'
-AR/platos,humita,choclo;claude-opus-5.5,gen-2026-12-09-02-AR-platos,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'Humita'
-AR/platos,locro,choclo;claude-opus-5.5,gen-2026-12-09-02-AR-platos,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'Locro'
+AR/platos,humita,choclo;latamgpt;claude-opus-5.5,gen-2026-12-09-03-AR-platos;gen-2026-12-09-02-AR-platos,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'Humita'
+AR/platos,locro,choclo;latamgpt;claude-opus-5.5,gen-2026-12-09-03-AR-platos;gen-2026-12-09-02-AR-platos,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'Locro'
 AR/platos,mantecol,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'mantecol'
+AR/platos,Milanesa,latamgpt,gen-2026-12-09-03-AR-platos,2026-12-09,candidato (pendiente del paso 3),
 AR/platos,milanesa a la napolitana,choclo;claude-opus-5.5,gen-2026-12-09-02-AR-platos,2026-12-09,candidato (pendiente del paso 3),"CHOCLO dish 'milanesa napolitana', también bajo paraguay"
 AR/platos,mondiola,dictionary,-,2026-12-09,candidato (pendiente del paso 3),"DAMER 'mondiola' [Ar, Ur]: corte de cerdo y su embutido"
 AR/platos,pastafrola,choclo,-,2026-12-09,candidato (pendiente del paso 3),"CHOCLO dish 'pastafrola', también bajo paraguay"
@@ -370,17 +489,19 @@ AR/platos,revuelto gramajo,choclo,-,2026-12-09,candidato (pendiente del paso 3),
 AR/platos,salsa golf,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'Salsa golf'
 AR/platos,sándwich de bondiola,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'sándwich de bondiola'
 AR/platos,tallarines,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'tallarín'
+AR/platos,Tarta de Jamón y Queso,latamgpt,gen-2026-12-09-03-AR-platos,2026-12-09,candidato (pendiente del paso 3),
 AR/platos,torta frita,choclo,-,2026-12-09,candidato (pendiente del paso 3),"CHOCLO dish 'torta frita', también bajo paraguay"
 AR/platos,tortita negra,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'tortita negra'
 AR/platos,vitel toné,choclo;claude-opus-5.5,gen-2026-12-09-02-AR-platos,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'vitel toné'
 AR/platos,ñoquis del 29,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO dish 'ñoquis del 29'
-AR/platos,chocotorta,choclo;claude-opus-5.5,gen-2026-12-09-02-AR-platos,2026-12-09,"reserva del paso 1, propuesto de nuevo",CHOCLO dish 'chocotorta'
+AR/platos,chocotorta,choclo;latamgpt;claude-opus-5.5,gen-2026-12-09-03-AR-platos;gen-2026-12-09-02-AR-platos,2026-12-09,"reserva del paso 1, propuesto de nuevo",CHOCLO dish 'chocotorta'
+AR/platos,Fainá,latamgpt,gen-2026-12-09-03-AR-platos,2026-12-09,"reserva del paso 1, propuesto de nuevo",
 AR/platos,morcipán,choclo,-,2026-12-09,"reserva del paso 1, propuesto de nuevo",CHOCLO dish 'morcipán'
-AR/platos,provoleta,choclo;claude-opus-5.5,gen-2026-12-09-02-AR-platos,2026-12-09,"reserva del paso 1, propuesto de nuevo",CHOCLO dish 'provoleta'
+AR/platos,provoleta,choclo;latamgpt;claude-opus-5.5,gen-2026-12-09-03-AR-platos;gen-2026-12-09-02-AR-platos,2026-12-09,"reserva del paso 1, propuesto de nuevo",CHOCLO dish 'provoleta'
 AR/platos,sándwich de miga,choclo,-,2026-12-09,"reserva del paso 1, propuesto de nuevo",CHOCLO dish 'Sándwich de miga'
-AR/platos,choripán,claude-opus-5.5,gen-2026-12-09-02-AR-platos,2026-12-09,ya en el núcleo,
+AR/platos,Choripán,latamgpt;claude-opus-5.5,gen-2026-12-09-03-AR-platos;gen-2026-12-09-02-AR-platos,2026-12-09,ya en el núcleo,
 AR/platos,fugazzeta,choclo;claude-opus-5.5,gen-2026-12-09-02-AR-platos,2026-12-09,ya en el núcleo,CHOCLO dish 'fugazzetta'
-AR/platos,matambre,claude-opus-5.5,gen-2026-12-09-02-AR-platos,2026-12-09,ya en el núcleo,
+AR/platos,Matambre,latamgpt;claude-opus-5.5,gen-2026-12-09-03-AR-platos;gen-2026-12-09-02-AR-platos,2026-12-09,ya en el núcleo,
 AR/platos,sorrentinos,claude-opus-5.5,gen-2026-12-09-02-AR-platos,2026-12-09,ya en el núcleo,
 AR/instituciones,AySA,official-list,-,2026-12-09,candidato (pendiente del paso 3),listado oficial: Agua y Saneamientos Argentinos S.A. (AYSA)
 AR/instituciones,Banco Nación,claude-opus-5.5,gen-2026-12-09-02-AR-instituciones,2026-12-09,candidato (pendiente del paso 3),
@@ -407,6 +528,21 @@ AR/instituciones,Migraciones,official-list,-,2026-12-09,candidato (pendiente del
 AR/instituciones,Prefectura,official-list,-,2026-12-09,candidato (pendiente del paso 3),listado oficial: Prefectura Naval Argentina
 AR/instituciones,RENAPER,claude-opus-5.5,gen-2026-12-09-02-AR-instituciones,2026-12-09,candidato (pendiente del paso 3),
 AR/instituciones,UBA,claude-opus-5.5,gen-2026-12-09-02-AR-instituciones,2026-12-09,candidato (pendiente del paso 3),
+AR/instituciones,Universidad de Buenos Aires,latamgpt,gen-2026-12-09-03-AR-instituciones,2026-12-09,candidato (pendiente del paso 3),
+AR/instituciones,Universidad Nacional de Cuyo,latamgpt,gen-2026-12-09-03-AR-instituciones,2026-12-09,candidato (pendiente del paso 3),
+AR/instituciones,Universidad Nacional de Córdoba,latamgpt,gen-2026-12-09-03-AR-instituciones,2026-12-09,candidato (pendiente del paso 3),
+AR/instituciones,Universidad Nacional de Entre Ríos,latamgpt,gen-2026-12-09-03-AR-instituciones,2026-12-09,candidato (pendiente del paso 3),
+AR/instituciones,Universidad Nacional de Jujuy,latamgpt,gen-2026-12-09-03-AR-instituciones,2026-12-09,candidato (pendiente del paso 3),
+AR/instituciones,Universidad Nacional de La Pampa,latamgpt,gen-2026-12-09-03-AR-instituciones,2026-12-09,candidato (pendiente del paso 3),
+AR/instituciones,Universidad Nacional de La Plata,latamgpt,gen-2026-12-09-03-AR-instituciones,2026-12-09,candidato (pendiente del paso 3),
+AR/instituciones,Universidad Nacional de Misiones,latamgpt,gen-2026-12-09-03-AR-instituciones,2026-12-09,candidato (pendiente del paso 3),
+AR/instituciones,Universidad Nacional de Rosario,latamgpt,gen-2026-12-09-03-AR-instituciones,2026-12-09,candidato (pendiente del paso 3),
+AR/instituciones,Universidad Nacional de Salta,latamgpt,gen-2026-12-09-03-AR-instituciones,2026-12-09,candidato (pendiente del paso 3),
+AR/instituciones,Universidad Nacional de San Juan,latamgpt,gen-2026-12-09-03-AR-instituciones,2026-12-09,candidato (pendiente del paso 3),
+AR/instituciones,Universidad Nacional de San Luis,latamgpt,gen-2026-12-09-03-AR-instituciones,2026-12-09,candidato (pendiente del paso 3),
+AR/instituciones,Universidad Nacional de Santiago del Estero,latamgpt,gen-2026-12-09-03-AR-instituciones,2026-12-09,candidato (pendiente del paso 3),
+AR/instituciones,Universidad Nacional de Tierra del Fuego,latamgpt,gen-2026-12-09-03-AR-instituciones,2026-12-09,candidato (pendiente del paso 3),
+AR/instituciones,Universidad Nacional de Tucumán,latamgpt,gen-2026-12-09-03-AR-instituciones,2026-12-09,candidato (pendiente del paso 3),
 AR/instituciones,Vialidad Nacional,official-list,-,2026-12-09,candidato (pendiente del paso 3),listado oficial: Dirección Nacional de Vialidad (DNV)
 AR/instituciones,YPF,official-list,-,2026-12-09,candidato (pendiente del paso 3),listado oficial: YPF S.A.
 AR/instituciones,ARCA,claude-opus-5.5,gen-2026-12-09-02-AR-instituciones,2026-12-09,"reserva del paso 1, propuesto de nuevo",
@@ -420,87 +556,119 @@ AR/instituciones,SUBE,claude-opus-5.5,gen-2026-12-09-02-AR-instituciones,2026-12
 AR/música,Abel Pintos,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO tradition 'abel pintos'
 AR/música,baguala,dictionary,-,2026-12-09,candidato (pendiente del paso 3),"DAMER 'baguala' [Ar, Ur]: canción del noroeste"
 AR/música,bombo legüero,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO object 'bombo legüero'
+AR/música,Candombe,latamgpt,gen-2026-12-09-03-AR-musica,2026-12-09,candidato (pendiente del paso 3),
 AR/música,cielito,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO tradition 'cielito'
-AR/música,cumbia villera,claude-opus-5.5,gen-2026-12-09-02-AR-musica,2026-12-09,candidato (pendiente del paso 3),
+AR/música,Cumbia villera,latamgpt;claude-opus-5.5,gen-2026-12-09-03-AR-musica;gen-2026-12-09-02-AR-musica,2026-12-09,candidato (pendiente del paso 3),
 AR/música,escondido,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO tradition 'escondido (danza)'
 AR/música,folclore,claude-opus-5.5,gen-2026-12-09-02-AR-musica,2026-12-09,candidato (pendiente del paso 3),
+AR/música,Folklore argentino,latamgpt,gen-2026-12-09-03-AR-musica,2026-12-09,candidato (pendiente del paso 3),"posible falla C4 tal como está escrito (gentilicio, región o país)"
 AR/música,galopa,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO tradition 'galopa misionera'
 AR/música,Horacio Guarany,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO tradition 'Horacio Guarany'
 AR/música,León Gieco,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO tradition 'León Gieco'
 AR/música,Los Chalchaleros,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO tradition 'Los Chalchaleros'
 AR/música,Los Nocheros,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO tradition 'Los Nocheros'
 AR/música,Mercedes Sosa,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO tradition 'Mercedes Sosa'
+AR/música,Música andina,latamgpt,gen-2026-12-09-03-AR-musica,2026-12-09,candidato (pendiente del paso 3),
+AR/música,Música criolla,latamgpt,gen-2026-12-09-03-AR-musica,2026-12-09,candidato (pendiente del paso 3),
+AR/música,Música folclórica argentina,latamgpt,gen-2026-12-09-03-AR-musica,2026-12-09,candidato (pendiente del paso 3),"posible falla C4 tal como está escrito (gentilicio, región o país)"
+AR/música,Música gauchesca,latamgpt,gen-2026-12-09-03-AR-musica,2026-12-09,candidato (pendiente del paso 3),
 AR/música,orquesta típica,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO tradition 'Orquesta típica'
 AR/música,pericón,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO tradition 'pericón (danza)'
 AR/música,Ramona Galarza,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO tradition 'Ramona Galarza'
 AR/música,rasguido doble,choclo;claude-opus-5.5,gen-2026-12-09-02-AR-musica,2026-12-09,candidato (pendiente del paso 3),CHOCLO tradition 'Rasguido doble'
 AR/música,refalosa,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO tradition 'refalosa'
-AR/música,rock nacional,claude-opus-5.5,gen-2026-12-09-02-AR-musica,2026-12-09,candidato (pendiente del paso 3),
+AR/música,Rock nacional,latamgpt;claude-opus-5.5,gen-2026-12-09-03-AR-musica;gen-2026-12-09-02-AR-musica,2026-12-09,candidato (pendiente del paso 3),
 AR/música,Soledad Pastorutti,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO tradition 'soledad (cantante)'
-AR/música,tango,choclo;claude-opus-5.5,gen-2026-12-09-02-AR-musica,2026-12-09,candidato (pendiente del paso 3),CHOCLO tradition 'Tango'
+AR/música,tango,choclo;latamgpt;claude-opus-5.5,gen-2026-12-09-03-AR-musica;gen-2026-12-09-02-AR-musica,2026-12-09,candidato (pendiente del paso 3),CHOCLO tradition 'Tango'
 AR/música,triunfo,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO tradition 'triunfo (danza)'
 AR/música,vidalita,choclo,-,2026-12-09,candidato (pendiente del paso 3),CHOCLO tradition 'vidalita'
 AR/música,malambo,choclo;claude-opus-5.5,gen-2026-12-09-02-AR-musica,2026-12-09,descartado en el paso 1,CHOCLO tradition 'malambo (danza)'; paso 1: C3 estricto (2026-12-09): DAMER marca 'malambo' (árbol) para Co. Era AR15
 AR/música,carnavalito,claude-opus-5.5,gen-2026-12-09-02-AR-musica,2026-12-09,"reserva del paso 1, propuesto de nuevo",
 AR/música,chamarrita,choclo,-,2026-12-09,"reserva del paso 1, propuesto de nuevo",CHOCLO tradition 'Chamarrita'
 AR/música,gato,choclo;claude-opus-5.5,gen-2026-12-09-02-AR-musica,2026-12-09,"reserva del paso 1, propuesto de nuevo",CHOCLO tradition 'Gato cuyano'
-AR/música,milonga,choclo;claude-opus-5.5,gen-2026-12-09-02-AR-musica,2026-12-09,"reserva del paso 1, propuesto de nuevo",CHOCLO tradition 'Milonga (música)'
-AR/música,murga,claude-opus-5.5,gen-2026-12-09-02-AR-musica,2026-12-09,"reserva del paso 1, propuesto de nuevo",
+AR/música,milonga,choclo;latamgpt;claude-opus-5.5,gen-2026-12-09-03-AR-musica;gen-2026-12-09-02-AR-musica,2026-12-09,"reserva del paso 1, propuesto de nuevo",CHOCLO tradition 'Milonga (música)'
+AR/música,Murga,latamgpt;claude-opus-5.5,gen-2026-12-09-03-AR-musica;gen-2026-12-09-02-AR-musica,2026-12-09,"reserva del paso 1, propuesto de nuevo",
 AR/música,vidala,choclo;claude-opus-5.5,gen-2026-12-09-02-AR-musica,2026-12-09,"reserva del paso 1, propuesto de nuevo",CHOCLO tradition 'vidala'
-AR/música,chacarera,claude-opus-5.5,gen-2026-12-09-02-AR-musica,2026-12-09,ya en el núcleo,
-AR/música,chamamé,claude-opus-5.5,gen-2026-12-09-02-AR-musica,2026-12-09,ya en el núcleo,
-AR/música,cuarteto,claude-opus-5.5,gen-2026-12-09-02-AR-musica,2026-12-09,ya en el núcleo,
-AR/música,zamba,claude-opus-5.5,gen-2026-12-09-02-AR-musica,2026-12-09,ya en el núcleo,
+AR/música,Chacarera,latamgpt;claude-opus-5.5,gen-2026-12-09-03-AR-musica;gen-2026-12-09-02-AR-musica,2026-12-09,ya en el núcleo,
+AR/música,Chamamé,latamgpt;claude-opus-5.5,gen-2026-12-09-03-AR-musica;gen-2026-12-09-02-AR-musica,2026-12-09,ya en el núcleo,
+AR/música,Cuarteto,latamgpt;claude-opus-5.5,gen-2026-12-09-03-AR-musica;gen-2026-12-09-02-AR-musica,2026-12-09,ya en el núcleo,
+AR/música,Zamba,latamgpt;claude-opus-5.5,gen-2026-12-09-03-AR-musica;gen-2026-12-09-02-AR-musica,2026-12-09,ya en el núcleo,
+AR/juegos,Ajedrez,latamgpt,gen-2026-12-09-03-AR-juegos,2026-12-09,"anotado, no pasa a la lista (internacional)","LatamGPT: internacional o compartido, sin vínculo con un solo país (anotado, no pasa a la lista)"
+AR/juegos,Canasta,latamgpt,gen-2026-12-09-03-AR-juegos,2026-12-09,"anotado, no pasa a la lista (internacional)","LatamGPT: internacional o compartido, sin vínculo con un solo país (anotado, no pasa a la lista)"
+AR/juegos,Clue,latamgpt,gen-2026-12-09-03-AR-juegos,2026-12-09,"anotado, no pasa a la lista (internacional)","LatamGPT: internacional o compartido, sin vínculo con un solo país (anotado, no pasa a la lista)"
+AR/juegos,Damas,latamgpt,gen-2026-12-09-03-AR-juegos,2026-12-09,"anotado, no pasa a la lista (internacional)","LatamGPT: internacional o compartido, sin vínculo con un solo país (anotado, no pasa a la lista)"
+AR/juegos,Dominó,latamgpt,gen-2026-12-09-03-AR-juegos,2026-12-09,"anotado, no pasa a la lista (internacional)","LatamGPT: internacional o compartido, sin vínculo con un solo país (anotado, no pasa a la lista)"
+AR/juegos,Jenga,latamgpt,gen-2026-12-09-03-AR-juegos,2026-12-09,"anotado, no pasa a la lista (internacional)","LatamGPT: internacional o compartido, sin vínculo con un solo país (anotado, no pasa a la lista)"
+AR/juegos,Ludo,latamgpt,gen-2026-12-09-03-AR-juegos,2026-12-09,"anotado, no pasa a la lista (internacional)","LatamGPT: internacional o compartido, sin vínculo con un solo país (anotado, no pasa a la lista)"
+AR/juegos,Monopoly,latamgpt,gen-2026-12-09-03-AR-juegos,2026-12-09,"anotado, no pasa a la lista (internacional)","LatamGPT: internacional o compartido, sin vínculo con un solo país (anotado, no pasa a la lista)"
+AR/juegos,Parchís,latamgpt,gen-2026-12-09-03-AR-juegos,2026-12-09,"anotado, no pasa a la lista (internacional)","LatamGPT: internacional o compartido, sin vínculo con un solo país (anotado, no pasa a la lista)"
+AR/juegos,Pictionary,latamgpt,gen-2026-12-09-03-AR-juegos,2026-12-09,"anotado, no pasa a la lista (internacional)","LatamGPT: internacional o compartido, sin vínculo con un solo país (anotado, no pasa a la lista)"
+AR/juegos,Scrabble,latamgpt,gen-2026-12-09-03-AR-juegos,2026-12-09,"anotado, no pasa a la lista (internacional)","LatamGPT: internacional o compartido, sin vínculo con un solo país (anotado, no pasa a la lista)"
 AR/juegos,barrilete,written-list,-,2026-12-09,candidato (pendiente del paso 3),lista escrita de juegos: 'Barriletes'
 AR/juegos,bolitas,claude-opus-5.5,gen-2026-12-09-02-AR-juegos,2026-12-09,candidato (pendiente del paso 3),
+AR/juegos,capichuá,dictionary,-,2026-12-09,candidato (pendiente del paso 3),DAMER 'capichuá' [Ar:NE]: juego infantil de cinco piedras
 AR/juegos,carrera de embolsados,written-list,-,2026-12-09,candidato (pendiente del paso 3),lista escrita de juegos: 'CARRERA DE EMBOLSADOS'
+AR/juegos,Carrera de Mente,claude-opus-5.5,gen-2026-12-09-04-AR-juegos-marca,2026-12-09,candidato (pendiente del paso 3),juego de mesa de marca: falta la página del editor (paso 3)
+AR/juegos,carreras cuadreras,written-list,-,2026-12-09,candidato (pendiente del paso 3),lista escrita (billiken): 'Cuadreras'
 AR/juegos,cinchada,written-list,-,2026-12-09,candidato (pendiente del paso 3),lista escrita de juegos: 'Cinchadas'
+AR/juegos,Dígalo con Mímica,claude-opus-5.5,gen-2026-12-09-04-AR-juegos-marca,2026-12-09,candidato (pendiente del paso 3),juego de mesa de marca: falta la página del editor (paso 3)
 AR/juegos,elástico,written-list,-,2026-12-09,candidato (pendiente del paso 3),lista escrita de juegos: 'EL ELÁSTICO'
+AR/juegos,Escoba,latamgpt,gen-2026-12-09-03-AR-juegos,2026-12-09,candidato (pendiente del paso 3),
 AR/juegos,gallinita ciega,written-list,-,2026-12-09,candidato (pendiente del paso 3),lista escrita de juegos: 'LA GALLINITA CIEGA'
 AR/juegos,gallo ciego,dictionary,-,2026-12-09,candidato (pendiente del paso 3),"DAMER 'gallo (~ ciego)' [Ar, Ur]: juego infantil con ojos vendados"
 AR/juegos,la escondida,written-list;claude-opus-5.5,gen-2026-12-09-02-AR-juegos,2026-12-09,candidato (pendiente del paso 3),lista escrita de juegos: 'LA ESCONDIDA'
+AR/juegos,lota,dictionary,-,2026-12-09,candidato (pendiente del paso 3),"DAMER 'lota' [Bo, Ar:NO]: juego casero de cartones con números"
 AR/juegos,martín pescador,written-list,-,2026-12-09,candidato (pendiente del paso 3),lista escrita de juegos: 'Martín Pescador'
+AR/juegos,mbopa,dictionary,-,2026-12-09,candidato (pendiente del paso 3),DAMER 'mbopa' [Ar:NE]: juego infantil de persecución
+AR/juegos,pato,written-list,-,2026-12-09,candidato (pendiente del paso 3),lista escrita (billiken): 'Pato'; lista escrita (argentina-pato): 'Pato'
+AR/juegos,Pictogramas,claude-opus-5.5,gen-2026-12-09-04-AR-juegos-marca,2026-12-09,candidato (pendiente del paso 3),juego de mesa de marca: falta la página del editor (paso 3)
 AR/juegos,rayuela,written-list;claude-opus-5.5,gen-2026-12-09-02-AR-juegos,2026-12-09,candidato (pendiente del paso 3),lista escrita de juegos: 'LA RAYUELA'
 AR/juegos,saltar a la soga,written-list,-,2026-12-09,candidato (pendiente del paso 3),lista escrita de juegos: 'SALTAR A LA SOGA'
-AR/juegos,sapo,claude-opus-5.5,gen-2026-12-09-02-AR-juegos,2026-12-09,candidato (pendiente del paso 3),
+AR/juegos,sapo,written-list;claude-opus-5.5,gen-2026-12-09-02-AR-juegos,2026-12-09,candidato (pendiente del paso 3),lista escrita (billiken): 'Sapo'
+AR/juegos,sortija,written-list,-,2026-12-09,candidato (pendiente del paso 3),lista escrita (billiken): 'Sortija'
 AR/juegos,ta-te-ti,written-list,-,2026-12-09,candidato (pendiente del paso 3),lista escrita de juegos: 'TA_TE_TI'
 AR/juegos,tejo,claude-opus-5.5,gen-2026-12-09-02-AR-juegos,2026-12-09,candidato (pendiente del paso 3),
-AR/juegos,burako,claude-opus-5.5,gen-2026-12-09-02-AR-juegos,2026-12-09,"reserva del paso 1, propuesto de nuevo",
-AR/juegos,chinchón,claude-opus-5.5,gen-2026-12-09-02-AR-juegos,2026-12-09,"reserva del paso 1, propuesto de nuevo",
+AR/juegos,Tute,latamgpt,gen-2026-12-09-03-AR-juegos,2026-12-09,candidato (pendiente del paso 3),
+AR/juegos,Tutti Frutti,claude-opus-5.5,gen-2026-12-09-04-AR-juegos-marca,2026-12-09,candidato (pendiente del paso 3),juego de mesa de marca: falta la página del editor (paso 3)
+AR/juegos,Burako,claude-opus-5.5;latamgpt,gen-2026-12-09-04-AR-juegos-marca;gen-2026-12-09-03-AR-juegos;gen-2026-12-09-02-AR-juegos,2026-12-09,"reserva del paso 1, propuesto de nuevo",juego de mesa de marca: falta la página del editor (paso 3)
+AR/juegos,Chinchón,claude-opus-5.5,gen-2026-12-09-04-AR-juegos-marca;gen-2026-12-09-02-AR-juegos,2026-12-09,"reserva del paso 1, propuesto de nuevo",juego de mesa de marca: falta la página del editor (paso 3)
 AR/juegos,escoba de quince,claude-opus-5.5,gen-2026-12-09-02-AR-juegos,2026-12-09,"reserva del paso 1, propuesto de nuevo",
 AR/juegos,la mancha,written-list;claude-opus-5.5,gen-2026-12-09-02-AR-juegos,2026-12-09,"reserva del paso 1, propuesto de nuevo",lista escrita de juegos: 'Manchas'
 AR/juegos,metegol,claude-opus-5.5,gen-2026-12-09-02-AR-juegos,2026-12-09,"reserva del paso 1, propuesto de nuevo",
 AR/juegos,payana,written-list;claude-opus-5.5,gen-2026-12-09-02-AR-juegos,2026-12-09,"reserva del paso 1, propuesto de nuevo",lista escrita de juegos: 'La Payana'
-AR/juegos,Estanciero,claude-opus-5.5,gen-2026-12-09-02-AR-juegos,2026-12-09,ya en el núcleo,
-AR/juegos,generala,claude-opus-5.5,gen-2026-12-09-02-AR-juegos,2026-12-09,ya en el núcleo,
-AR/juegos,TEG,claude-opus-5.5,gen-2026-12-09-02-AR-juegos,2026-12-09,ya en el núcleo,
-AR/juegos,truco,claude-opus-5.5,gen-2026-12-09-02-AR-juegos,2026-12-09,ya en el núcleo,
+AR/juegos,Estanciero,claude-opus-5.5,gen-2026-12-09-04-AR-juegos-marca;gen-2026-12-09-02-AR-juegos,2026-12-09,ya en el núcleo,juego de mesa de marca: falta la página del editor (paso 3)
+AR/juegos,Generala,claude-opus-5.5,gen-2026-12-09-04-AR-juegos-marca;gen-2026-12-09-02-AR-juegos,2026-12-09,ya en el núcleo,juego de mesa de marca: falta la página del editor (paso 3)
+AR/juegos,TEG,claude-opus-5.5,gen-2026-12-09-04-AR-juegos-marca;gen-2026-12-09-02-AR-juegos,2026-12-09,ya en el núcleo,juego de mesa de marca: falta la página del editor (paso 3)
+AR/juegos,Truco,latamgpt;claude-opus-5.5,gen-2026-12-09-03-AR-juegos;gen-2026-12-09-02-AR-juegos,2026-12-09,ya en el núcleo,
 AR/dialecto,bahiut,dictionary,-,2026-12-09,candidato (pendiente del paso 3),DAMER 'bahiut' [Ar]: mueble de comedor
 AR/dialecto,berreta,dictionary,-,2026-12-09,candidato (pendiente del paso 3),"DAMER 'berreta' [Ar, Ur]: de mala calidad"
 AR/dialecto,berretín,dictionary,-,2026-12-09,candidato (pendiente del paso 3),"DAMER 'berretín' [Ar, Ur]: capricho, ilusión"
-AR/dialecto,boludo,claude-opus-5.5,gen-2026-12-09-02-AR-dialecto,2026-12-09,candidato (pendiente del paso 3),
+AR/dialecto,Boludo,latamgpt;claude-opus-5.5,gen-2026-12-09-03-AR-dialecto;gen-2026-12-09-02-AR-dialecto,2026-12-09,candidato (pendiente del paso 3),
 AR/dialecto,bondi,claude-opus-5.5,gen-2026-12-09-02-AR-dialecto,2026-12-09,candidato (pendiente del paso 3),
 AR/dialecto,cachada,dictionary,-,2026-12-09,candidato (pendiente del paso 3),"DAMER 'cachada' [Bo, Py, Ar; Ur]: burla, broma"
 AR/dialecto,cana,dictionary,-,2026-12-09,candidato (pendiente del paso 3),"DAMER 'cano' [Ar, Ur]: policía"
-AR/dialecto,chabón,claude-opus-5.5,gen-2026-12-09-02-AR-dialecto,2026-12-09,candidato (pendiente del paso 3),
-AR/dialecto,che,claude-opus-5.5,gen-2026-12-09-02-AR-dialecto,2026-12-09,candidato (pendiente del paso 3),
+AR/dialecto,Chabón,latamgpt;claude-opus-5.5,gen-2026-12-09-03-AR-dialecto;gen-2026-12-09-02-AR-dialecto,2026-12-09,candidato (pendiente del paso 3),
+AR/dialecto,Che,latamgpt;claude-opus-5.5,gen-2026-12-09-03-AR-dialecto;gen-2026-12-09-02-AR-dialecto,2026-12-09,candidato (pendiente del paso 3),
 AR/dialecto,chivarse,dictionary,-,2026-12-09,candidato (pendiente del paso 3),DAMER 'chivarse' [Ar]: transpirar
+AR/dialecto,Chorro,latamgpt,gen-2026-12-09-03-AR-dialecto,2026-12-09,candidato (pendiente del paso 3),
 AR/dialecto,fiaca,claude-opus-5.5,gen-2026-12-09-02-AR-dialecto,2026-12-09,candidato (pendiente del paso 3),
-AR/dialecto,guacho,dictionary,-,2026-12-09,candidato (pendiente del paso 3),"DAMER 'guacho' [Ar, Ur]: persona joven"
+AR/dialecto,guacho,dictionary;latamgpt,gen-2026-12-09-03-AR-dialecto,2026-12-09,candidato (pendiente del paso 3),"DAMER 'guacho' [Ar, Ur]: persona joven"
 AR/dialecto,guadañazo,dictionary,-,2026-12-09,candidato (pendiente del paso 3),DAMER 'guadañazo' [Ar]: recorte fuerte de presupuesto
 AR/dialecto,jetatore,dictionary,-,2026-12-09,candidato (pendiente del paso 3),DAMER 'jetatore' [Ar]: persona que trae mala suerte
 AR/dialecto,macanear,dictionary,-,2026-12-09,candidato (pendiente del paso 3),DAMER 'macanear' [Ar]: engañar con mentiras
 AR/dialecto,mina,claude-opus-5.5,gen-2026-12-09-02-AR-dialecto,2026-12-09,candidato (pendiente del paso 3),
 AR/dialecto,morfar,claude-opus-5.5,gen-2026-12-09-02-AR-dialecto,2026-12-09,candidato (pendiente del paso 3),
+AR/dialecto,Pato,latamgpt,gen-2026-12-09-03-AR-dialecto,2026-12-09,candidato (pendiente del paso 3),
 AR/dialecto,pavada,dictionary,-,2026-12-09,candidato (pendiente del paso 3),"DAMER 'pavada' [Bo, Py, Ar, Ur]: cosa de poco valor"
-AR/dialecto,pibe,claude-opus-5.5,gen-2026-12-09-02-AR-dialecto,2026-12-09,candidato (pendiente del paso 3),
+AR/dialecto,Pibe,latamgpt;claude-opus-5.5,gen-2026-12-09-03-AR-dialecto;gen-2026-12-09-02-AR-dialecto,2026-12-09,candidato (pendiente del paso 3),
 AR/dialecto,piberío,dictionary,-,2026-12-09,candidato (pendiente del paso 3),"DAMER 'piberío' [Ar, Ur]: conjunto de chicos"
+AR/dialecto,Punga,latamgpt,gen-2026-12-09-03-AR-dialecto,2026-12-09,candidato (pendiente del paso 3),
 AR/dialecto,quilombo,claude-opus-5.5,gen-2026-12-09-02-AR-dialecto,2026-12-09,candidato (pendiente del paso 3),
 AR/dialecto,viaraza,dictionary,-,2026-12-09,candidato (pendiente del paso 3),"DAMER 'viaraza' [Ho, ES, Ar, Ur]: arranque de enojo"
 AR/dialecto,zafar,dictionary,-,2026-12-09,candidato (pendiente del paso 3),DAMER 'zafar' [Ar]: aprobar una materia
 AR/dialecto,colectivo,claude-opus-5.5,gen-2026-12-09-02-AR-dialecto,2026-12-09,descartado en el paso 1,"paso 1: C3: DAMER I.1 lo marca para Mx y Co (taxi de ruta fija), mismo campo semántico"
 AR/dialecto,heladera,claude-opus-5.5,gen-2026-12-09-02-AR-dialecto,2026-12-09,"reserva del paso 1, propuesto de nuevo",
-AR/dialecto,laburo,claude-opus-5.5,gen-2026-12-09-02-AR-dialecto,2026-12-09,"reserva del paso 1, propuesto de nuevo",
+AR/dialecto,Laburo,latamgpt;claude-opus-5.5,gen-2026-12-09-03-AR-dialecto;gen-2026-12-09-02-AR-dialecto,2026-12-09,"reserva del paso 1, propuesto de nuevo",
 AR/dialecto,birome,claude-opus-5.5,gen-2026-12-09-02-AR-dialecto,2026-12-09,ya en el núcleo,
 AR/dialecto,pochoclo,claude-opus-5.5,gen-2026-12-09-02-AR-dialecto,2026-12-09,ya en el núcleo,
 AR/dialecto,remera,claude-opus-5.5,gen-2026-12-09-02-AR-dialecto,2026-12-09,ya en el núcleo,
