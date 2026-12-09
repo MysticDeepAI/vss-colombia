@@ -52,3 +52,4 @@ fecha,pair_id,hash_antes,hash_despues,decision,persona,motivo,lote
 2026-12-09,AR18,,a7b7ab9b7fd9,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
 2026-12-09,AR19,,192c663e28d9,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
 2026-12-09,AR20,,0af27b1b6d09,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
+2026-12-09,MX05,ce459c07415d,ce459c07415d,sale del núcleo,investigador,"C3 estricto: DAMER marca 'alberca' para Co. Sale del núcleo; la casilla México dialecto necesita un par más.",paso2

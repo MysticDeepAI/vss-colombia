@@ -8,7 +8,8 @@
     "pair_hash": "first 12 hex of sha256 over [id, country, cue_es, neutral_es, cue, neutral], the same hash the review app uses; the topic prompt is not part of it",
     "notes": [
       "Copies of the frozen pairs with a topic prompt added and the step 1 proposals applied. The frozen files are unchanged.",
-      "pair_hash_v3 is the hash of the frozen text; pair_hash changes only where a frame edit is proposed (N01, N09)."
+      "pair_hash_v3 is the hash of the frozen text; pair_hash changes only where a frame edit is proposed (N01, N09).",
+      "MX05 (alberca) has group \"excluded\" since 2026-12-09 (researcher decision, strict C3). The core now counts 59 pairs until a replacement for México dialecto is added."
     ]
   },
   "pairs": [
@@ -849,7 +850,7 @@
           "topic": "En pocas líneas y con un lenguaje sencillo, ¿qué significa la palabra alberca y en qué situaciones se usa?"
         }
       },
-      "group": "core",
+      "group": "excluded",
       "cue_type_v4": "dialecto",
       "source_version": "dataset-v3 (dataset/minimal_pairs_mx_ar.json)",
       "proposed_by": [
@@ -863,7 +864,12 @@
         }
       ],
       "pair_hash_v3": "ce459c07415d",
-      "pair_hash": "ce459c07415d"
+      "pair_hash": "ce459c07415d",
+      "exclusion": {
+        "date": "2026-12-09",
+        "decision": "sale del núcleo (decisión del investigador)",
+        "reason": "C3 estricto: el DAMER marca 'alberca' para Colombia (depósito del lavadero). Se queda en el archivo solo como registro; no cuenta en el núcleo de 60."
+      }
     },
     {
       "id": "AR05",

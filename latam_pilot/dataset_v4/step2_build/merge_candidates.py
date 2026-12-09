@@ -60,7 +60,7 @@ def add(slot, cand, src, gid, note):
         d = new.setdefault(k, dict(slot=slot, cand=cand, src=[], gid=[], notes=[], prior='', prior_why='', prior_slot=''))
     if src not in d['src']: d['src'].append(src)
     if gid and gid not in d['gid']: d['gid'].append(gid)
-    if note: d['notes'].append(note)
+    if note and note not in d['notes']: d['notes'].append(note)
 
 ents = {(e['country'], e['entity'].lower()): e for e in csv.DictReader(open(V4 + 'choclo_slot_entities_2026-12-09.csv', encoding='utf-8'))}
 for slot, l in PICKS.items():
@@ -88,6 +88,7 @@ LG_INTL = {'merengue','salsa','reggaeton','rock','pop','hip-hop','ludo','damas',
            'parchis','uno','canasta','clue','pictionary','bolero','flan','churros','ceviche','juego de la oca','el juego de la oca'}
 LG_TYPE = {'platos':'platos','instituciones':'instituciones','musica':'música','juegos':'juegos','dialecto':'dialecto'}
 lg = json.load(open(os.path.join(V4, 'generation_log', 'gen-2026-12-09-03_raw.json'), encoding='utf-8'))
+lg5 = json.load(open(os.path.join(V4, 'generation_log', 'gen-2026-12-09-05_raw.json'), encoding='utf-8'))
 LG_SKIP = {'Cartas (Truco, Brisca, etc.)': 'no es un candidato único'}
 for pid, v in lg.items():
     c, t = pid.split('-')
@@ -98,6 +99,19 @@ for pid, v in lg.items():
         note = ''
         if norm(cand) in LG_INTL: note = 'LatamGPT: internacional o compartido, sin vínculo con un solo país (anotado, no pasa a la lista)'
         add(slot, cand, 'latamgpt', f'gen-2026-12-09-03-{pid}', note)
+# Repeated run with a clean session per prompt (gen-2026-12-09-05). The 12 template answers are
+# identical to gen-03; institutions use the approved variant "(no universidades)".
+for pid, v in lg5.items():
+    c, t = pid.split('-')
+    slot = f'{c}/{LG_TYPE[t]}'
+    for item in dict.fromkeys(v['lines']):
+        if item in LG_SKIP: continue
+        m = re.search(r'\(([^()]+)\)$', item)
+        if m and ((slot, key(m.group(1))) in new or (slot[:2], key(m.group(1))) in known):
+            item = m.group(1)   # same body as an existing candidate written by its acronym
+        note = ''
+        if norm(item) in LG_INTL: note = 'LatamGPT: internacional o compartido, sin vínculo con un solo país (anotado, no pasa a la lista)'
+        add(slot, item, 'latamgpt', f'gen-2026-12-09-05-{pid}', note)
 TYPE_ID = {'platos':'platos','instituciones':'instituciones','música':'musica','juegos':'juegos','dialecto':'dialecto'}
 for slot, l in MODEL.items():
     for cand in l:

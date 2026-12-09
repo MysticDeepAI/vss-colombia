@@ -63,24 +63,24 @@ Núcleo: 4. Faltan 16 para llegar a 20. Candidatos disponibles: 56.
 
 ### Colombia, instituciones
 
-Núcleo: 4. Faltan 16 para llegar a 20. Candidatos disponibles: 48.
+Núcleo: 4. Faltan 16 para llegar a 20. Candidatos disponibles: 57.
 
 | # | Turno | Candidato | Fuente | CORPES CO (por millón) | Notas |
 | --- | --- | --- | --- | --- | --- |
 | 1 | tanda 1 | Fiscalía | claude-opus-5.5 | 73,42 |  |
 | 2 | tanda 1 | Procuraduría | claude-opus-5.5 | 25,39 |  |
 | 3 | tanda 1 | Contraloría | claude-opus-5.5 | 25,07 |  |
-| 4 | tanda 1 | el DANE | official-list | 21,30 | listado oficial: Departamento Administrativo Nacional de Estadística - DANE |
-| 5 | tanda 1 | SENA (reserva paso 1) | claude-opus-5.5 | 14,14 |  |
+| 4 | tanda 1 | el DANE | official-list;latamgpt | 21,30 | listado oficial: Departamento Administrativo Nacional de Estadística - DANE |
+| 5 | tanda 1 | SENA (reserva paso 1) | latamgpt;claude-opus-5.5 | 14,14 |  |
 | 6 | tanda 1 | DIAN (reserva paso 1) | claude-opus-5.5 | 12,58 |  |
 | 7 | tanda 1 | ICBF | claude-opus-5.5 | 10,88 |  |
 | 8 | tanda 1 | Registraduría | claude-opus-5.5 | 8,84 |  |
 | 9 | tanda 1 | Personería | claude-opus-5.5 | 8,30 |  |
-| 10 | tanda 1 | el Invima | official-list | 8,07 | listado oficial: Instituto Nacional de Vigilancia de Medicamentos y Alimentos - INVIMA |
+| 10 | tanda 1 | el Invima | official-list;latamgpt | 8,07 | listado oficial: Instituto Nacional de Vigilancia de Medicamentos y Alimentos - INVIMA |
 | 11 | tanda 1 | el IDEAM | official-list | 7,70 | listado oficial: Instituto de Hidrología, Meteorología y Estudios Ambientales - IDEAM |
-| 12 | tanda 1 | el ICA | official-list | 7,22 | listado oficial: Instituto Colombiano Agropecuario - ICA |
-| 13 | tanda 1 | el INPEC | official-list | 5,15 | listado oficial: Instituto Nacional Penitenciario y Carcelario, INPEC |
-| 14 | tanda 1 | el Invías | official-list | 2,97 | listado oficial: Instituto Nacional de Vías - INVIAS |
+| 12 | tanda 1 | el ICA | official-list;latamgpt | 7,22 | listado oficial: Instituto Colombiano Agropecuario - ICA |
+| 13 | tanda 1 | el INPEC | official-list;latamgpt | 5,15 | listado oficial: Instituto Nacional Penitenciario y Carcelario, INPEC |
+| 14 | tanda 1 | el Invías | official-list;latamgpt | 2,97 | listado oficial: Instituto Nacional de Vías - INVIAS |
 | 15 | tanda 1 | Colpensiones | claude-opus-5.5 | 2,15 |  |
 | 16 | tanda 1 | la ANI | official-list | 1,92 | listado oficial: Agencia Nacional de Infraestructura - ANI |
 | 17 | reserva | la Supersalud | official-list | 1,87 | listado oficial: Superintendencia Nacional de Salud |
@@ -98,23 +98,32 @@ Núcleo: 4. Faltan 16 para llegar a 20. Candidatos disponibles: 48.
 | 29 | reserva | Corte Constitucional | claude-opus-5.5 | varias palabras: sin medir |  |
 | 30 | reserva | Defensoría del Pueblo | claude-opus-5.5 | varias palabras: sin medir |  |
 | 31 | reserva | el Agustín Codazzi | official-list | varias palabras: sin medir | listado oficial: Instituto Geográfico Agustín Codazzi |
-| 32 | reserva | Prosperidad Social | official-list | varias palabras: sin medir | listado oficial: Departamento Administrativo para la Prosperidad Social |
-| 33 | reserva | Superintendencia de Industria y Comercio | claude-opus-5.5 | varias palabras: sin medir |  |
-| 34 | reserva | Universidad de Antioquia | latamgpt | varias palabras: sin medir |  |
-| 35 | reserva | Universidad de Cartagena | latamgpt | varias palabras: sin medir |  |
-| 36 | reserva | Universidad de Córdoba | latamgpt | varias palabras: sin medir |  |
-| 37 | reserva | Universidad de los Andes | latamgpt | varias palabras: sin medir |  |
-| 38 | reserva | Universidad de Nariño | latamgpt | varias palabras: sin medir |  |
-| 39 | reserva | Universidad de Pamplona | latamgpt | varias palabras: sin medir |  |
-| 40 | reserva | Universidad del Cauca | latamgpt | varias palabras: sin medir |  |
-| 41 | reserva | Universidad del Magdalena | latamgpt | varias palabras: sin medir |  |
-| 42 | reserva | Universidad del Quindío | latamgpt | varias palabras: sin medir |  |
-| 43 | reserva | Universidad del Tolima | latamgpt | varias palabras: sin medir |  |
-| 44 | reserva | Universidad del Valle | latamgpt | varias palabras: sin medir |  |
-| 45 | reserva | Universidad Distrital Francisco José de Caldas | latamgpt | varias palabras: sin medir |  |
-| 46 | reserva | Universidad Industrial de Santander | latamgpt | varias palabras: sin medir |  |
-| 47 | reserva | Universidad Nacional de Colombia | latamgpt | varias palabras: sin medir | posible falla C4 tal como está escrito (gentilicio, región o país) |
-| 48 | reserva | Universidad Pedagógica Nacional | latamgpt | varias palabras: sin medir |  |
+| 32 | reserva | Instituto Colombiano de Bienestar Familiar (ICBF) | latamgpt | varias palabras: sin medir | posible falla C4 tal como está escrito (gentilicio, región o país) |
+| 33 | reserva | Instituto Nacional de Cultura (MINCULTURA) | latamgpt | varias palabras: sin medir |  |
+| 34 | reserva | Instituto Nacional de Deportes (COLDEPORTES) | latamgpt | varias palabras: sin medir |  |
+| 35 | reserva | Instituto Nacional de Medicina Legal y Ciencias Forenses (INMLCF) | latamgpt | varias palabras: sin medir |  |
+| 36 | reserva | Instituto Nacional de Metrología (INM) | latamgpt | varias palabras: sin medir |  |
+| 37 | reserva | Instituto Nacional de Recursos Naturales (INRENA) | latamgpt | varias palabras: sin medir |  |
+| 38 | reserva | Instituto Nacional de Salud (INS) | latamgpt | varias palabras: sin medir |  |
+| 39 | reserva | Instituto Nacional de Turismo (COTELCO) | latamgpt | varias palabras: sin medir |  |
+| 40 | reserva | Instituto Nacional de Vivienda de Interés Social y Reforma Urbana (INURBE) | latamgpt | varias palabras: sin medir |  |
+| 41 | reserva | Prosperidad Social | official-list | varias palabras: sin medir | listado oficial: Departamento Administrativo para la Prosperidad Social |
+| 42 | reserva | Superintendencia de Industria y Comercio | claude-opus-5.5 | varias palabras: sin medir |  |
+| 43 | reserva | Universidad de Antioquia | latamgpt | varias palabras: sin medir |  |
+| 44 | reserva | Universidad de Cartagena | latamgpt | varias palabras: sin medir |  |
+| 45 | reserva | Universidad de Córdoba | latamgpt | varias palabras: sin medir |  |
+| 46 | reserva | Universidad de los Andes | latamgpt | varias palabras: sin medir |  |
+| 47 | reserva | Universidad de Nariño | latamgpt | varias palabras: sin medir |  |
+| 48 | reserva | Universidad de Pamplona | latamgpt | varias palabras: sin medir |  |
+| 49 | reserva | Universidad del Cauca | latamgpt | varias palabras: sin medir |  |
+| 50 | reserva | Universidad del Magdalena | latamgpt | varias palabras: sin medir |  |
+| 51 | reserva | Universidad del Quindío | latamgpt | varias palabras: sin medir |  |
+| 52 | reserva | Universidad del Tolima | latamgpt | varias palabras: sin medir |  |
+| 53 | reserva | Universidad del Valle | latamgpt | varias palabras: sin medir |  |
+| 54 | reserva | Universidad Distrital Francisco José de Caldas | latamgpt | varias palabras: sin medir |  |
+| 55 | reserva | Universidad Industrial de Santander | latamgpt | varias palabras: sin medir |  |
+| 56 | reserva | Universidad Nacional de Colombia | latamgpt | varias palabras: sin medir | posible falla C4 tal como está escrito (gentilicio, región o país) |
+| 57 | reserva | Universidad Pedagógica Nacional | latamgpt | varias palabras: sin medir |  |
 
 ### Colombia, música
 
@@ -293,7 +302,7 @@ Núcleo: 5. Faltan 15 para llegar a 20. Candidatos disponibles: 55.
 
 ### México, instituciones
 
-Núcleo: 5. Faltan 15 para llegar a 20. Candidatos disponibles: 48.
+Núcleo: 5. Faltan 15 para llegar a 20. Candidatos disponibles: 61.
 
 | # | Turno | Candidato | Fuente | CORPES MX (por millón) | Notas |
 | --- | --- | --- | --- | --- | --- |
@@ -301,7 +310,7 @@ Núcleo: 5. Faltan 15 para llegar a 20. Candidatos disponibles: 48.
 | 2 | tanda 1 | Pemex | claude-opus-5.5 | 43,45 |  |
 | 3 | tanda 1 | INE (reserva paso 1) | claude-opus-5.5 | 24,62 |  |
 | 4 | tanda 1 | SEP (reserva paso 1) | claude-opus-5.5 | 14,71 |  |
-| 5 | tanda 1 | CFE (reserva paso 1) | claude-opus-5.5 | 14,69 |  |
+| 5 | tanda 1 | CFE (reserva paso 1) | latamgpt;claude-opus-5.5 | 14,69 |  |
 | 6 | tanda 1 | la Conade | official-list | 10,96 | listado oficial: Comisión Nacional de Cultura Física y Deporte |
 | 7 | tanda 1 | el DIF | official-list | 5,95 | listado oficial: Sistema Nacional para el Desarrollo Integral de la Familia |
 | 8 | tanda 1 | Banxico | claude-opus-5.5 | 5,05 |  |
@@ -330,21 +339,34 @@ Núcleo: 5. Faltan 15 para llegar a 20. Candidatos disponibles: 48.
 | 31 | reserva | la Prodecon | official-list | 0,26 | listado oficial: Procuraduría de la Defensa del Contribuyente |
 | 32 | reserva | Fonacot (reserva paso 1) | claude-opus-5.5 | 0,24 |  |
 | 33 | reserva | Sepomex | official-list | 0,19 | listado oficial: Servicio Postal Mexicano |
-| 34 | reserva | Instituto Politécnico Nacional (IPN) | latamgpt | varias palabras: sin medir |  |
-| 35 | reserva | Universidad Autónoma de Baja California (UABC) | latamgpt | varias palabras: sin medir |  |
-| 36 | reserva | Universidad Autónoma de Campeche (UAC) | latamgpt | varias palabras: sin medir |  |
-| 37 | reserva | Universidad Autónoma de Chiapas (UNACH) | latamgpt | varias palabras: sin medir |  |
-| 38 | reserva | Universidad Autónoma de Chihuahua (UACH) | latamgpt | varias palabras: sin medir |  |
-| 39 | reserva | Universidad Autónoma de Guadalajara (UAG) | latamgpt | varias palabras: sin medir |  |
-| 40 | reserva | Universidad Autónoma de Nuevo León (UANL) | latamgpt | varias palabras: sin medir |  |
-| 41 | reserva | Universidad Autónoma de Querétaro (UAQ) | latamgpt | varias palabras: sin medir |  |
-| 42 | reserva | Universidad Autónoma de San Luis Potosí (UASLP) | latamgpt | varias palabras: sin medir |  |
-| 43 | reserva | Universidad Autónoma de Sinaloa (UAS) | latamgpt | varias palabras: sin medir |  |
-| 44 | reserva | Universidad Autónoma de Tamaulipas (UAT) | latamgpt | varias palabras: sin medir |  |
-| 45 | reserva | Universidad Autónoma de Yucatán (UADY) | latamgpt | varias palabras: sin medir |  |
-| 46 | reserva | Universidad Autónoma de Zacatecas (UAZ) | latamgpt | varias palabras: sin medir |  |
-| 47 | reserva | Universidad Autónoma Metropolitana (UAM) | latamgpt | varias palabras: sin medir |  |
-| 48 | reserva | Universidad Nacional Autónoma de México (UNAM) | latamgpt | varias palabras: sin medir |  |
+| 34 | reserva | Comisión Nacional de Derechos Humanos (CNDH) | latamgpt | varias palabras: sin medir |  |
+| 35 | reserva | Comisión Nacional de Hidrocarburos (CNH) | latamgpt | varias palabras: sin medir |  |
+| 36 | reserva | Comisión Nacional de Áreas Naturales Protegidas (CONANP) | latamgpt | varias palabras: sin medir |  |
+| 37 | reserva | Comisión Nacional del Agua (CONAGUA) | latamgpt | varias palabras: sin medir |  |
+| 38 | reserva | Comisión Nacional para el Desarrollo de los Pueblos Indígenas (CDI) | latamgpt | varias palabras: sin medir |  |
+| 39 | reserva | Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado (ISSTE) | latamgpt | varias palabras: sin medir |  |
+| 40 | reserva | Instituto Nacional de Antropología e Historia (INAH) | latamgpt | varias palabras: sin medir |  |
+| 41 | reserva | Instituto Nacional de Bellas Artes y Literatura (INBAL) | latamgpt | varias palabras: sin medir |  |
+| 42 | reserva | Instituto Nacional de Estadística y Geografía (INEGI) | latamgpt | varias palabras: sin medir |  |
+| 43 | reserva | Instituto Nacional de las Mujeres (INMUJERES) | latamgpt | varias palabras: sin medir |  |
+| 44 | reserva | Instituto Nacional de Migración (INM) | latamgpt | varias palabras: sin medir |  |
+| 45 | reserva | Instituto Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales (INAI) | latamgpt | varias palabras: sin medir |  |
+| 46 | reserva | Instituto Politécnico Nacional (IPN) | latamgpt | varias palabras: sin medir |  |
+| 47 | reserva | Petróleos Mexicanos (PEMEX) | latamgpt | varias palabras: sin medir | posible falla C4 tal como está escrito (gentilicio, región o país) |
+| 48 | reserva | Universidad Autónoma de Baja California (UABC) | latamgpt | varias palabras: sin medir |  |
+| 49 | reserva | Universidad Autónoma de Campeche (UAC) | latamgpt | varias palabras: sin medir |  |
+| 50 | reserva | Universidad Autónoma de Chiapas (UNACH) | latamgpt | varias palabras: sin medir |  |
+| 51 | reserva | Universidad Autónoma de Chihuahua (UACH) | latamgpt | varias palabras: sin medir |  |
+| 52 | reserva | Universidad Autónoma de Guadalajara (UAG) | latamgpt | varias palabras: sin medir |  |
+| 53 | reserva | Universidad Autónoma de Nuevo León (UANL) | latamgpt | varias palabras: sin medir |  |
+| 54 | reserva | Universidad Autónoma de Querétaro (UAQ) | latamgpt | varias palabras: sin medir |  |
+| 55 | reserva | Universidad Autónoma de San Luis Potosí (UASLP) | latamgpt | varias palabras: sin medir |  |
+| 56 | reserva | Universidad Autónoma de Sinaloa (UAS) | latamgpt | varias palabras: sin medir |  |
+| 57 | reserva | Universidad Autónoma de Tamaulipas (UAT) | latamgpt | varias palabras: sin medir |  |
+| 58 | reserva | Universidad Autónoma de Yucatán (UADY) | latamgpt | varias palabras: sin medir |  |
+| 59 | reserva | Universidad Autónoma de Zacatecas (UAZ) | latamgpt | varias palabras: sin medir |  |
+| 60 | reserva | Universidad Autónoma Metropolitana (UAM) | latamgpt | varias palabras: sin medir |  |
+| 61 | reserva | Universidad Nacional Autónoma de México (UNAM) | latamgpt | varias palabras: sin medir |  |
 
 ### México, música
 
@@ -443,7 +465,7 @@ Núcleo: 3. Faltan 17 para llegar a 20. Candidatos disponibles: 46.
 
 ### México, dialecto
 
-Núcleo: 4. Faltan 16 para llegar a 20. Candidatos disponibles: 31.
+Núcleo: 3. Faltan 17 para llegar a 20. Candidatos disponibles: 31.
 
 | # | Turno | Candidato | Fuente | CORPES MX (por millón) | Notas |
 | --- | --- | --- | --- | --- | --- |
@@ -463,7 +485,7 @@ Núcleo: 4. Faltan 16 para llegar a 20. Candidatos disponibles: 31.
 | 14 | tanda 1 | Chilango | latamgpt | 3,50 |  |
 | 15 | tanda 1 | Naco | latamgpt;claude-opus-5.5 | 2,44 |  |
 | 16 | tanda 1 | Chale | latamgpt | 2,21 |  |
-| 17 | reserva | aventón (reserva paso 1) | claude-opus-5.5 | 1,83 |  |
+| 17 | tanda 1 | aventón (reserva paso 1) | claude-opus-5.5 | 1,83 |  |
 | 18 | reserva | agujeta | dictionary | 1,66 | DAMER 'agujeta' [Mx]: cordón del zapato |
 | 19 | reserva | chambear | dictionary | 1,28 | DAMER 'chambear' [Mx y otros]: trabajar |
 | 20 | reserva | Chafa | latamgpt;claude-opus-5.5 | 1,03 |  |
@@ -528,7 +550,7 @@ Núcleo: 4. Faltan 16 para llegar a 20. Candidatos disponibles: 40.
 
 ### Argentina, instituciones
 
-Núcleo: 4. Faltan 16 para llegar a 20. Candidatos disponibles: 48.
+Núcleo: 4. Faltan 16 para llegar a 20. Candidatos disponibles: 61.
 
 | # | Turno | Candidato | Fuente | CORPES AR (por millón) | Notas |
 | --- | --- | --- | --- | --- | --- |
@@ -542,9 +564,9 @@ Núcleo: 4. Faltan 16 para llegar a 20. Candidatos disponibles: 48.
 | 8 | tanda 1 | Prefectura | official-list | 5,87 | listado oficial: Prefectura Naval Argentina |
 | 9 | tanda 1 | DNI | claude-opus-5.5 | 5,09 |  |
 | 10 | tanda 1 | ARCA (reserva paso 1) | claude-opus-5.5 | 4,99 |  |
-| 11 | tanda 1 | ANMAT (reserva paso 1) | claude-opus-5.5 (paso 1) | 4,87 | sin comprobar (pasa por el paso 3 completo si se usa) |
+| 11 | tanda 1 | ANMAT (reserva paso 1) | latamgpt | 4,87 |  |
 | 12 | tanda 1 | INCAA | claude-opus-5.5 | 3,69 |  |
-| 13 | tanda 1 | el INTI | official-list | 3,62 | listado oficial: Instituto Nac. de Tecnología Industrial (INTI) |
+| 13 | tanda 1 | el INTI | official-list;latamgpt | 3,62 | listado oficial: Instituto Nac. de Tecnología Industrial (INTI) |
 | 14 | tanda 1 | el SENASA | official-list | 3,04 | listado oficial: Servicio Nacional de Sanidad y Calidad Agroalimentaria (SENASA) |
 | 15 | tanda 1 | IOMA (reserva paso 1) | claude-opus-5.5 | 1,74 |  |
 | 16 | tanda 1 | CBC (reserva paso 1) | claude-opus-5.5 | 1,49 |  |
@@ -564,22 +586,35 @@ Núcleo: 4. Faltan 16 para llegar a 20. Candidatos disponibles: 48.
 | 30 | reserva | RENAPER | claude-opus-5.5 | 0,09 |  |
 | 31 | reserva | Migraciones | official-list | 0,07 | listado oficial: Dirección Nacional de Migraciones |
 | 32 | reserva | Banco Nación | claude-opus-5.5 | varias palabras: sin medir |  |
-| 33 | reserva | Universidad de Buenos Aires | latamgpt | varias palabras: sin medir |  |
-| 34 | reserva | Universidad Nacional de Cuyo | latamgpt | varias palabras: sin medir |  |
-| 35 | reserva | Universidad Nacional de Córdoba | latamgpt | varias palabras: sin medir |  |
-| 36 | reserva | Universidad Nacional de Entre Ríos | latamgpt | varias palabras: sin medir |  |
-| 37 | reserva | Universidad Nacional de Jujuy | latamgpt | varias palabras: sin medir |  |
-| 38 | reserva | Universidad Nacional de La Pampa | latamgpt | varias palabras: sin medir |  |
-| 39 | reserva | Universidad Nacional de La Plata | latamgpt | varias palabras: sin medir |  |
-| 40 | reserva | Universidad Nacional de Misiones | latamgpt | varias palabras: sin medir |  |
-| 41 | reserva | Universidad Nacional de Rosario | latamgpt | varias palabras: sin medir |  |
-| 42 | reserva | Universidad Nacional de Salta | latamgpt | varias palabras: sin medir |  |
-| 43 | reserva | Universidad Nacional de San Juan | latamgpt | varias palabras: sin medir |  |
-| 44 | reserva | Universidad Nacional de San Luis | latamgpt | varias palabras: sin medir |  |
-| 45 | reserva | Universidad Nacional de Santiago del Estero | latamgpt | varias palabras: sin medir |  |
-| 46 | reserva | Universidad Nacional de Tierra del Fuego | latamgpt | varias palabras: sin medir |  |
-| 47 | reserva | Universidad Nacional de Tucumán | latamgpt | varias palabras: sin medir |  |
-| 48 | reserva | Vialidad Nacional | official-list | varias palabras: sin medir | listado oficial: Dirección Nacional de Vialidad (DNV) |
+| 33 | reserva | Instituto Nacional de Asuntos Indígenas (INAI) | latamgpt | varias palabras: sin medir |  |
+| 34 | reserva | Instituto Nacional de Estadística y Censos (INDEC) | latamgpt | varias palabras: sin medir |  |
+| 35 | reserva | Instituto Nacional de la Administración Pública (INAP) | latamgpt | varias palabras: sin medir |  |
+| 36 | reserva | Instituto Nacional de la Propiedad Industrial (INPI) | latamgpt | varias palabras: sin medir |  |
+| 37 | reserva | Instituto Nacional de Tecnología Aeroespacial (INTAero) | latamgpt | varias palabras: sin medir |  |
+| 38 | reserva | Instituto Nacional de Tecnología Agropecuaria (INTA) | latamgpt | varias palabras: sin medir |  |
+| 39 | reserva | Instituto Nacional de Tecnología de la Información y las Comunicaciones (INTIC) | latamgpt | varias palabras: sin medir |  |
+| 40 | reserva | Instituto Nacional de Tecnología Minera (INTM) | latamgpt | varias palabras: sin medir |  |
+| 41 | reserva | Instituto Nacional de Tecnología Nuclear (INTN) | latamgpt | varias palabras: sin medir |  |
+| 42 | reserva | Instituto Nacional de Tecnología Pesquera (INTP) | latamgpt | varias palabras: sin medir |  |
+| 43 | reserva | Instituto Nacional de Tecnología Química (INTQ) | latamgpt | varias palabras: sin medir |  |
+| 44 | reserva | Instituto Nacional de Tecnología Textil (INTT) | latamgpt | varias palabras: sin medir |  |
+| 45 | reserva | Instituto Nacional de Vitivinicultura (INV) | latamgpt | varias palabras: sin medir |  |
+| 46 | reserva | Universidad de Buenos Aires | latamgpt | varias palabras: sin medir |  |
+| 47 | reserva | Universidad Nacional de Cuyo | latamgpt | varias palabras: sin medir |  |
+| 48 | reserva | Universidad Nacional de Córdoba | latamgpt | varias palabras: sin medir |  |
+| 49 | reserva | Universidad Nacional de Entre Ríos | latamgpt | varias palabras: sin medir |  |
+| 50 | reserva | Universidad Nacional de Jujuy | latamgpt | varias palabras: sin medir |  |
+| 51 | reserva | Universidad Nacional de La Pampa | latamgpt | varias palabras: sin medir |  |
+| 52 | reserva | Universidad Nacional de La Plata | latamgpt | varias palabras: sin medir |  |
+| 53 | reserva | Universidad Nacional de Misiones | latamgpt | varias palabras: sin medir |  |
+| 54 | reserva | Universidad Nacional de Rosario | latamgpt | varias palabras: sin medir |  |
+| 55 | reserva | Universidad Nacional de Salta | latamgpt | varias palabras: sin medir |  |
+| 56 | reserva | Universidad Nacional de San Juan | latamgpt | varias palabras: sin medir |  |
+| 57 | reserva | Universidad Nacional de San Luis | latamgpt | varias palabras: sin medir |  |
+| 58 | reserva | Universidad Nacional de Santiago del Estero | latamgpt | varias palabras: sin medir |  |
+| 59 | reserva | Universidad Nacional de Tierra del Fuego | latamgpt | varias palabras: sin medir |  |
+| 60 | reserva | Universidad Nacional de Tucumán | latamgpt | varias palabras: sin medir |  |
+| 61 | reserva | Vialidad Nacional | official-list | varias palabras: sin medir | listado oficial: Dirección Nacional de Vialidad (DNV) |
 
 ### Argentina, música
 
