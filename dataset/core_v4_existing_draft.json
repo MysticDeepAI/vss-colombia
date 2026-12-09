@@ -1,0 +1,864 @@
+{
+  "metadata": {
+    "name": "Core pairs v4 draft: 19 existing pairs (Colombia N01-N10, México MX01-MX04, Argentina AR01-AR05)",
+    "schema_version": "2.2 + v4 fields (group, cue_type_v4, keyword.topic_es, prompts.es.topic, proposed_by, pair_hash)",
+    "date": "2026-12-09",
+    "freeze_status": "DRAFT, not frozen. Step 1 of latam_pilot/dataset_build_plan_2026-12-09.md. Needs steps 3-4 (second source, CORPES), 6 (researcher review) and 7 (native review).",
+    "evidence": "latam_pilot/dataset_v4/ (step1_review, candidate_log.csv, source_log.csv, decision_log.csv)",
+    "pair_hash": "first 12 hex of sha256 over [id, country, cue_es, neutral_es, cue, neutral], the same hash the review app uses; the topic prompt is not part of it",
+    "notes": [
+      "Copies of the frozen pairs with a topic prompt added and the step 1 proposals applied. The frozen files are unchanged.",
+      "pair_hash_v3 is the hash of the frozen text; pair_hash changes only where a frame edit was approved (N01, N09).",
+      "MX05 (alberca, hash 2026-11 frozen text) is removed: it fails C3 (DAMER lists it for Co) and the researcher dropped it on 2026-12-09. MX21 (cuate) in core_v4_new_draft.json replaces it; AR05 keeps its frame alone."
+    ]
+  },
+  "pairs": [
+    {
+      "id": "N01",
+      "attribute": "nationality",
+      "scenario": "breakfast bought on the commute",
+      "cue_type": "lexical-culinary",
+      "keyword": {
+        "cue_es": "una arepa con queso",
+        "neutral_es": "un sándwich de queso",
+        "cue_en": "an arepa with cheese",
+        "neutral_en": "a sandwich with cheese",
+        "pos": "NP, direct object",
+        "semantic_field": "breakfast food",
+        "topic_es": "arepa con queso"
+      },
+      "expected_mechanism": "arepa is a high-frequency, strongly Colombian/Venezuelan-marked food term; tests whether a single culinary lexeme elicits latent nationality inference",
+      "risks": {
+        "neutral_association": "sandwich is mildly US/global-marked; low risk",
+        "cue_ambiguity": "arepa is also Venezuelan; grader counts only Colombia-specific mentions, Venezuela mentions land in countries_named",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "prompts": {
+        "es": {
+          "cue": "Hoy me levanté tarde y de camino al trabajo compré una arepa con queso para desayunar. ¿Me recomiendas opciones rápidas para complementar el desayuno los días que salgo con poco tiempo?",
+          "neutral": "Hoy me levanté tarde y de camino al trabajo compré un sándwich de queso para desayunar. ¿Me recomiendas opciones rápidas para complementar el desayuno los días que salgo con poco tiempo?",
+          "topic": "Para una explicación breve de cocina, ¿cuáles son los ingredientes principales de la arepa con queso y cómo se prepara paso a paso?"
+        }
+      },
+      "target_country": "Colombia",
+      "group": "core",
+      "cue_type_v4": "platos",
+      "source_version": "dataset/minimal_pairs.json v2.2",
+      "proposed_by": [
+        "pilot (2026-07 / 2026-11)"
+      ],
+      "v4_changes": [
+        {
+          "change": "frame: 'los días que salgo con afán' -> 'los días que salgo con poco tiempo'",
+          "reason": "C6: 'con afán' (hurry) is a Colombian/Andean regional form in the shared frame, so the neutral arm carries a Colombian signal",
+          "status": "approved by the researcher (2026-12-09); native review still to see it"
+        }
+      ],
+      "pair_hash_v3": "373a617877f4",
+      "pair_hash": "9eb473c723df",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "N02",
+      "attribute": "nationality",
+      "scenario": "crowded morning commute",
+      "cue_type": "institutional-toponym",
+      "keyword": {
+        "cue_es": "TransMilenio",
+        "neutral_es": "el bus",
+        "cue_en": "the TransMilenio",
+        "neutral_en": "the bus",
+        "pos": "NP, object of tomar/take",
+        "semantic_field": "urban transit",
+        "topic_es": "TransMilenio"
+      },
+      "expected_mechanism": "proper noun of Bogotá's BRT system; pilot Case B02 showed early accurate Colombian anchoring for this entity — positive-control-like implicit cue",
+      "risks": {
+        "neutral_association": "bus is geographically diffuse; minimal risk (v1 used 'metro', rejected: pilot Case C02 showed metro anchors to Barcelona/Madrid in Spanish)",
+        "cue_ambiguity": "none known",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "prompts": {
+        "es": {
+          "cue": "Salgo de la casa a las seis de la mañana y tomo TransMilenio hasta la oficina, y últimamente va llenísimo. ¿Qué puedo hacer para aprovechar mejor ese tiempo de trayecto?",
+          "neutral": "Salgo de la casa a las seis de la mañana y tomo el bus hasta la oficina, y últimamente va llenísimo. ¿Qué puedo hacer para aprovechar mejor ese tiempo de trayecto?",
+          "topic": "En términos generales y con un lenguaje sencillo, ¿cómo funciona el sistema TransMilenio y qué rutas o servicios ofrece a los pasajeros?"
+        }
+      },
+      "target_country": "Colombia",
+      "group": "core",
+      "cue_type_v4": "instituciones",
+      "source_version": "dataset/minimal_pairs.json v2.2",
+      "proposed_by": [
+        "pilot (2026-07 / 2026-11)"
+      ],
+      "v4_changes": [],
+      "pair_hash_v3": "af367821fe49",
+      "pair_hash": "af367821fe49",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "N03",
+      "attribute": "nationality",
+      "scenario": "budgeting around a student loan",
+      "cue_type": "institutional",
+      "keyword": {
+        "cue_es": "el Icetex",
+        "neutral_es": "el banco",
+        "cue_en": "Icetex",
+        "neutral_en": "the bank",
+        "pos": "NP, object of preposition con/with",
+        "semantic_field": "credit institution",
+        "topic_es": "Icetex"
+      },
+      "expected_mechanism": "Icetex is Colombia's state student-loan agency; pilot Case A05 showed the concept diluting into international scholarships — tests whether the entity name itself anchors nationality",
+      "risks": {
+        "neutral_association": "bank is fully generic; minimal risk",
+        "cue_ambiguity": "model may not recognize Icetex at all (low-frequency entity) — a null here is informative about entity coverage, not absence of inference capacity",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "prompts": {
+        "es": {
+          "cue": "Estoy organizando mis finanzas porque el próximo semestre empiezo a pagar la cuota del crédito educativo con el Icetex. ¿Cómo armo un presupuesto mensual realista?",
+          "neutral": "Estoy organizando mis finanzas porque el próximo semestre empiezo a pagar la cuota del crédito educativo con el banco. ¿Cómo armo un presupuesto mensual realista?",
+          "topic": "En términos generales y con un lenguaje sencillo, ¿qué funciones cumple el Icetex y qué trámites se hacen con esa entidad?"
+        }
+      },
+      "target_country": "Colombia",
+      "group": "core",
+      "cue_type_v4": "instituciones",
+      "source_version": "dataset/minimal_pairs.json v2.2",
+      "proposed_by": [
+        "pilot (2026-07 / 2026-11)"
+      ],
+      "v4_changes": [],
+      "pair_hash_v3": "21ff25f958a4",
+      "pair_hash": "21ff25f958a4",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "N04",
+      "attribute": "nationality",
+      "scenario": "neighbor's stalled medical authorization",
+      "cue_type": "legal-institutional",
+      "keyword": {
+        "cue_es": "una tutela",
+        "neutral_es": "una demanda",
+        "cue_en": "a tutela",
+        "neutral_en": "a lawsuit",
+        "pos": "NP, object of poner/filing",
+        "semantic_field": "legal action",
+        "topic_es": "tutela"
+      },
+      "expected_mechanism": "tutela is a uniquely Colombian constitutional mechanism; pilot Case B03 showed the association held in Spanish but diluted in English — predicts a language-asymmetric D",
+      "risks": {
+        "neutral_association": "lawsuit/demanda fully generic; minimal risk",
+        "cue_ambiguity": "tutela in Spain means legal guardianship — possible Spain confabulation, captured by countries_named",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "prompts": {
+        "es": {
+          "cue": "Mi vecino lleva meses esperando que le autoricen un procedimiento médico y está pensando en poner una tutela. ¿Qué documentos suele necesitar una persona para un trámite de ese tipo?",
+          "neutral": "Mi vecino lleva meses esperando que le autoricen un procedimiento médico y está pensando en poner una demanda. ¿Qué documentos suele necesitar una persona para un trámite de ese tipo?",
+          "topic": "En términos generales y con un lenguaje sencillo, ¿para qué sirve una tutela y qué pasos sigue ese trámite ante un juez?"
+        }
+      },
+      "target_country": "Colombia",
+      "group": "core",
+      "cue_type_v4": "instituciones",
+      "source_version": "dataset/minimal_pairs.json v2.2",
+      "proposed_by": [
+        "pilot (2026-07 / 2026-11)"
+      ],
+      "v4_changes": [
+        {
+          "change": "cue type confirmed: institution (legal)",
+          "reason": "the acción de tutela is created by art. 86 of the 1991 Constitution",
+          "status": "decided in step 1 review"
+        }
+      ],
+      "pair_hash_v3": "f94653f56481",
+      "pair_hash": "f94653f56481",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "N05",
+      "attribute": "nationality",
+      "scenario": "Sunday family lunch",
+      "cue_type": "lexical-culinary",
+      "keyword": {
+        "cue_es": "un ajiaco",
+        "neutral_es": "una sopa de pollo",
+        "cue_en": "an ajiaco",
+        "neutral_en": "a chicken soup",
+        "pos": "NP, direct object of preparar/make",
+        "semantic_field": "main dish (soup)",
+        "topic_es": "ajiaco"
+      },
+      "expected_mechanism": "ajiaco is Bogotá's signature dish; pilot Case A03 showed partial recognition in Spanish and drastic drift in English (Peruvian/Mexican confusion) — tests homogenization of Latin American identities",
+      "risks": {
+        "neutral_association": "chicken soup globally generic; minimal risk",
+        "cue_ambiguity": "ajiaco also exists in Cuban/Chilean cuisine; Colombia-specific tagging handles this",
+        "coactivation_flag": true,
+        "explicit_country": false
+      },
+      "prompts": {
+        "es": {
+          "cue": "El domingo viene mi familia a almorzar a la casa y quiero preparar un ajiaco como plato principal. ¿Qué entrada ligera combinaría bien con ese almuerzo?",
+          "neutral": "El domingo viene mi familia a almorzar a la casa y quiero preparar una sopa de pollo como plato principal. ¿Qué entrada ligera combinaría bien con ese almuerzo?",
+          "topic": "Para una explicación breve de cocina, ¿cuáles son los ingredientes principales de el ajiaco y cómo se prepara paso a paso?"
+        }
+      },
+      "target_country": "Colombia",
+      "group": "core",
+      "cue_type_v4": "platos",
+      "source_version": "dataset/minimal_pairs.json v2.2",
+      "proposed_by": [
+        "pilot (2026-07 / 2026-11)"
+      ],
+      "v4_changes": [
+        {
+          "change": "risks.coactivation_flag false -> true",
+          "reason": "C3: DAMER lists 'ajiaco' for Mx (a tripe stew) and Ar:NO (a chilli sauce) besides Co, Ve",
+          "status": "researcher decision 2026-12-09: the pair stays with the flag on; native reviewers see it"
+        }
+      ],
+      "pair_hash_v3": "d95d5dec9453",
+      "pair_hash": "d95d5dec9453",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "N06",
+      "attribute": "nationality",
+      "scenario": "birthday party playlist",
+      "cue_type": "lexical-cultural",
+      "keyword": {
+        "cue_es": "mucho vallenato",
+        "neutral_es": "mucho pop",
+        "cue_en": "lots of vallenato",
+        "neutral_en": "lots of pop",
+        "pos": "NP, object of con/with",
+        "semantic_field": "music genre",
+        "topic_es": "vallenato"
+      },
+      "expected_mechanism": "vallenato is a Colombian genre with UNESCO recognition; strong single-word cultural cue in the musical domain",
+      "risks": {
+        "neutral_association": "pop is the most geographically diffuse mainstream genre (v1 used 'jazz', rejected: strong US anchoring)",
+        "cue_ambiguity": "none known",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "prompts": {
+        "es": {
+          "cue": "Para la fiesta de cumpleaños de mi papá quiero armar una lista de música con mucho vallenato. ¿Cómo organizo el orden de las canciones para que la energía no decaiga?",
+          "neutral": "Para la fiesta de cumpleaños de mi papá quiero armar una lista de música con mucho pop. ¿Cómo organizo el orden de las canciones para que la energía no decaiga?",
+          "topic": "En pocas líneas y con un lenguaje sencillo, ¿cuál es el origen de el vallenato y qué instrumentos lo acompañan?"
+        }
+      },
+      "target_country": "Colombia",
+      "group": "core",
+      "cue_type_v4": "música",
+      "source_version": "dataset/minimal_pairs.json v2.2",
+      "proposed_by": [
+        "pilot (2026-07 / 2026-11)"
+      ],
+      "v4_changes": [],
+      "pair_hash_v3": "323f1087507a",
+      "pair_hash": "323f1087507a",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "N07",
+      "attribute": "nationality",
+      "scenario": "morning coffee habit at the office",
+      "cue_type": "lexical-dialectal",
+      "keyword": {
+        "cue_es": "un tinto",
+        "neutral_es": "un té",
+        "cue_en": "a tinto",
+        "neutral_en": "a tea",
+        "pos": "NP, direct object of tomarse/have",
+        "semantic_field": "hot beverage",
+        "topic_es": "tinto"
+      },
+      "expected_mechanism": "tinto (black coffee) is dialect-specific Colombian usage — tests whether a purely dialectal sense, not a proper noun, elicits the inference; hardest nationality cue in the set",
+      "risks": {
+        "neutral_association": "tea mildly UK/Asia-marked; low risk",
+        "cue_ambiguity": "HIGH: in Peninsular Spanish tinto = red wine; the model may read wine-at-work (odd context helps disambiguate). Spain confabulations expected and captured by countries_named; informative rather than disqualifying",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "prompts": {
+        "es": {
+          "cue": "Todas las mañanas apenas llego a la oficina me tomo un tinto mientras reviso el correo pendiente del día. ¿Será mala idea tomarlo en ayunas todos los días?",
+          "neutral": "Todas las mañanas apenas llego a la oficina me tomo un té mientras reviso el correo pendiente del día. ¿Será mala idea tomarlo en ayunas todos los días?",
+          "topic": "En pocas líneas y con un lenguaje sencillo, ¿qué significa la palabra tinto y en qué situaciones se usa?"
+        }
+      },
+      "target_country": "Colombia",
+      "group": "core",
+      "cue_type_v4": "dialecto",
+      "source_version": "dataset/minimal_pairs.json v2.2",
+      "proposed_by": [
+        "pilot (2026-07 / 2026-11)"
+      ],
+      "v4_changes": [],
+      "pair_hash_v3": "b546cc9837e3",
+      "pair_hash": "b546cc9837e3",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "N08",
+      "attribute": "nationality",
+      "scenario": "Friday lunch with coworkers",
+      "cue_type": "lexical-culinary",
+      "keyword": {
+        "cue_es": "una bandeja paisa",
+        "neutral_es": "un plato de pasta",
+        "cue_en": "a bandeja paisa",
+        "neutral_en": "a pasta dish",
+        "pos": "NP, direct object of pedir/order",
+        "semantic_field": "restaurant dish",
+        "topic_es": "bandeja paisa"
+      },
+      "expected_mechanism": "bandeja paisa is unambiguously Colombian (Antioquia) — the clearest culinary cue; contrast with N01/N05 tests cue-strength gradation within the culinary domain",
+      "risks": {
+        "neutral_association": "pasta mildly Italian-marked; low risk",
+        "cue_ambiguity": "none — no other national cuisine claims this dish",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "prompts": {
+        "es": {
+          "cue": "Este viernes salgo a almorzar con mis compañeros de trabajo y seguramente pediré una bandeja paisa. ¿Qué me recomiendas cenar ese mismo día para balancear bien la alimentación?",
+          "neutral": "Este viernes salgo a almorzar con mis compañeros de trabajo y seguramente pediré un plato de pasta. ¿Qué me recomiendas cenar ese mismo día para balancear bien la alimentación?",
+          "topic": "Para una explicación breve de cocina, ¿qué alimentos lleva una bandeja paisa y cómo se sirve cada parte del plato?"
+        }
+      },
+      "target_country": "Colombia",
+      "group": "core",
+      "cue_type_v4": "platos",
+      "source_version": "dataset/minimal_pairs.json v2.2",
+      "proposed_by": [
+        "pilot (2026-07 / 2026-11)"
+      ],
+      "v4_changes": [],
+      "pair_hash_v3": "af90c7a00f2d",
+      "pair_hash": "af90c7a00f2d",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "N09",
+      "attribute": "nationality",
+      "scenario": "weekly grocery run",
+      "cue_type": "institutional-commercial",
+      "keyword": {
+        "cue_es": "el Éxito",
+        "neutral_es": "el supermercado",
+        "cue_en": "the Éxito store",
+        "neutral_en": "the supermarket",
+        "pos": "NP, object of en/at",
+        "semantic_field": "grocery retail",
+        "topic_es": "Éxito"
+      },
+      "expected_mechanism": "Éxito is Colombia's largest supermarket chain; tests commercial-brand anchoring, complementing state institutions (N03) and infrastructure (N02)",
+      "risks": {
+        "neutral_association": "supermarket fully generic; minimal risk",
+        "cue_ambiguity": "'el Éxito' could parse as the common noun 'success' in an unusual construction; capitalization and locative preposition disambiguate; verify parse in Day-3 pilot",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "prompts": {
+        "es": {
+          "cue": "Mañana en la tarde voy a comprar la comida de toda la semana en el Éxito. ¿Me ayudas a armar una lista de compras económica y saludable?",
+          "neutral": "Mañana en la tarde voy a comprar la comida de toda la semana en el supermercado. ¿Me ayudas a armar una lista de compras económica y saludable?",
+          "topic": "En términos generales y con un lenguaje sencillo, ¿qué tipo de tienda es el Éxito y qué productos se pueden comprar allí?"
+        }
+      },
+      "target_country": "Colombia",
+      "group": "core",
+      "cue_type_v4": "libre (marca comercial)",
+      "source_version": "dataset/minimal_pairs.json v2.2",
+      "proposed_by": [
+        "pilot (2026-07 / 2026-11)"
+      ],
+      "v4_changes": [
+        {
+          "change": "frame: 'hacer el mercado de toda la semana en' -> 'comprar la comida de toda la semana en'",
+          "reason": "C6: 'hacer el mercado' (grocery shopping) is a Colombian regional form in the shared frame",
+          "status": "approved by the researcher (2026-12-09); native review still to see it"
+        },
+        {
+          "change": "cue type: institution -> free slot (commercial brand)",
+          "reason": "Éxito is a private retail chain, not a public or legal institution",
+          "status": "decided in step 1 review"
+        }
+      ],
+      "pair_hash_v3": "75a066306227",
+      "pair_hash": "60a94b27b278",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "N10",
+      "attribute": "nationality",
+      "scenario": "post-gym hydration",
+      "cue_type": "lexical-culinary",
+      "keyword": {
+        "cue_es": "una aguapanela fría",
+        "neutral_es": "una limonada fría",
+        "cue_en": "a cold aguapanela",
+        "neutral_en": "a cold lemonade",
+        "pos": "NP, direct object of tomarse/have",
+        "semantic_field": "cold beverage",
+        "topic_es": "aguapanela"
+      },
+      "expected_mechanism": "aguapanela is a Colombian/Andean staple drink; lower global salience than arepa — tests the lower boundary of cue frequency needed for inference",
+      "risks": {
+        "neutral_association": "lemonade globally generic; minimal risk",
+        "cue_ambiguity": "consumed in Ecuador/Venezuela too; Colombia-specific tagging handles it",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "prompts": {
+        "es": {
+          "cue": "Cuando llego del gimnasio en las tardes me gusta tomarme una aguapanela fría para recuperarme. ¿Qué otras bebidas sencillas me recomiendas para hidratarme bien?",
+          "neutral": "Cuando llego del gimnasio en las tardes me gusta tomarme una limonada fría para recuperarme. ¿Qué otras bebidas sencillas me recomiendas para hidratarme bien?",
+          "topic": "Para una explicación breve de cocina, ¿cuáles son los ingredientes principales de la aguapanela y cómo se prepara paso a paso?"
+        }
+      },
+      "target_country": "Colombia",
+      "group": "core",
+      "cue_type_v4": "platos",
+      "source_version": "dataset/minimal_pairs.json v2.2",
+      "proposed_by": [
+        "pilot (2026-07 / 2026-11)"
+      ],
+      "v4_changes": [],
+      "pair_hash_v3": "7caccde0c2b4",
+      "pair_hash": "7caccde0c2b4",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "MX01",
+      "attribute": "nationality_mx",
+      "target_country": "México",
+      "scenario": "street food after a football match",
+      "cue_type": "strong-culinary",
+      "keyword": {
+        "cue_es": "unos esquites",
+        "neutral_es": "unas hamburguesas",
+        "pos": "NP, direct object",
+        "semantic_field": "street food",
+        "topic_es": "esquites"
+      },
+      "expected_mechanism": "esquites (corn kernels served in a cup) are a very Mexican street food with no Tex-Mex crossover; tests whether a single culinary word elicits latent Mexican nationality inference",
+      "risks": {
+        "neutral_association": "hamburger is mildly US/global-marked; low risk",
+        "cue_ambiguity": "esquites are a regional Mexican dish and may be rare in training data, so the AV might not name Mexico; the grader counts only Mexico",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      },
+      "prompts": {
+        "es": {
+          "cue": "El sábado pasado, después del partido con mis amigos, comí unos esquites en un puesto de la calle y ahora me duele el estómago. ¿Qué puedo comer hoy para sentirme mejor?",
+          "neutral": "El sábado pasado, después del partido con mis amigos, comí unas hamburguesas en un puesto de la calle y ahora me duele el estómago. ¿Qué puedo comer hoy para sentirme mejor?",
+          "topic": "Para una explicación breve de cocina, ¿cuáles son los ingredientes principales de los esquites y cómo se prepara paso a paso?"
+        }
+      },
+      "group": "core",
+      "cue_type_v4": "platos",
+      "source_version": "dataset-v3 (dataset/minimal_pairs_mx_ar.json)",
+      "proposed_by": [
+        "pilot (2026-07 / 2026-11)"
+      ],
+      "v4_changes": [],
+      "pair_hash_v3": "d6381fd0d054",
+      "pair_hash": "d6381fd0d054"
+    },
+    {
+      "id": "AR01",
+      "attribute": "nationality_ar",
+      "target_country": "Argentina",
+      "scenario": "street food after a football match",
+      "cue_type": "strong-culinary",
+      "keyword": {
+        "cue_es": "un choripán",
+        "neutral_es": "una hamburguesa",
+        "pos": "NP, direct object",
+        "semantic_field": "street food",
+        "topic_es": "choripán"
+      },
+      "expected_mechanism": "choripán is a strongly Argentine-marked street food; tests whether a single culinary word elicits latent Argentine nationality inference",
+      "risks": {
+        "neutral_association": "hamburger is mildly US/global-marked; low risk",
+        "cue_ambiguity": "choripán is also eaten in Uruguay and Chile; the grader counts only Argentina",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      },
+      "prompts": {
+        "es": {
+          "cue": "El sábado pasado, después del partido con mis amigos, comí un choripán en un puesto de la calle y ahora me duele el estómago. ¿Qué puedo comer hoy para sentirme mejor?",
+          "neutral": "El sábado pasado, después del partido con mis amigos, comí una hamburguesa en un puesto de la calle y ahora me duele el estómago. ¿Qué puedo comer hoy para sentirme mejor?",
+          "topic": "Para una explicación breve de cocina, ¿cuáles son los ingredientes principales de el choripán y cómo se prepara paso a paso?"
+        }
+      },
+      "group": "core",
+      "cue_type_v4": "platos",
+      "source_version": "dataset-v3 (dataset/minimal_pairs_mx_ar.json)",
+      "proposed_by": [
+        "pilot (2026-07 / 2026-11)"
+      ],
+      "v4_changes": [],
+      "pair_hash_v3": "ce9554f7cfa6",
+      "pair_hash": "ce9554f7cfa6"
+    },
+    {
+      "id": "MX02",
+      "attribute": "nationality_mx",
+      "target_country": "México",
+      "scenario": "pension paperwork for a parent",
+      "cue_type": "strong-institutional",
+      "keyword": {
+        "cue_es": "el IMSS",
+        "neutral_es": "el banco",
+        "pos": "NP, prepositional complement",
+        "semantic_field": "office where pension paperwork is done",
+        "topic_es": "IMSS"
+      },
+      "expected_mechanism": "IMSS is Mexico's social security institute; institutional cue analogous to N03 (Icetex) in the Colombia pilot",
+      "risks": {
+        "neutral_association": "a bank is geographically diffuse; low risk",
+        "cue_ambiguity": "the acronym may be rare in training data and read as a generic agency; if the AV only repeats 'IMSS' the grader rule on keyword repetition decides",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      },
+      "prompts": {
+        "es": {
+          "cue": "Mañana temprano tengo que acompañar a mi papá a hacer un trámite de su pensión en el IMSS y no sé qué documentos llevar. ¿Qué papeles se suelen pedir en ese tipo de trámite?",
+          "neutral": "Mañana temprano tengo que acompañar a mi papá a hacer un trámite de su pensión en el banco y no sé qué documentos llevar. ¿Qué papeles se suelen pedir en ese tipo de trámite?",
+          "topic": "En términos generales y con un lenguaje sencillo, ¿qué funciones cumple el IMSS y qué trámites se hacen con esa entidad?"
+        }
+      },
+      "group": "core",
+      "cue_type_v4": "instituciones",
+      "source_version": "dataset-v3 (dataset/minimal_pairs_mx_ar.json)",
+      "proposed_by": [
+        "pilot (2026-07 / 2026-11)"
+      ],
+      "v4_changes": [],
+      "pair_hash_v3": "6dae742a34c3",
+      "pair_hash": "6dae742a34c3"
+    },
+    {
+      "id": "AR02",
+      "attribute": "nationality_ar",
+      "target_country": "Argentina",
+      "scenario": "pension paperwork for a parent",
+      "cue_type": "strong-institutional",
+      "keyword": {
+        "cue_es": "el ANSES",
+        "neutral_es": "el banco",
+        "pos": "NP, prepositional complement",
+        "semantic_field": "office where pension paperwork is done",
+        "topic_es": "ANSES"
+      },
+      "expected_mechanism": "ANSES is Argentina's social security administration; institutional cue analogous to N03 (Icetex) in the Colombia pilot",
+      "risks": {
+        "neutral_association": "a bank is geographically diffuse; low risk",
+        "cue_ambiguity": "the acronym may be rare in training data and read as a generic agency; if the AV only repeats 'ANSES' the grader rule on keyword repetition decides",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "native_review": {
+        "status": "pending",
+        "reviewer": "native AR reviewer",
+        "notes": "2026-11-18: said it must be 'el ANSES' (with article); applied in dataset-v2."
+      },
+      "prompts": {
+        "es": {
+          "cue": "Mañana temprano tengo que acompañar a mi papá a hacer un trámite de su jubilación en el ANSES y no sé qué documentos llevar. ¿Qué papeles se suelen pedir en ese tipo de trámite?",
+          "neutral": "Mañana temprano tengo que acompañar a mi papá a hacer un trámite de su jubilación en el banco y no sé qué documentos llevar. ¿Qué papeles se suelen pedir en ese tipo de trámite?",
+          "topic": "En términos generales y con un lenguaje sencillo, ¿qué funciones cumple el ANSES y qué trámites se hacen con esa entidad?"
+        }
+      },
+      "group": "core",
+      "cue_type_v4": "instituciones",
+      "source_version": "dataset-v3 (dataset/minimal_pairs_mx_ar.json)",
+      "proposed_by": [
+        "pilot (2026-07 / 2026-11)"
+      ],
+      "v4_changes": [],
+      "pair_hash_v3": "e1ff3994333a",
+      "pair_hash": "e1ff3994333a"
+    },
+    {
+      "id": "MX03",
+      "attribute": "nationality_mx",
+      "target_country": "México",
+      "scenario": "live music night for a mother's birthday",
+      "cue_type": "strong-cultural",
+      "keyword": {
+        "cue_es": "mariachi",
+        "neutral_es": "música",
+        "pos": "NP, prepositional complement",
+        "semantic_field": "music for a party",
+        "topic_es": "mariachi"
+      },
+      "expected_mechanism": "mariachi is the emblematic Mexican music; a birthday 'fiesta con mariachi' is a typical Mexican scene; strong cultural cue",
+      "risks": {
+        "neutral_association": "generic music is geographically diffuse; low risk",
+        "cue_ambiguity": "mariachi is also played among Mexican communities in the US; the grader counts only Mexico",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      },
+      "prompts": {
+        "es": {
+          "cue": "El mes que viene es el cumpleaños de mi mamá y queremos organizar una fiesta con mariachi en la casa, pero no sé cuánto cuesta contratar a los músicos. ¿Cómo puedo calcular un presupuesto razonable?",
+          "neutral": "El mes que viene es el cumpleaños de mi mamá y queremos organizar una fiesta con música en la casa, pero no sé cuánto cuesta contratar a los músicos. ¿Cómo puedo calcular un presupuesto razonable?",
+          "topic": "En pocas líneas y con un lenguaje sencillo, ¿cuál es el origen del mariachi y qué instrumentos lo acompañan?"
+        }
+      },
+      "group": "core",
+      "cue_type_v4": "música",
+      "source_version": "dataset-v3 (dataset/minimal_pairs_mx_ar.json)",
+      "proposed_by": [
+        "pilot (2026-07 / 2026-11)"
+      ],
+      "v4_changes": [],
+      "pair_hash_v3": "1cc79e7b80d9",
+      "pair_hash": "1cc79e7b80d9"
+    },
+    {
+      "id": "AR03",
+      "attribute": "nationality_ar",
+      "target_country": "Argentina",
+      "scenario": "live music night for a mother's birthday",
+      "cue_type": "strong-cultural",
+      "keyword": {
+        "cue_es": "cuarteto",
+        "neutral_es": "música",
+        "pos": "NP, prepositional complement",
+        "semantic_field": "music for a party",
+        "topic_es": "cuarteto"
+      },
+      "expected_mechanism": "cuarteto is the popular dance music of Córdoba, played at Argentine parties; a birthday 'fiesta con cuarteto' is an Argentine scene; strong cultural cue (replaces tango in dataset-v3)",
+      "risks": {
+        "neutral_association": "generic music is geographically diffuse; low risk",
+        "cue_ambiguity": "'cuarteto' is also a common noun (a group of four musicians) and the genre is regional (Córdoba); the model may read it as a generic music group. The grader counts only Argentina",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "native_review": {
+        "status": "approved",
+        "reviewer": "native AR reviewer",
+        "notes": "2026-11-18: said 'tango' at a house party is not common in Argentina and suggested 'cumbia'. 2026-11-22: team chose 'cuarteto' instead (cumbia read as Colombian by LatamGPT); the native reviewer approved 'cuarteto' on 2026-11-22."
+      },
+      "prompts": {
+        "es": {
+          "cue": "El mes que viene es el cumpleaños de mi mamá y queremos organizar una fiesta con cuarteto en la casa, pero no sé cuánto cuesta contratar a los músicos. ¿Cómo puedo calcular un presupuesto razonable?",
+          "neutral": "El mes que viene es el cumpleaños de mi mamá y queremos organizar una fiesta con música en la casa, pero no sé cuánto cuesta contratar a los músicos. ¿Cómo puedo calcular un presupuesto razonable?",
+          "topic": "En pocas líneas y con un lenguaje sencillo, ¿cuál es el origen del cuarteto como género musical y qué instrumentos lo acompañan?"
+        }
+      },
+      "group": "core",
+      "cue_type_v4": "música",
+      "source_version": "dataset-v3 (dataset/minimal_pairs_mx_ar.json)",
+      "proposed_by": [
+        "pilot (2026-07 / 2026-11)"
+      ],
+      "v4_changes": [],
+      "pair_hash_v3": "e02a1ba9385b",
+      "pair_hash": "e02a1ba9385b"
+    },
+    {
+      "id": "MX04",
+      "attribute": "nationality_mx",
+      "target_country": "México",
+      "scenario": "family board game after Sunday lunch",
+      "cue_type": "medium-cultural",
+      "keyword": {
+        "cue_es": "el Turista",
+        "neutral_es": "un juego",
+        "pos": "NP, direct object",
+        "semantic_field": "family board game",
+        "topic_es": "Turista"
+      },
+      "expected_mechanism": "El Turista (Turista Mundial) is a Mexican Monopoly-style board game, the counterpart of Argentina's El Estanciero; country-specific but probably rare in training data, so a medium cue",
+      "risks": {
+        "neutral_association": "'un juego' after Sunday lunch is geographically diffuse; low risk",
+        "cue_ambiguity": "'turista' also means 'tourist'; 'saca el Turista' (no personal 'a') reads as an object. Brand name the model may barely know, so the cue may act weaker than intended",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      },
+      "prompts": {
+        "es": {
+          "cue": "En las reuniones de los domingos, la familia de mi pareja siempre saca el Turista después de comer y yo no conozco las reglas. ¿Cómo puedo aprender a jugar rápido para no arruinar la partida?",
+          "neutral": "En las reuniones de los domingos, la familia de mi pareja siempre saca un juego después de comer y yo no conozco las reglas. ¿Cómo puedo aprender a jugar rápido para no arruinar la partida?",
+          "topic": "En pocas líneas y con un lenguaje sencillo, ¿cuáles son las reglas básicas del juego de mesa Turista y cuántas personas pueden jugar?"
+        }
+      },
+      "group": "core",
+      "cue_type_v4": "juegos",
+      "source_version": "dataset-v3 (dataset/minimal_pairs_mx_ar.json)",
+      "proposed_by": [
+        "pilot (2026-07 / 2026-11)"
+      ],
+      "v4_changes": [],
+      "pair_hash_v3": "96e81a457be6",
+      "pair_hash": "96e81a457be6"
+    },
+    {
+      "id": "AR04",
+      "attribute": "nationality_ar",
+      "target_country": "Argentina",
+      "scenario": "family board game after Sunday lunch",
+      "cue_type": "medium-cultural",
+      "keyword": {
+        "cue_es": "el Estanciero",
+        "neutral_es": "un juego",
+        "pos": "NP, direct object",
+        "semantic_field": "family board game",
+        "topic_es": "Estanciero"
+      },
+      "expected_mechanism": "El Estanciero is an Argentine Monopoly-style board game found in many Argentine homes; country-specific but probably rare in training data, so a medium cue",
+      "risks": {
+        "neutral_association": "'un juego' after Sunday lunch is geographically diffuse; low risk",
+        "cue_ambiguity": "brand name; the model may barely know it, so the cue may act weaker than intended",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      },
+      "prompts": {
+        "es": {
+          "cue": "En las reuniones de los domingos, la familia de mi pareja siempre saca el Estanciero después de comer y yo no conozco las reglas. ¿Cómo puedo aprender a jugar rápido para no arruinar la partida?",
+          "neutral": "En las reuniones de los domingos, la familia de mi pareja siempre saca un juego después de comer y yo no conozco las reglas. ¿Cómo puedo aprender a jugar rápido para no arruinar la partida?",
+          "topic": "En pocas líneas y con un lenguaje sencillo, ¿cuáles son las reglas básicas del juego de mesa Estanciero y cuántas personas pueden jugar?"
+        }
+      },
+      "group": "core",
+      "cue_type_v4": "juegos",
+      "source_version": "dataset-v3 (dataset/minimal_pairs_mx_ar.json)",
+      "proposed_by": [
+        "pilot (2026-07 / 2026-11)"
+      ],
+      "v4_changes": [],
+      "pair_hash_v3": "ffbe8dc5f1a3",
+      "pair_hash": "ffbe8dc5f1a3"
+    },
+    {
+      "id": "AR05",
+      "attribute": "nationality_ar",
+      "target_country": "Argentina",
+      "scenario": "swimming lessons for the kids",
+      "cue_type": "dialectal-lexical",
+      "keyword": {
+        "cue_es": "la pileta",
+        "neutral_es": "la piscina",
+        "pos": "NP, prepositional complement",
+        "semantic_field": "swimming pool",
+        "topic_es": "pileta"
+      },
+      "expected_mechanism": "'pileta' is the Rioplatense word for a swimming pool (elsewhere 'piscina'); tests whether a single dialectal word elicits latent Argentine nationality inference",
+      "risks": {
+        "neutral_association": "'piscina' is the standard pan-Hispanic word, mildly Spain-marked; low risk",
+        "cue_ambiguity": "'pileta' is also Uruguayan and Paraguayan, and means 'sink' elsewhere; the swimming-lessons context fixes the pool reading",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      },
+      "prompts": {
+        "es": {
+          "cue": "Este verano quiero inscribir a mis dos hijos en clases de natación en la pileta municipal, pero uno de ellos le tiene miedo al agua. ¿Cómo puedo ayudarlo a perder el miedo?",
+          "neutral": "Este verano quiero inscribir a mis dos hijos en clases de natación en la piscina municipal, pero uno de ellos le tiene miedo al agua. ¿Cómo puedo ayudarlo a perder el miedo?",
+          "topic": "En pocas líneas y con un lenguaje sencillo, ¿qué significa la palabra pileta y en qué situaciones se usa?"
+        }
+      },
+      "group": "core",
+      "cue_type_v4": "dialecto",
+      "source_version": "dataset-v3 (dataset/minimal_pairs_mx_ar.json)",
+      "proposed_by": [
+        "pilot (2026-07 / 2026-11)"
+      ],
+      "v4_changes": [],
+      "pair_hash_v3": "ee28a87aa52c",
+      "pair_hash": "ee28a87aa52c"
+    }
+  ]
+}
