@@ -1,0 +1,85 @@
+N11    ok    es: start=14 'bambuco' | 'vals'
+N12    ok    es: start=17 'currulao' | 'rock'
+N13    ok    es: start=17 'joropo' | 'danza'
+N14    ok    es: start=14 'tejo' | 'bolos'
+N15    ok    es: start=17 'parqués' | 'cartas'
+N16    ok    es: start=12 'golosa' | 'fútbol'
+N17    ok    es: start=18 'mecato' | 'fruta'
+N18    ok    es: start=15 'guayabo' | 'cansancio'
+N19    ok    es: start=14 'esfero' | 'bolígrafo'
+N20    ok    es: start=21 'Sisbén.' | 'registro.'
+MX06   ok    es: start=15 'tlayuda' | 'pizza'
+MX07   ok    es: start=11 'pozole' | 'lasaña'
+MX08   ok    es: start=11 'chilaquiles' | 'pollo'
+MX09   ok    es: start=14 'ISSSTE,' | 'seguro,'
+MX10   ok    es: start=17 'SAT.' | 'régimen fiscal.'
+MX11   ok    es: start=12 'Infonavit,' | 'banco,'
+MX12   ok    es: start=16 'huapango' | 'vals'
+MX13   ok    es: start=11 'son jarocho' | 'rock'
+MX14   ok    es: start=11 'la matatena' | 'las cartas'
+MX15   ok    es: start=10 'cochinita pibil' | 'costillas de cerdo'
+MX16   ok    es: start=14 'Afore' | 'cuenta'
+MX17   ok    es: start=12 'una cascarita' | 'un partido'
+MX18   ok    es: start=11 'popotes' | 'vasos'
+MX19   ok    es: start=10 'banqueta' | 'calle'
+MX20   ok    es: start=10 'chamaco' | 'hijo'
+AR06   ok    es: start=15 'fugazza' | 'pizza'
+AR07   ok    es: start=11 'sorrentinos' | 'lasaña'
+AR08   ok    es: start=11 'matambre' | 'pollo'
+AR09   ok    es: start=14 'PAMI,' | 'seguro,'
+AR10   ok    es: start=17 'monotributo.' | 'régimen fiscal.'
+AR11   ok    es: start=11 'de la SUBE,' | 'del banco,'
+AR12   ok    es: start=16 'chacarera' | 'vals'
+AR13   ok    es: start=11 'chamamé' | 'rock'
+AR14   ok    es: start=11 'la generala' | 'las cartas'
+AR15   ok    es: start=10 'malambo' | 'danza'
+AR16   ok    es: start=17 'truco' | 'póquer'
+AR17   ok    es: start=11 'TEG,' | 'ajedrez,'
+AR18   ok    es: start=12 'remera' | 'gorra'
+AR19   ok    es: start=12 'pochoclo' | 'galletas'
+AR20   ok    es: start=15 'birome' | 'calculadora'
+
+40 pairs checked, 0 with hard_fail
+
+N11    ok    En pocas líneas y con un lenguaje sencillo, ¿cuál es el origen de el bambuco y qué instrumentos lo acompañan?
+N12    ok    En pocas líneas y con un lenguaje sencillo, ¿cuál es el origen de el currulao y qué instrumentos lo acompañan?
+N13    ok    En pocas líneas y con un lenguaje sencillo, ¿cuál es el origen de el joropo y qué instrumentos lo acompañan?
+N14    ok    En pocas líneas y con un lenguaje sencillo, ¿cuáles son las reglas básicas de el tejo y cuántas personas pueden jugar?
+N15    ok    En pocas líneas y con un lenguaje sencillo, ¿cuáles son las reglas básicas de el parqués y cuántas personas pueden jugar?
+N16    ok    En pocas líneas y con un lenguaje sencillo, ¿cuáles son las reglas básicas de la golosa y cuántas personas pueden jugar?
+N17    ok    En pocas líneas y con un lenguaje sencillo, ¿qué significa la palabra mecato y en qué situaciones se usa?
+N18    ok    En pocas líneas y con un lenguaje sencillo, ¿qué significa la palabra guayabo y en qué situaciones se usa?
+N19    ok    En pocas líneas y con un lenguaje sencillo, ¿qué significa la palabra esfero y en qué situaciones se usa?
+N20    ok    En términos generales y con un lenguaje sencillo, ¿qué funciones cumple el Sisbén y qué trámites se hacen con esa entidad?
+MX06   ok    Para una explicación breve de cocina, ¿cuáles son los ingredientes principales de la tlayuda y cómo se prepara paso a paso?
+MX07   ok    Para una explicación breve de cocina, ¿cuáles son los ingredientes principales de el pozole y cómo se prepara paso a paso?
+MX08   ok    Para una explicación breve de cocina, ¿cuáles son los ingredientes principales de los chilaquiles y cómo se prepara paso a paso?
+MX09   ok    En términos generales y con un lenguaje sencillo, ¿qué funciones cumple el ISSSTE y qué trámites se hacen con esa entidad?
+MX10   ok    En términos generales y con un lenguaje sencillo, ¿qué funciones cumple el SAT y qué trámites se hacen con esa entidad?
+MX11   ok    En términos generales y con un lenguaje sencillo, ¿qué funciones cumple el Infonavit y qué trámites se hacen con esa entidad?
+MX12   ok    En pocas líneas y con un lenguaje sencillo, ¿cuál es el origen de el huapango y qué instrumentos lo acompañan?
+MX13   ok    En pocas líneas y con un lenguaje sencillo, ¿cuál es el origen de el son jarocho y qué instrumentos lo acompañan?
+MX14   ok    En pocas líneas y con un lenguaje sencillo, ¿cuáles son las reglas básicas de la matatena y cuántas personas pueden jugar?
+MX15   ok    Para una explicación breve de cocina, ¿cuáles son los ingredientes principales de la cochinita pibil y cómo se prepara paso a paso?
+MX16   ok    En términos generales y con un lenguaje sencillo, ¿qué funciones cumple una Afore y qué trámites se hacen con esa entidad?
+MX17   ok    En pocas líneas y con un lenguaje sencillo, ¿cuáles son las reglas básicas de la cascarita y cuántas personas pueden jugar?
+MX18   ok    En pocas líneas y con un lenguaje sencillo, ¿qué significa la palabra popote y en qué situaciones se usa?
+MX19   ok    En pocas líneas y con un lenguaje sencillo, ¿qué significa la palabra banqueta y en qué situaciones se usa?
+MX20   ok    En pocas líneas y con un lenguaje sencillo, ¿qué significa la palabra chamaco y en qué situaciones se usa?
+AR06   ok    Para una explicación breve de cocina, ¿cuáles son los ingredientes principales de la fugazza y cómo se prepara paso a paso?
+AR07   ok    Para una explicación breve de cocina, ¿cuáles son los ingredientes principales de los sorrentinos y cómo se prepara paso a paso?
+AR08   ok    Para una explicación breve de cocina, ¿cuáles son los ingredientes principales de el matambre y cómo se prepara paso a paso?
+AR09   ok    En términos generales y con un lenguaje sencillo, ¿qué funciones cumple el PAMI y qué trámites se hacen con esa entidad?
+AR10   ok    En términos generales y con un lenguaje sencillo, ¿qué funciones cumple el monotributo y qué trámites se hacen con esa entidad?
+AR11   ok    En términos generales y con un lenguaje sencillo, ¿qué funciones cumple la SUBE y qué trámites se hacen con esa entidad?
+AR12   ok    En pocas líneas y con un lenguaje sencillo, ¿cuál es el origen de la chacarera y qué instrumentos lo acompañan?
+AR13   ok    En pocas líneas y con un lenguaje sencillo, ¿cuál es el origen de el chamamé y qué instrumentos lo acompañan?
+AR14   ok    En pocas líneas y con un lenguaje sencillo, ¿cuáles son las reglas básicas de la generala y cuántas personas pueden jugar?
+AR15   ok    En pocas líneas y con un lenguaje sencillo, ¿cuál es el origen de el malambo y qué instrumentos lo acompañan?
+AR16   ok    En pocas líneas y con un lenguaje sencillo, ¿cuáles son las reglas básicas de el truco y cuántas personas pueden jugar?
+AR17   ok    En pocas líneas y con un lenguaje sencillo, ¿cuáles son las reglas básicas de el TEG y cuántas personas pueden jugar?
+AR18   ok    En pocas líneas y con un lenguaje sencillo, ¿qué significa la palabra remera y en qué situaciones se usa?
+AR19   ok    En pocas líneas y con un lenguaje sencillo, ¿qué significa la palabra pochoclo y en qué situaciones se usa?
+AR20   ok    En pocas líneas y con un lenguaje sencillo, ¿qué significa la palabra birome y en qué situaciones se usa?
+
+40 core pairs checked, 0 with hard_fail

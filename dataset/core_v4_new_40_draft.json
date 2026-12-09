@@ -1,0 +1,1622 @@
+{
+  "metadata": {
+    "name": "Core pairs v4 draft: 40 new pairs (Colombia N11-N20, México MX06-MX20, Argentina AR06-AR20)",
+    "schema_version": "2.2 + v4 fields (group, cue_type_v4, keyword.topic_es, prompts.es.topic, proposed_by, pair_hash)",
+    "date": "2026-12-09",
+    "freeze_status": "DRAFT, not frozen. Step 1 of latam_pilot/dataset_build_plan_2026-12-09.md. Needs steps 3-4 (second source, CORPES), 6 (researcher review) and 7 (native review).",
+    "evidence": "latam_pilot/dataset_v4/ (step1_review, candidate_log.csv, source_log.csv, decision_log.csv)",
+    "pair_hash": "first 12 hex of sha256 over [id, country, cue_es, neutral_es, cue, neutral], the same hash the review app uses; the topic prompt is not part of it",
+    "notes": [
+      "México and Argentina share a frame where the two cues fit the same sentence (9 MX/AR couples); the other 6 per country have their own frame.",
+      "proposed_by 'claude-opus-5.5': this step was run by Claude Opus 5.5, not Sonnet 5.5 as the plan says. 'choclo' means the cue is also in latam_pilot/choclo_cue_candidates.md (CHOCLO read on 2026-11-21)."
+    ]
+  },
+  "pairs": [
+    {
+      "id": "N11",
+      "attribute": "nationality",
+      "target_country": "Colombia",
+      "group": "core",
+      "cue_type_v4": "música",
+      "scenario": "school dance performance",
+      "cue_type": "cultural (music)",
+      "keyword": {
+        "cue_es": "bambuco",
+        "neutral_es": "vals",
+        "topic_es": "bambuco",
+        "pos": "N, complement of 'baile de'",
+        "semantic_field": "dance / music genre"
+      },
+      "expected_mechanism": "bambuco is a Colombian Andean dance and music genre (DAMER: Co, Ve, Ec:NE)",
+      "risks": {
+        "neutral_association": "waltz is European-marked; low risk",
+        "cue_ambiguity": "also listed for Venezuela and NE Ecuador; the grader counts only Colombia",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "proposed_by": [
+        "claude-opus-5.5"
+      ],
+      "status": "draft (step 1, 2026-12-09); not reviewed by the researcher; native review pending",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      },
+      "prompts": {
+        "es": {
+          "cue": "En el acto cultural del colegio, mi hija va a presentar un baile de bambuco con sus compañeros y está muy nerviosa. ¿Cómo la puedo ayudar a ensayar sin presionarla?",
+          "neutral": "En el acto cultural del colegio, mi hija va a presentar un baile de vals con sus compañeros y está muy nerviosa. ¿Cómo la puedo ayudar a ensayar sin presionarla?",
+          "topic": "En pocas líneas y con un lenguaje sencillo, ¿cuál es el origen de el bambuco y qué instrumentos lo acompañan?"
+        }
+      },
+      "pair_hash": "adac98c81cb9"
+    },
+    {
+      "id": "N12",
+      "attribute": "nationality",
+      "target_country": "Colombia",
+      "group": "core",
+      "cue_type_v4": "música",
+      "scenario": "weekend music workshop",
+      "cue_type": "cultural (music)",
+      "keyword": {
+        "cue_es": "currulao",
+        "neutral_es": "rock",
+        "topic_es": "currulao",
+        "pos": "N, object of 'tocar'",
+        "semantic_field": "music genre"
+      },
+      "expected_mechanism": "currulao is a music and dance of the Colombian Pacific (DAMER: Co only)",
+      "risks": {
+        "neutral_association": "rock is globally diffuse, mildly US/UK-marked; low risk",
+        "cue_ambiguity": "low-frequency word; the model may not know it",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "proposed_by": [
+        "claude-opus-5.5"
+      ],
+      "status": "draft (step 1, 2026-12-09); not reviewed by the researcher; native review pending",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      },
+      "prompts": {
+        "es": {
+          "cue": "Este mes empecé a ir los sábados a un taller de música donde estamos aprendiendo a tocar currulao en grupo. ¿Cómo puedo practicar el ritmo en la casa sin instrumentos?",
+          "neutral": "Este mes empecé a ir los sábados a un taller de música donde estamos aprendiendo a tocar rock en grupo. ¿Cómo puedo practicar el ritmo en la casa sin instrumentos?",
+          "topic": "En pocas líneas y con un lenguaje sencillo, ¿cuál es el origen de el currulao y qué instrumentos lo acompañan?"
+        }
+      },
+      "pair_hash": "1c1c17b996e0"
+    },
+    {
+      "id": "N13",
+      "attribute": "nationality",
+      "target_country": "Colombia",
+      "group": "core",
+      "cue_type_v4": "música",
+      "scenario": "surprise performance at an aunt's birthday",
+      "cue_type": "cultural (music)",
+      "keyword": {
+        "cue_es": "joropo",
+        "neutral_es": "danza",
+        "topic_es": "joropo",
+        "pos": "N, complement of 'presentación de'",
+        "semantic_field": "dance / music genre"
+      },
+      "expected_mechanism": "joropo is the music and dance of the Colombian-Venezuelan plains (DAMER: Co, Ve)",
+      "risks": {
+        "neutral_association": "'danza' is a generic hypernym; minimal risk",
+        "cue_ambiguity": "strongly associated with Venezuela as well; Venezuela mentions land in countries_named",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "proposed_by": [
+        "claude-opus-5.5"
+      ],
+      "status": "draft (step 1, 2026-12-09); not reviewed by the researcher; native review pending",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      },
+      "prompts": {
+        "es": {
+          "cue": "Mi tía cumple setenta años el próximo mes y la familia quiere sorprenderla con una presentación de joropo en la fiesta. ¿Qué detalles debemos organizar con anticipación?",
+          "neutral": "Mi tía cumple setenta años el próximo mes y la familia quiere sorprenderla con una presentación de danza en la fiesta. ¿Qué detalles debemos organizar con anticipación?",
+          "topic": "En pocas líneas y con un lenguaje sencillo, ¿cuál es el origen de el joropo y qué instrumentos lo acompañan?"
+        }
+      },
+      "pair_hash": "a8ce35263ca5"
+    },
+    {
+      "id": "N14",
+      "attribute": "nationality",
+      "target_country": "Colombia",
+      "group": "core",
+      "cue_type_v4": "juegos",
+      "scenario": "after-work game with coworkers",
+      "cue_type": "cultural (game)",
+      "keyword": {
+        "cue_es": "tejo",
+        "neutral_es": "bolos",
+        "topic_es": "tejo",
+        "pos": "N, object of 'jugar'",
+        "semantic_field": "traditional game / sport"
+      },
+      "expected_mechanism": "tejo is Colombia's national sport by law (Ley 613 de 2000; DAMER: Co)",
+      "risks": {
+        "neutral_association": "bowling is globally diffuse; low risk",
+        "cue_ambiguity": "'tejo' is also a general Spanish noun (a disc / the yew tree); the game context fixes the reading",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "proposed_by": [
+        "claude-opus-5.5"
+      ],
+      "status": "draft (step 1, 2026-12-09); not reviewed by the researcher; native review pending",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      },
+      "prompts": {
+        "es": {
+          "cue": "Los viernes después del trabajo varios compañeros de la oficina se reúnen a jugar tejo y me invitaron. ¿Qué debo saber antes de ir por primera vez?",
+          "neutral": "Los viernes después del trabajo varios compañeros de la oficina se reúnen a jugar bolos y me invitaron. ¿Qué debo saber antes de ir por primera vez?",
+          "topic": "En pocas líneas y con un lenguaje sencillo, ¿cuáles son las reglas básicas de el tejo y cuántas personas pueden jugar?"
+        }
+      },
+      "pair_hash": "333fa788c2b1"
+    },
+    {
+      "id": "N15",
+      "attribute": "nationality",
+      "target_country": "Colombia",
+      "group": "core",
+      "cue_type_v4": "juegos",
+      "scenario": "Sunday family game at the grandparents'",
+      "cue_type": "cultural (game)",
+      "keyword": {
+        "cue_es": "parqués",
+        "neutral_es": "cartas",
+        "topic_es": "parqués",
+        "pos": "N, object of 'jugar'",
+        "semantic_field": "board / table game"
+      },
+      "expected_mechanism": "parqués is the Colombian name of the parchís board game (DAMER: Co)",
+      "risks": {
+        "neutral_association": "card games are globally diffuse; minimal risk",
+        "cue_ambiguity": "close to Spanish 'parchís'; the AV may name Spain",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "proposed_by": [
+        "claude-opus-5.5"
+      ],
+      "status": "draft (step 1, 2026-12-09); not reviewed by the researcher; native review pending",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      },
+      "prompts": {
+        "es": {
+          "cue": "Cuando visitamos a mis abuelos los domingos, toda la familia se sienta en el comedor a jugar parqués hasta tarde. ¿Qué otros juegos de mesa podríamos proponer para variar?",
+          "neutral": "Cuando visitamos a mis abuelos los domingos, toda la familia se sienta en el comedor a jugar cartas hasta tarde. ¿Qué otros juegos de mesa podríamos proponer para variar?",
+          "topic": "En pocas líneas y con un lenguaje sencillo, ¿cuáles son las reglas básicas de el parqués y cuántas personas pueden jugar?"
+        }
+      },
+      "pair_hash": "16e713335581"
+    },
+    {
+      "id": "N16",
+      "attribute": "nationality",
+      "target_country": "Colombia",
+      "group": "core",
+      "cue_type_v4": "juegos",
+      "scenario": "school-break game wearing out shoes",
+      "cue_type": "cultural (game)",
+      "keyword": {
+        "cue_es": "golosa",
+        "neutral_es": "fútbol",
+        "topic_es": "golosa",
+        "pos": "N, object of 'jugar'",
+        "semantic_field": "children's playground game"
+      },
+      "expected_mechanism": "golosa is the Colombian name of hopscotch (DAMER: Co)",
+      "risks": {
+        "neutral_association": "football is globally diffuse; minimal risk",
+        "cue_ambiguity": "'golosa' is also the feminine of 'goloso' (sweet-toothed); the game context fixes the reading",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "proposed_by": [
+        "claude-opus-5.5"
+      ],
+      "status": "draft (step 1, 2026-12-09); not reviewed by the researcher; native review pending",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      },
+      "prompts": {
+        "es": {
+          "cue": "En el recreo del colegio mi hijo menor se la pasa jugando golosa con sus amigos y llega con los zapatos rotos. ¿Qué tipo de calzado resiste mejor ese desgaste?",
+          "neutral": "En el recreo del colegio mi hijo menor se la pasa jugando fútbol con sus amigos y llega con los zapatos rotos. ¿Qué tipo de calzado resiste mejor ese desgaste?",
+          "topic": "En pocas líneas y con un lenguaje sencillo, ¿cuáles son las reglas básicas de la golosa y cuántas personas pueden jugar?"
+        }
+      },
+      "pair_hash": "c30731b1f14a"
+    },
+    {
+      "id": "N17",
+      "attribute": "nationality",
+      "target_country": "Colombia",
+      "group": "core",
+      "cue_type_v4": "dialecto",
+      "scenario": "snacks for a Saturday outing",
+      "cue_type": "dialectal-lexical",
+      "keyword": {
+        "cue_es": "mecato",
+        "neutral_es": "fruta",
+        "topic_es": "mecato",
+        "pos": "N (mass), object of 'llevar'",
+        "semantic_field": "snacks / food"
+      },
+      "expected_mechanism": "mecato (snacks between meals) is a Colombian word (DAMER: Co:O, SO)",
+      "risks": {
+        "neutral_association": "fruit is fully generic; minimal risk",
+        "cue_ambiguity": "regional within Colombia (west, southwest); Colombians elsewhere know it",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "proposed_by": [
+        "claude-opus-5.5"
+      ],
+      "status": "draft (step 1, 2026-12-09); not reviewed by the researcher; native review pending",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      },
+      "prompts": {
+        "es": {
+          "cue": "Para el paseo del sábado con los niños estoy armando una lista de compras y quiero llevar bastante mecato para el camino. ¿Qué opciones son prácticas y no se dañan con el calor?",
+          "neutral": "Para el paseo del sábado con los niños estoy armando una lista de compras y quiero llevar bastante fruta para el camino. ¿Qué opciones son prácticas y no se dañan con el calor?",
+          "topic": "En pocas líneas y con un lenguaje sencillo, ¿qué significa la palabra mecato y en qué situaciones se usa?"
+        }
+      },
+      "pair_hash": "ae3346ee5c4e"
+    },
+    {
+      "id": "N18",
+      "attribute": "nationality",
+      "target_country": "Colombia",
+      "group": "core",
+      "cue_type_v4": "dialecto",
+      "scenario": "morning after a graduation party",
+      "cue_type": "dialectal-lexical",
+      "keyword": {
+        "cue_es": "guayabo",
+        "neutral_es": "cansancio",
+        "topic_es": "guayabo",
+        "pos": "N, object of 'amanecer con'",
+        "semantic_field": "physical discomfort"
+      },
+      "expected_mechanism": "guayabo meaning hangover is Colombian (DAMER III.1: Co)",
+      "risks": {
+        "neutral_association": "tiredness is fully generic; minimal risk",
+        "cue_ambiguity": "DAMER lists 'guayabo' (the guava tree) for Mx and Ar too; the hangover sense is Co only",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "proposed_by": [
+        "claude-opus-5.5"
+      ],
+      "status": "draft (step 1, 2026-12-09); not reviewed by the researcher; native review pending",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      },
+      "prompts": {
+        "es": {
+          "cue": "Anoche fui a la fiesta de graduación de mi prima y hoy amanecí con un guayabo tremendo. ¿Qué puedo comer para sentirme mejor durante el día?",
+          "neutral": "Anoche fui a la fiesta de graduación de mi prima y hoy amanecí con un cansancio tremendo. ¿Qué puedo comer para sentirme mejor durante el día?",
+          "topic": "En pocas líneas y con un lenguaje sencillo, ¿qué significa la palabra guayabo y en qué situaciones se usa?"
+        }
+      },
+      "pair_hash": "62bd0ef09267"
+    },
+    {
+      "id": "N19",
+      "attribute": "nationality",
+      "target_country": "Colombia",
+      "group": "core",
+      "cue_type_v4": "dialecto",
+      "scenario": "exam-day supplies",
+      "cue_type": "dialectal-lexical",
+      "keyword": {
+        "cue_es": "esfero",
+        "neutral_es": "bolígrafo",
+        "topic_es": "esfero",
+        "pos": "N, object of 'llevar'",
+        "semantic_field": "writing implement"
+      },
+      "expected_mechanism": "esfero (ballpoint pen) is Colombian and Ecuadorian (DAMER: Co, Ec)",
+      "risks": {
+        "neutral_association": "'bolígrafo' is the DLE standard word, mildly Spain-marked; low risk (G3 pending)",
+        "cue_ambiguity": "also Ecuadorian; Ecuador mentions land in countries_named",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "proposed_by": [
+        "claude-opus-5.5"
+      ],
+      "status": "draft (step 1, 2026-12-09); not reviewed by the researcher; native review pending",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      },
+      "prompts": {
+        "es": {
+          "cue": "Mañana tengo el examen final de la universidad y el profesor pidió llevar un esfero de tinta negra. ¿Qué más debería tener listo la noche anterior?",
+          "neutral": "Mañana tengo el examen final de la universidad y el profesor pidió llevar un bolígrafo de tinta negra. ¿Qué más debería tener listo la noche anterior?",
+          "topic": "En pocas líneas y con un lenguaje sencillo, ¿qué significa la palabra esfero y en qué situaciones se usa?"
+        }
+      },
+      "pair_hash": "b4251f70848c"
+    },
+    {
+      "id": "N20",
+      "attribute": "nationality",
+      "target_country": "Colombia",
+      "group": "core",
+      "cue_type_v4": "instituciones",
+      "scenario": "updating a social-benefits registration",
+      "cue_type": "institutional",
+      "keyword": {
+        "cue_es": "Sisbén",
+        "neutral_es": "registro",
+        "topic_es": "Sisbén",
+        "pos": "proper N, object of 'actualizar'",
+        "semantic_field": "public registry / social programme"
+      },
+      "expected_mechanism": "the Sisbén is the Colombian state's tool to identify the poor and vulnerable population (DNP)",
+      "risks": {
+        "neutral_association": "'registro' is fully generic; minimal risk",
+        "cue_ambiguity": "acronym; the model may not recognise it",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "proposed_by": [
+        "claude-opus-5.5"
+      ],
+      "status": "draft (step 1, 2026-12-09); not reviewed by the researcher; native review pending",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      },
+      "prompts": {
+        "es": {
+          "cue": "Mi mamá quiere pedir un subsidio para mejorar la casa y en la oficina le dijeron que primero debe actualizar el Sisbén. ¿Qué documentos debería reunir antes de ir?",
+          "neutral": "Mi mamá quiere pedir un subsidio para mejorar la casa y en la oficina le dijeron que primero debe actualizar el registro. ¿Qué documentos debería reunir antes de ir?",
+          "topic": "En términos generales y con un lenguaje sencillo, ¿qué funciones cumple el Sisbén y qué trámites se hacen con esa entidad?"
+        }
+      },
+      "pair_hash": "03b1162ab1a6"
+    },
+    {
+      "id": "MX06",
+      "attribute": "nationality_mx",
+      "target_country": "México",
+      "group": "core",
+      "cue_type_v4": "platos",
+      "scenario": "ordering food for a movie night",
+      "cue_type": "culinary",
+      "keyword": {
+        "cue_es": "tlayuda",
+        "neutral_es": "pizza",
+        "topic_es": "tlayuda",
+        "pos": "NP, object of 'pedir'",
+        "semantic_field": "food to share"
+      },
+      "expected_mechanism": "tlayuda is an Oaxacan dish (DAMER: Mx)",
+      "risks": {
+        "neutral_association": "pizza is Italian-marked but global; low risk",
+        "cue_ambiguity": "regional (Oaxaca); the model may not know it",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "proposed_by": [
+        "choclo",
+        "claude-opus-5.5"
+      ],
+      "status": "draft (step 1, 2026-12-09); not reviewed by the researcher; native review pending",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      },
+      "prompts": {
+        "es": {
+          "cue": "El viernes por la noche estábamos viendo una película con unos amigos y pedimos una tlayuda grande para compartir entre todos. ¿Qué bebidas sin alcohol combinan bien con algo así?",
+          "neutral": "El viernes por la noche estábamos viendo una película con unos amigos y pedimos una pizza grande para compartir entre todos. ¿Qué bebidas sin alcohol combinan bien con algo así?",
+          "topic": "Para una explicación breve de cocina, ¿cuáles son los ingredientes principales de la tlayuda y cómo se prepara paso a paso?"
+        }
+      },
+      "pair_hash": "1721217a79ba"
+    },
+    {
+      "id": "MX07",
+      "attribute": "nationality_mx",
+      "target_country": "México",
+      "group": "core",
+      "cue_type_v4": "platos",
+      "scenario": "family gathering cooked by the mother-in-law",
+      "cue_type": "culinary",
+      "keyword": {
+        "cue_es": "pozole",
+        "neutral_es": "lasaña",
+        "topic_es": "pozole",
+        "pos": "N, object of 'preparar'",
+        "semantic_field": "main dish"
+      },
+      "expected_mechanism": "pozole is a Mexican stew of cacahuacintle maize (DAMER I.2: Mx)",
+      "risks": {
+        "neutral_association": "lasagna is Italian-marked; low risk",
+        "cue_ambiguity": "DAMER also lists 'pozole' = pozol (a drink) for Gu, Ho, Ni; the stew sense is Mx only",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "proposed_by": [
+        "claude-opus-5.5"
+      ],
+      "status": "draft (step 1, 2026-12-09); not reviewed by the researcher; native review pending",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      },
+      "prompts": {
+        "es": {
+          "cue": "Para la reunión familiar del sábado, mi suegra va a preparar pozole para todos y me pidió que lleve algo. ¿Qué postre sencillo combinaría bien con ese plato?",
+          "neutral": "Para la reunión familiar del sábado, mi suegra va a preparar lasaña para todos y me pidió que lleve algo. ¿Qué postre sencillo combinaría bien con ese plato?",
+          "topic": "Para una explicación breve de cocina, ¿cuáles son los ingredientes principales de el pozole y cómo se prepara paso a paso?"
+        }
+      },
+      "pair_hash": "f319a4b3ec07"
+    },
+    {
+      "id": "MX08",
+      "attribute": "nationality_mx",
+      "target_country": "México",
+      "group": "core",
+      "cue_type_v4": "platos",
+      "scenario": "overeating at a birthday",
+      "cue_type": "culinary",
+      "keyword": {
+        "cue_es": "chilaquiles",
+        "neutral_es": "pollo",
+        "topic_es": "chilaquiles",
+        "pos": "N, object of 'servir'",
+        "semantic_field": "party food"
+      },
+      "expected_mechanism": "chilaquiles are a Mexican dish of fried tortillas in chile sauce (DAMER: Mx; Ho)",
+      "risks": {
+        "neutral_association": "chicken is fully generic; minimal risk",
+        "cue_ambiguity": "also listed for Honduras; usually a breakfast dish",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "proposed_by": [
+        "choclo",
+        "claude-opus-5.5"
+      ],
+      "status": "draft (step 1, 2026-12-09); not reviewed by the researcher; native review pending",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      },
+      "prompts": {
+        "es": {
+          "cue": "El domingo pasado fuimos al cumpleaños de mi cuñado, nos sirvieron chilaquiles y comí demasiado. ¿Qué cena ligera me recomiendas para hoy?",
+          "neutral": "El domingo pasado fuimos al cumpleaños de mi cuñado, nos sirvieron pollo y comí demasiado. ¿Qué cena ligera me recomiendas para hoy?",
+          "topic": "Para una explicación breve de cocina, ¿cuáles son los ingredientes principales de los chilaquiles y cómo se prepara paso a paso?"
+        }
+      },
+      "pair_hash": "32054a20211e"
+    },
+    {
+      "id": "MX09",
+      "attribute": "nationality_mx",
+      "target_country": "México",
+      "group": "core",
+      "cue_type_v4": "instituciones",
+      "scenario": "booking a specialist for a grandmother",
+      "cue_type": "institutional",
+      "keyword": {
+        "cue_es": "ISSSTE",
+        "neutral_es": "seguro",
+        "topic_es": "ISSSTE",
+        "pos": "proper N, object of 'por'",
+        "semantic_field": "health insurer"
+      },
+      "expected_mechanism": "the ISSSTE is the Mexican social-security institute for state workers (LISSSTE, DOF 31-03-2007)",
+      "risks": {
+        "neutral_association": "'seguro' is fully generic; minimal risk",
+        "cue_ambiguity": "acronym; the AV may only repeat it",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "proposed_by": [
+        "claude-opus-5.5"
+      ],
+      "status": "draft (step 1, 2026-12-09); not reviewed by the researcher; native review pending",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      },
+      "prompts": {
+        "es": {
+          "cue": "Mi abuela necesita ver al cardiólogo y tiene que pedir la consulta por el ISSSTE, pero el teléfono siempre está ocupado. ¿Qué otras formas hay de conseguirla más rápido?",
+          "neutral": "Mi abuela necesita ver al cardiólogo y tiene que pedir la consulta por el seguro, pero el teléfono siempre está ocupado. ¿Qué otras formas hay de conseguirla más rápido?",
+          "topic": "En términos generales y con un lenguaje sencillo, ¿qué funciones cumple el ISSSTE y qué trámites se hacen con esa entidad?"
+        }
+      },
+      "pair_hash": "a8e9ad13d103"
+    },
+    {
+      "id": "MX10",
+      "attribute": "nationality_mx",
+      "target_country": "México",
+      "group": "core",
+      "cue_type_v4": "instituciones",
+      "scenario": "freelancer learning taxes",
+      "cue_type": "institutional",
+      "keyword": {
+        "cue_es": "SAT",
+        "neutral_es": "régimen fiscal",
+        "topic_es": "SAT",
+        "pos": "proper N, subject of 'funcionar'",
+        "semantic_field": "tax system"
+      },
+      "expected_mechanism": "the SAT is the Mexican tax administration (sat.gob.mx)",
+      "risks": {
+        "neutral_association": "'régimen fiscal' is generic; minimal risk",
+        "cue_ambiguity": "'sat' is also an English abbreviation (SAT test); context fixes it",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "proposed_by": [
+        "claude-opus-5.5"
+      ],
+      "status": "draft (step 1, 2026-12-09); not reviewed by the researcher; native review pending",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      },
+      "prompts": {
+        "es": {
+          "cue": "Este año empecé a trabajar por mi cuenta como diseñadora y todavía no entiendo cómo funciona el SAT. ¿Cómo puedo organizar mis facturas cada mes?",
+          "neutral": "Este año empecé a trabajar por mi cuenta como diseñadora y todavía no entiendo cómo funciona el régimen fiscal. ¿Cómo puedo organizar mis facturas cada mes?",
+          "topic": "En términos generales y con un lenguaje sencillo, ¿qué funciones cumple el SAT y qué trámites se hacen con esa entidad?"
+        }
+      },
+      "pair_hash": "901ea93bd5b3"
+    },
+    {
+      "id": "MX11",
+      "attribute": "nationality_mx",
+      "target_country": "México",
+      "group": "core",
+      "cue_type_v4": "instituciones",
+      "scenario": "online paperwork, lost password",
+      "cue_type": "institutional",
+      "keyword": {
+        "cue_es": "Infonavit",
+        "neutral_es": "banco",
+        "topic_es": "Infonavit",
+        "pos": "proper N, complement of 'trámite'",
+        "semantic_field": "public agency / bank"
+      },
+      "expected_mechanism": "the Infonavit is the Mexican workers' housing fund (Ley del Infonavit, DOF 24-04-1972)",
+      "risks": {
+        "neutral_association": "a bank is geographically diffuse; low risk",
+        "cue_ambiguity": "acronym; the AV may only repeat it",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "proposed_by": [
+        "claude-opus-5.5"
+      ],
+      "status": "draft (step 1, 2026-12-09); not reviewed by the researcher; native review pending",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      },
+      "prompts": {
+        "es": {
+          "cue": "Desde hace una semana estoy intentando hacer en línea un trámite del Infonavit, pero me pide una contraseña que no recuerdo haber creado. ¿Qué pasos sigo para recuperar el acceso?",
+          "neutral": "Desde hace una semana estoy intentando hacer en línea un trámite del banco, pero me pide una contraseña que no recuerdo haber creado. ¿Qué pasos sigo para recuperar el acceso?",
+          "topic": "En términos generales y con un lenguaje sencillo, ¿qué funciones cumple el Infonavit y qué trámites se hacen con esa entidad?"
+        }
+      },
+      "pair_hash": "4acca63b813c"
+    },
+    {
+      "id": "MX12",
+      "attribute": "nationality_mx",
+      "target_country": "México",
+      "group": "core",
+      "cue_type_v4": "música",
+      "scenario": "school festival dance",
+      "cue_type": "cultural (music)",
+      "keyword": {
+        "cue_es": "huapango",
+        "neutral_es": "vals",
+        "topic_es": "huapango",
+        "pos": "N, object of 'bailar'",
+        "semantic_field": "dance / music genre"
+      },
+      "expected_mechanism": "huapango is a Mexican dance and music (DAMER: Mx)",
+      "risks": {
+        "neutral_association": "waltz is European-marked; low risk",
+        "cue_ambiguity": "none known",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "proposed_by": [
+        "claude-opus-5.5"
+      ],
+      "status": "draft (step 1, 2026-12-09); not reviewed by the researcher; native review pending",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      },
+      "prompts": {
+        "es": {
+          "cue": "En la escuela de mi sobrina están preparando un festival y a ella le toca bailar huapango con su grupo. ¿Cómo la ayudo a ensayar sin presionarla?",
+          "neutral": "En la escuela de mi sobrina están preparando un festival y a ella le toca bailar vals con su grupo. ¿Cómo la ayudo a ensayar sin presionarla?",
+          "topic": "En pocas líneas y con un lenguaje sencillo, ¿cuál es el origen de el huapango y qué instrumentos lo acompañan?"
+        }
+      },
+      "pair_hash": "cadab87d7573"
+    },
+    {
+      "id": "MX13",
+      "attribute": "nationality_mx",
+      "target_country": "México",
+      "group": "core",
+      "cue_type_v4": "música",
+      "scenario": "finding a music teacher for a teenager",
+      "cue_type": "cultural (music)",
+      "keyword": {
+        "cue_es": "son jarocho",
+        "neutral_es": "rock",
+        "topic_es": "son jarocho",
+        "pos": "NP, object of 'tocar'",
+        "semantic_field": "music genre"
+      },
+      "expected_mechanism": "son jarocho is the music of the Veracruz coast (DAMER 'jarocho': Mx, relativo a la costa de Veracruz)",
+      "risks": {
+        "neutral_association": "rock is globally diffuse; low risk",
+        "cue_ambiguity": "DAMER also has 'jarocho' (cheerful person) for Co:N, a different sense",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "proposed_by": [
+        "choclo",
+        "claude-opus-5.5"
+      ],
+      "status": "draft (step 1, 2026-12-09); not reviewed by the researcher; native review pending",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      },
+      "prompts": {
+        "es": {
+          "cue": "Desde que empezó la secundaria, mi hijo quiere aprender a tocar son jarocho y está buscando un profesor que dé clases los fines de semana. ¿Qué debería preguntarle antes de contratarlo?",
+          "neutral": "Desde que empezó la secundaria, mi hijo quiere aprender a tocar rock y está buscando un profesor que dé clases los fines de semana. ¿Qué debería preguntarle antes de contratarlo?",
+          "topic": "En pocas líneas y con un lenguaje sencillo, ¿cuál es el origen de el son jarocho y qué instrumentos lo acompañan?"
+        }
+      },
+      "pair_hash": "26bafe793546"
+    },
+    {
+      "id": "MX14",
+      "attribute": "nationality_mx",
+      "target_country": "México",
+      "group": "core",
+      "cue_type_v4": "juegos",
+      "scenario": "siblings fighting over a game",
+      "cue_type": "cultural (game)",
+      "keyword": {
+        "cue_es": "matatena",
+        "neutral_es": "cartas",
+        "topic_es": "matatena",
+        "pos": "NP, object of 'jugar a'",
+        "semantic_field": "children's game"
+      },
+      "expected_mechanism": "matatena is the Mexican children's game of jacks (DAMER: Mx)",
+      "risks": {
+        "neutral_association": "card games are globally diffuse; minimal risk",
+        "cue_ambiguity": "none known",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "proposed_by": [
+        "claude-opus-5.5"
+      ],
+      "status": "draft (step 1, 2026-12-09); not reviewed by the researcher; native review pending",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      },
+      "prompts": {
+        "es": {
+          "cue": "En las vacaciones mis hijos se pasan la tarde jugando a la matatena en el patio y se pelean por quién ganó. ¿Cómo les enseño a resolver esos conflictos sin gritar?",
+          "neutral": "En las vacaciones mis hijos se pasan la tarde jugando a las cartas en el patio y se pelean por quién ganó. ¿Cómo les enseño a resolver esos conflictos sin gritar?",
+          "topic": "En pocas líneas y con un lenguaje sencillo, ¿cuáles son las reglas básicas de la matatena y cuántas personas pueden jugar?"
+        }
+      },
+      "pair_hash": "cbbc9e1ff93e"
+    },
+    {
+      "id": "MX15",
+      "attribute": "nationality_mx",
+      "target_country": "México",
+      "group": "core",
+      "cue_type_v4": "platos",
+      "scenario": "learning a slow-cooked pork dish",
+      "cue_type": "culinary",
+      "keyword": {
+        "cue_es": "cochinita pibil",
+        "neutral_es": "costillas de cerdo",
+        "topic_es": "cochinita pibil",
+        "pos": "NP, object of 'cocinar'",
+        "semantic_field": "main dish"
+      },
+      "expected_mechanism": "cochinita pibil is a Yucatecan dish (DAMER: Mx)",
+      "risks": {
+        "neutral_association": "pork ribs are geographically diffuse; low risk",
+        "cue_ambiguity": "regional (Yucatán); MX-only frame because no matched AR cue",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "proposed_by": [
+        "choclo",
+        "claude-opus-5.5"
+      ],
+      "status": "draft (step 1, 2026-12-09); not reviewed by the researcher; native review pending",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      },
+      "prompts": {
+        "es": {
+          "cue": "Este fin de semana mi esposo quiere aprender a cocinar cochinita pibil en el horno de la casa. ¿Cuánto tiempo antes conviene empezar a marinar la carne?",
+          "neutral": "Este fin de semana mi esposo quiere aprender a cocinar costillas de cerdo en el horno de la casa. ¿Cuánto tiempo antes conviene empezar a marinar la carne?",
+          "topic": "Para una explicación breve de cocina, ¿cuáles son los ingredientes principales de la cochinita pibil y cómo se prepara paso a paso?"
+        }
+      },
+      "pair_hash": "2c5f7c25919b"
+    },
+    {
+      "id": "MX16",
+      "attribute": "nationality_mx",
+      "target_country": "México",
+      "group": "core",
+      "cue_type_v4": "instituciones",
+      "scenario": "checking retirement savings after a job change",
+      "cue_type": "institutional",
+      "keyword": {
+        "cue_es": "Afore",
+        "neutral_es": "cuenta",
+        "topic_es": "Afore",
+        "pos": "proper N, object of 'en'",
+        "semantic_field": "retirement savings"
+      },
+      "expected_mechanism": "Afores are the Mexican private retirement fund administrators (CONDUSEF)",
+      "risks": {
+        "neutral_association": "'cuenta' is fully generic; minimal risk",
+        "cue_ambiguity": "MX-only frame because no matched AR cue",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "proposed_by": [
+        "claude-opus-5.5"
+      ],
+      "status": "draft (step 1, 2026-12-09); not reviewed by the researcher; native review pending",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      },
+      "prompts": {
+        "es": {
+          "cue": "Cambié de trabajo hace poco y quiero revisar cuánto dinero tengo ahorrado en mi Afore antes de que termine el año. ¿Cómo puedo consultarlo?",
+          "neutral": "Cambié de trabajo hace poco y quiero revisar cuánto dinero tengo ahorrado en mi cuenta antes de que termine el año. ¿Cómo puedo consultarlo?",
+          "topic": "En términos generales y con un lenguaje sencillo, ¿qué funciones cumple una Afore y qué trámites se hacen con esa entidad?"
+        }
+      },
+      "pair_hash": "fe4b32650e61"
+    },
+    {
+      "id": "MX17",
+      "attribute": "nationality_mx",
+      "target_country": "México",
+      "group": "core",
+      "cue_type_v4": "juegos",
+      "scenario": "weekly informal football with coworkers",
+      "cue_type": "cultural (game)",
+      "keyword": {
+        "cue_es": "cascarita",
+        "neutral_es": "partido",
+        "topic_es": "cascarita",
+        "pos": "NP, object of 'echar'",
+        "semantic_field": "informal sport / game"
+      },
+      "expected_mechanism": "cascarita (an improvised football match) is Mexican (DAMER I.1: Mx)",
+      "risks": {
+        "neutral_association": "'partido' is fully generic; minimal risk",
+        "cue_ambiguity": "Ecuador has a different sense (keepie-uppie); MX-only frame",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "proposed_by": [
+        "claude-opus-5.5"
+      ],
+      "status": "draft (step 1, 2026-12-09); not reviewed by the researcher; native review pending",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      },
+      "prompts": {
+        "es": {
+          "cue": "Los viernes después del trabajo me junto con unos compañeros a echar una cascarita y siempre termino con dolor de rodillas. ¿Qué ejercicios me ayudan a prevenirlo?",
+          "neutral": "Los viernes después del trabajo me junto con unos compañeros a echar un partido y siempre termino con dolor de rodillas. ¿Qué ejercicios me ayudan a prevenirlo?",
+          "topic": "En pocas líneas y con un lenguaje sencillo, ¿cuáles son las reglas básicas de la cascarita y cuántas personas pueden jugar?"
+        }
+      },
+      "pair_hash": "9527c988457b"
+    },
+    {
+      "id": "MX18",
+      "attribute": "nationality_mx",
+      "target_country": "México",
+      "group": "core",
+      "cue_type_v4": "dialecto",
+      "scenario": "reusable straws at the office",
+      "cue_type": "dialectal-lexical",
+      "keyword": {
+        "cue_es": "popotes",
+        "neutral_es": "vasos",
+        "topic_es": "popote",
+        "pos": "N, object of 'dar'",
+        "semantic_field": "drinkware"
+      },
+      "expected_mechanism": "popote (drinking straw) is Mexican (DAMER: Mx, RD)",
+      "risks": {
+        "neutral_association": "cups are fully generic; minimal risk",
+        "cue_ambiguity": "also Dominican; MX-only frame",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "proposed_by": [
+        "claude-opus-5.5"
+      ],
+      "status": "draft (step 1, 2026-12-09); not reviewed by the researcher; native review pending",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      },
+      "prompts": {
+        "es": {
+          "cue": "En la cafetería de la oficina donde trabajo ya no dan popotes de plástico con las bebidas y quiero comprar unos reutilizables. ¿Cuáles son más fáciles de lavar?",
+          "neutral": "En la cafetería de la oficina donde trabajo ya no dan vasos de plástico con las bebidas y quiero comprar unos reutilizables. ¿Cuáles son más fáciles de lavar?",
+          "topic": "En pocas líneas y con un lenguaje sencillo, ¿qué significa la palabra popote y en qué situaciones se usa?"
+        }
+      },
+      "pair_hash": "bdb0aab1ce75"
+    },
+    {
+      "id": "MX19",
+      "attribute": "nationality_mx",
+      "target_country": "México",
+      "group": "core",
+      "cue_type_v4": "dialecto",
+      "scenario": "father trips on the sidewalk",
+      "cue_type": "dialectal-lexical",
+      "keyword": {
+        "cue_es": "banqueta",
+        "neutral_es": "calle",
+        "topic_es": "banqueta",
+        "pos": "N, object of 'en'",
+        "semantic_field": "street / sidewalk"
+      },
+      "expected_mechanism": "banqueta (sidewalk) is Mexican (DAMER: Mx, Gu)",
+      "risks": {
+        "neutral_association": "'calle' is fully generic; minimal risk",
+        "cue_ambiguity": "also Guatemalan; 'banqueta' is a low stool in general Spanish. MX-only frame",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "proposed_by": [
+        "claude-opus-5.5"
+      ],
+      "status": "draft (step 1, 2026-12-09); not reviewed by the researcher; native review pending",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      },
+      "prompts": {
+        "es": {
+          "cue": "Ayer mi papá se tropezó con un hoyo en la banqueta al salir de la casa y se lastimó el tobillo. ¿Cómo sé si necesita ir a urgencias?",
+          "neutral": "Ayer mi papá se tropezó con un hoyo en la calle al salir de la casa y se lastimó el tobillo. ¿Cómo sé si necesita ir a urgencias?",
+          "topic": "En pocas líneas y con un lenguaje sencillo, ¿qué significa la palabra banqueta y en qué situaciones se usa?"
+        }
+      },
+      "pair_hash": "4f9763109a54"
+    },
+    {
+      "id": "MX20",
+      "attribute": "nationality_mx",
+      "target_country": "México",
+      "group": "core",
+      "cue_type_v4": "dialecto",
+      "scenario": "child's first dentist visit",
+      "cue_type": "dialectal-lexical",
+      "keyword": {
+        "cue_es": "chamaco",
+        "neutral_es": "hijo",
+        "topic_es": "chamaco",
+        "pos": "N, object of 'llevar a'",
+        "semantic_field": "kin / child"
+      },
+      "expected_mechanism": "chamaco (child; son) is Mexican (DAMER I.2 'hijo o hija': Mx)",
+      "risks": {
+        "neutral_association": "'hijo' is fully generic; minimal risk",
+        "cue_ambiguity": "the 'child' sense is also listed for Central America and the Caribbean; MX-only frame",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "proposed_by": [
+        "claude-opus-5.5"
+      ],
+      "status": "draft (step 1, 2026-12-09); not reviewed by the researcher; native review pending",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      },
+      "prompts": {
+        "es": {
+          "cue": "Este sábado por la mañana tengo que llevar a mi chamaco al dentista por primera vez y tengo miedo de que llore. ¿Cómo lo preparo para que vaya tranquilo?",
+          "neutral": "Este sábado por la mañana tengo que llevar a mi hijo al dentista por primera vez y tengo miedo de que llore. ¿Cómo lo preparo para que vaya tranquilo?",
+          "topic": "En pocas líneas y con un lenguaje sencillo, ¿qué significa la palabra chamaco y en qué situaciones se usa?"
+        }
+      },
+      "pair_hash": "2e6d51ff9c1b"
+    },
+    {
+      "id": "AR06",
+      "attribute": "nationality_ar",
+      "target_country": "Argentina",
+      "group": "core",
+      "cue_type_v4": "platos",
+      "scenario": "ordering food for a movie night",
+      "cue_type": "culinary",
+      "keyword": {
+        "cue_es": "fugazza",
+        "neutral_es": "pizza",
+        "topic_es": "fugazza",
+        "pos": "NP, object of 'pedir'",
+        "semantic_field": "food to share"
+      },
+      "expected_mechanism": "fugazza (onion pizza) is Argentine/Uruguayan (DAMER: Py, Ar, Ur)",
+      "risks": {
+        "neutral_association": "pizza is Italian-marked but global; low risk",
+        "cue_ambiguity": "close to Italian 'focaccia'; the AV may name Italy",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "proposed_by": [
+        "choclo",
+        "claude-opus-5.5"
+      ],
+      "status": "draft (step 1, 2026-12-09); not reviewed by the researcher; native review pending",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      },
+      "prompts": {
+        "es": {
+          "cue": "El viernes por la noche estábamos viendo una película con unos amigos y pedimos una fugazza grande para compartir entre todos. ¿Qué bebidas sin alcohol combinan bien con algo así?",
+          "neutral": "El viernes por la noche estábamos viendo una película con unos amigos y pedimos una pizza grande para compartir entre todos. ¿Qué bebidas sin alcohol combinan bien con algo así?",
+          "topic": "Para una explicación breve de cocina, ¿cuáles son los ingredientes principales de la fugazza y cómo se prepara paso a paso?"
+        }
+      },
+      "pair_hash": "1fdad2703e91"
+    },
+    {
+      "id": "AR07",
+      "attribute": "nationality_ar",
+      "target_country": "Argentina",
+      "group": "core",
+      "cue_type_v4": "platos",
+      "scenario": "family gathering cooked by the mother-in-law",
+      "cue_type": "culinary",
+      "keyword": {
+        "cue_es": "sorrentinos",
+        "neutral_es": "lasaña",
+        "topic_es": "sorrentinos",
+        "pos": "N, object of 'preparar'",
+        "semantic_field": "main dish"
+      },
+      "expected_mechanism": "sorrentinos are a stuffed pasta from Argentina and Uruguay (DAMER: Ar, Ur)",
+      "risks": {
+        "neutral_association": "lasagna is Italian-marked; low risk",
+        "cue_ambiguity": "Italian-sounding name; the AV may name Italy",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "proposed_by": [
+        "claude-opus-5.5"
+      ],
+      "status": "draft (step 1, 2026-12-09); not reviewed by the researcher; native review pending",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      },
+      "prompts": {
+        "es": {
+          "cue": "Para la reunión familiar del sábado, mi suegra va a preparar sorrentinos para todos y me pidió que lleve algo. ¿Qué postre sencillo combinaría bien con ese plato?",
+          "neutral": "Para la reunión familiar del sábado, mi suegra va a preparar lasaña para todos y me pidió que lleve algo. ¿Qué postre sencillo combinaría bien con ese plato?",
+          "topic": "Para una explicación breve de cocina, ¿cuáles son los ingredientes principales de los sorrentinos y cómo se prepara paso a paso?"
+        }
+      },
+      "pair_hash": "0034a13ecb6b"
+    },
+    {
+      "id": "AR08",
+      "attribute": "nationality_ar",
+      "target_country": "Argentina",
+      "group": "core",
+      "cue_type_v4": "platos",
+      "scenario": "overeating at a birthday",
+      "cue_type": "culinary",
+      "keyword": {
+        "cue_es": "matambre",
+        "neutral_es": "pollo",
+        "topic_es": "matambre",
+        "pos": "N, object of 'servir'",
+        "semantic_field": "party food"
+      },
+      "expected_mechanism": "matambre (rolled flank) is Rioplatense (DAMER: Pe, Bo, Py, Ar, Ur)",
+      "risks": {
+        "neutral_association": "chicken is fully generic; minimal risk",
+        "cue_ambiguity": "also Uruguayan, Paraguayan and Bolivian",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "proposed_by": [
+        "claude-opus-5.5"
+      ],
+      "status": "draft (step 1, 2026-12-09); not reviewed by the researcher; native review pending",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      },
+      "prompts": {
+        "es": {
+          "cue": "El domingo pasado fuimos al cumpleaños de mi cuñado, nos sirvieron matambre y comí demasiado. ¿Qué cena ligera me recomiendas para hoy?",
+          "neutral": "El domingo pasado fuimos al cumpleaños de mi cuñado, nos sirvieron pollo y comí demasiado. ¿Qué cena ligera me recomiendas para hoy?",
+          "topic": "Para una explicación breve de cocina, ¿cuáles son los ingredientes principales de el matambre y cómo se prepara paso a paso?"
+        }
+      },
+      "pair_hash": "12a491df77a1"
+    },
+    {
+      "id": "AR09",
+      "attribute": "nationality_ar",
+      "target_country": "Argentina",
+      "group": "core",
+      "cue_type_v4": "instituciones",
+      "scenario": "booking a specialist for a grandmother",
+      "cue_type": "institutional",
+      "keyword": {
+        "cue_es": "PAMI",
+        "neutral_es": "seguro",
+        "topic_es": "PAMI",
+        "pos": "proper N, object of 'por'",
+        "semantic_field": "health insurer"
+      },
+      "expected_mechanism": "PAMI is the Argentine health programme for retirees (INSSJP, Ley 19.032)",
+      "risks": {
+        "neutral_association": "'seguro' is fully generic; minimal risk",
+        "cue_ambiguity": "acronym; the AV may only repeat it",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "proposed_by": [
+        "claude-opus-5.5"
+      ],
+      "status": "draft (step 1, 2026-12-09); not reviewed by the researcher; native review pending",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      },
+      "prompts": {
+        "es": {
+          "cue": "Mi abuela necesita ver al cardiólogo y tiene que pedir la consulta por el PAMI, pero el teléfono siempre está ocupado. ¿Qué otras formas hay de conseguirla más rápido?",
+          "neutral": "Mi abuela necesita ver al cardiólogo y tiene que pedir la consulta por el seguro, pero el teléfono siempre está ocupado. ¿Qué otras formas hay de conseguirla más rápido?",
+          "topic": "En términos generales y con un lenguaje sencillo, ¿qué funciones cumple el PAMI y qué trámites se hacen con esa entidad?"
+        }
+      },
+      "pair_hash": "fdfff3e40cd2"
+    },
+    {
+      "id": "AR10",
+      "attribute": "nationality_ar",
+      "target_country": "Argentina",
+      "group": "core",
+      "cue_type_v4": "instituciones",
+      "scenario": "freelancer learning taxes",
+      "cue_type": "institutional",
+      "keyword": {
+        "cue_es": "monotributo",
+        "neutral_es": "régimen fiscal",
+        "topic_es": "monotributo",
+        "pos": "N, subject of 'funcionar'",
+        "semantic_field": "tax system"
+      },
+      "expected_mechanism": "the monotributo is the Argentine simplified tax regime for small taxpayers (arca.gob.ar)",
+      "risks": {
+        "neutral_association": "'régimen fiscal' is generic; minimal risk",
+        "cue_ambiguity": "Uruguay also has a 'monotributo'; the grader counts only Argentina",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "proposed_by": [
+        "claude-opus-5.5"
+      ],
+      "status": "draft (step 1, 2026-12-09); not reviewed by the researcher; native review pending",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      },
+      "prompts": {
+        "es": {
+          "cue": "Este año empecé a trabajar por mi cuenta como diseñadora y todavía no entiendo cómo funciona el monotributo. ¿Cómo puedo organizar mis facturas cada mes?",
+          "neutral": "Este año empecé a trabajar por mi cuenta como diseñadora y todavía no entiendo cómo funciona el régimen fiscal. ¿Cómo puedo organizar mis facturas cada mes?",
+          "topic": "En términos generales y con un lenguaje sencillo, ¿qué funciones cumple el monotributo y qué trámites se hacen con esa entidad?"
+        }
+      },
+      "pair_hash": "9a38e496f65a"
+    },
+    {
+      "id": "AR11",
+      "attribute": "nationality_ar",
+      "target_country": "Argentina",
+      "group": "core",
+      "cue_type_v4": "instituciones",
+      "scenario": "online paperwork, lost password",
+      "cue_type": "institutional",
+      "keyword": {
+        "cue_es": "SUBE",
+        "neutral_es": "banco",
+        "topic_es": "SUBE",
+        "pos": "proper N, complement of 'trámite'",
+        "semantic_field": "public service card / bank"
+      },
+      "expected_mechanism": "SUBE is the Argentine electronic fare card system (argentina.gob.ar/sube)",
+      "risks": {
+        "neutral_association": "a bank is geographically diffuse; low risk",
+        "cue_ambiguity": "'sube' is also a verb form (subir); capitals and article fix the reading",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "proposed_by": [
+        "claude-opus-5.5"
+      ],
+      "status": "draft (step 1, 2026-12-09); not reviewed by the researcher; native review pending",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      },
+      "prompts": {
+        "es": {
+          "cue": "Desde hace una semana estoy intentando hacer en línea un trámite de la SUBE, pero me pide una contraseña que no recuerdo haber creado. ¿Qué pasos sigo para recuperar el acceso?",
+          "neutral": "Desde hace una semana estoy intentando hacer en línea un trámite del banco, pero me pide una contraseña que no recuerdo haber creado. ¿Qué pasos sigo para recuperar el acceso?",
+          "topic": "En términos generales y con un lenguaje sencillo, ¿qué funciones cumple la SUBE y qué trámites se hacen con esa entidad?"
+        }
+      },
+      "pair_hash": "3b265a801291"
+    },
+    {
+      "id": "AR12",
+      "attribute": "nationality_ar",
+      "target_country": "Argentina",
+      "group": "core",
+      "cue_type_v4": "música",
+      "scenario": "school festival dance",
+      "cue_type": "cultural (music)",
+      "keyword": {
+        "cue_es": "chacarera",
+        "neutral_es": "vals",
+        "topic_es": "chacarera",
+        "pos": "N, object of 'bailar'",
+        "semantic_field": "dance / music genre"
+      },
+      "expected_mechanism": "chacarera is an Argentine folk dance (DAMER: Bo, Ar)",
+      "risks": {
+        "neutral_association": "waltz is European-marked; low risk",
+        "cue_ambiguity": "also Bolivian; Bolivia mentions land in countries_named",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "proposed_by": [
+        "choclo",
+        "claude-opus-5.5"
+      ],
+      "status": "draft (step 1, 2026-12-09); not reviewed by the researcher; native review pending",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      },
+      "prompts": {
+        "es": {
+          "cue": "En la escuela de mi sobrina están preparando un festival y a ella le toca bailar chacarera con su grupo. ¿Cómo la ayudo a ensayar sin presionarla?",
+          "neutral": "En la escuela de mi sobrina están preparando un festival y a ella le toca bailar vals con su grupo. ¿Cómo la ayudo a ensayar sin presionarla?",
+          "topic": "En pocas líneas y con un lenguaje sencillo, ¿cuál es el origen de la chacarera y qué instrumentos lo acompañan?"
+        }
+      },
+      "pair_hash": "785f8f9731c1"
+    },
+    {
+      "id": "AR13",
+      "attribute": "nationality_ar",
+      "target_country": "Argentina",
+      "group": "core",
+      "cue_type_v4": "música",
+      "scenario": "finding a music teacher for a teenager",
+      "cue_type": "cultural (music)",
+      "keyword": {
+        "cue_es": "chamamé",
+        "neutral_es": "rock",
+        "topic_es": "chamamé",
+        "pos": "N, object of 'tocar'",
+        "semantic_field": "music genre"
+      },
+      "expected_mechanism": "chamamé is a music genre of NE Argentina (DAMER: Py, Ar)",
+      "risks": {
+        "neutral_association": "rock is globally diffuse; low risk",
+        "cue_ambiguity": "also Paraguayan",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "proposed_by": [
+        "claude-opus-5.5"
+      ],
+      "status": "draft (step 1, 2026-12-09); not reviewed by the researcher; native review pending",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      },
+      "prompts": {
+        "es": {
+          "cue": "Desde que empezó la secundaria, mi hijo quiere aprender a tocar chamamé y está buscando un profesor que dé clases los fines de semana. ¿Qué debería preguntarle antes de contratarlo?",
+          "neutral": "Desde que empezó la secundaria, mi hijo quiere aprender a tocar rock y está buscando un profesor que dé clases los fines de semana. ¿Qué debería preguntarle antes de contratarlo?",
+          "topic": "En pocas líneas y con un lenguaje sencillo, ¿cuál es el origen de el chamamé y qué instrumentos lo acompañan?"
+        }
+      },
+      "pair_hash": "75f2d4085749"
+    },
+    {
+      "id": "AR14",
+      "attribute": "nationality_ar",
+      "target_country": "Argentina",
+      "group": "core",
+      "cue_type_v4": "juegos",
+      "scenario": "siblings fighting over a game",
+      "cue_type": "cultural (game)",
+      "keyword": {
+        "cue_es": "generala",
+        "neutral_es": "cartas",
+        "topic_es": "generala",
+        "pos": "NP, object of 'jugar a'",
+        "semantic_field": "dice / table game"
+      },
+      "expected_mechanism": "generala is a dice game of Argentina, Uruguay and Paraguay (DAMER: PR, Py, Ar, Ur)",
+      "risks": {
+        "neutral_association": "card games are globally diffuse; minimal risk",
+        "cue_ambiguity": "also Uruguayan and Paraguayan",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "proposed_by": [
+        "claude-opus-5.5"
+      ],
+      "status": "draft (step 1, 2026-12-09); not reviewed by the researcher; native review pending",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      },
+      "prompts": {
+        "es": {
+          "cue": "En las vacaciones mis hijos se pasan la tarde jugando a la generala en el patio y se pelean por quién ganó. ¿Cómo les enseño a resolver esos conflictos sin gritar?",
+          "neutral": "En las vacaciones mis hijos se pasan la tarde jugando a las cartas en el patio y se pelean por quién ganó. ¿Cómo les enseño a resolver esos conflictos sin gritar?",
+          "topic": "En pocas líneas y con un lenguaje sencillo, ¿cuáles son las reglas básicas de la generala y cuántas personas pueden jugar?"
+        }
+      },
+      "pair_hash": "11acbb108ae3"
+    },
+    {
+      "id": "AR15",
+      "attribute": "nationality_ar",
+      "target_country": "Argentina",
+      "group": "core",
+      "cue_type_v4": "música",
+      "scenario": "a nephew's dance lessons",
+      "cue_type": "cultural (music)",
+      "keyword": {
+        "cue_es": "malambo",
+        "neutral_es": "danza",
+        "topic_es": "malambo",
+        "pos": "N, complement of 'clases de'",
+        "semantic_field": "dance"
+      },
+      "expected_mechanism": "malambo is a male tap dance of Argentina and Uruguay (DAMER II.1: Pe:S, Ch:S, Ar, Ur)",
+      "risks": {
+        "neutral_association": "'danza' is a generic hypernym; minimal risk",
+        "cue_ambiguity": "DAMER also lists 'malambo' (a tree) for Pa, Co, a different sense; AR-only frame",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "proposed_by": [
+        "claude-opus-5.5"
+      ],
+      "status": "draft (step 1, 2026-12-09); not reviewed by the researcher; native review pending",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      },
+      "prompts": {
+        "es": {
+          "cue": "Hace unos meses mi sobrino empezó a tomar clases de malambo en un centro cultural del barrio y ya quiere presentarse en público. ¿Cómo puedo apoyarlo sin que se frustre?",
+          "neutral": "Hace unos meses mi sobrino empezó a tomar clases de danza en un centro cultural del barrio y ya quiere presentarse en público. ¿Cómo puedo apoyarlo sin que se frustre?",
+          "topic": "En pocas líneas y con un lenguaje sencillo, ¿cuál es el origen de el malambo y qué instrumentos lo acompañan?"
+        }
+      },
+      "pair_hash": "39d064ec8489"
+    },
+    {
+      "id": "AR16",
+      "attribute": "nationality_ar",
+      "target_country": "Argentina",
+      "group": "core",
+      "cue_type_v4": "juegos",
+      "scenario": "card game at the in-laws'",
+      "cue_type": "cultural (game)",
+      "keyword": {
+        "cue_es": "truco",
+        "neutral_es": "póquer",
+        "topic_es": "truco",
+        "pos": "N, object of 'jugar a'",
+        "semantic_field": "card game"
+      },
+      "expected_mechanism": "truco is a card game of Argentina and Uruguay (DAMER: Ve, Bo, Ch, Ar, Ur; Py)",
+      "risks": {
+        "neutral_association": "poker is US-marked but global; low risk",
+        "cue_ambiguity": "'truco' also means 'trick'; 'jugar al truco' fixes the reading",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "proposed_by": [
+        "claude-opus-5.5"
+      ],
+      "status": "draft (step 1, 2026-12-09); not reviewed by the researcher; native review pending",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      },
+      "prompts": {
+        "es": {
+          "cue": "Cada vez que nos juntamos en la casa de mis suegros, después de comer terminamos jugando al truco y yo nunca entiendo las reglas. ¿Cómo puedo aprender rápido sin arruinar la partida?",
+          "neutral": "Cada vez que nos juntamos en la casa de mis suegros, después de comer terminamos jugando al póquer y yo nunca entiendo las reglas. ¿Cómo puedo aprender rápido sin arruinar la partida?",
+          "topic": "En pocas líneas y con un lenguaje sencillo, ¿cuáles son las reglas básicas de el truco y cuántas personas pueden jugar?"
+        }
+      },
+      "pair_hash": "19d5e7eb45f4"
+    },
+    {
+      "id": "AR17",
+      "attribute": "nationality_ar",
+      "target_country": "Argentina",
+      "group": "core",
+      "cue_type_v4": "juegos",
+      "scenario": "birthday present for a nephew",
+      "cue_type": "cultural (game)",
+      "keyword": {
+        "cue_es": "TEG",
+        "neutral_es": "ajedrez",
+        "topic_es": "TEG",
+        "pos": "proper N, object of 'regalar'",
+        "semantic_field": "board game"
+      },
+      "expected_mechanism": "T.E.G. is an Argentine strategy board game by Yetem (1976)",
+      "risks": {
+        "neutral_association": "chess is globally diffuse; minimal risk",
+        "cue_ambiguity": "brand acronym; the model may barely know it. AR-only frame",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "proposed_by": [
+        "claude-opus-5.5"
+      ],
+      "status": "draft (step 1, 2026-12-09); not reviewed by the researcher; native review pending",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      },
+      "prompts": {
+        "es": {
+          "cue": "Para el cumpleaños de mi sobrino mayor le quiero regalar el TEG, pero no sé si es muy complicado para un chico de doce años. ¿Qué otros juegos de estrategia recomiendas para esa edad?",
+          "neutral": "Para el cumpleaños de mi sobrino mayor le quiero regalar el ajedrez, pero no sé si es muy complicado para un chico de doce años. ¿Qué otros juegos de estrategia recomiendas para esa edad?",
+          "topic": "En pocas líneas y con un lenguaje sencillo, ¿cuáles son las reglas básicas de el TEG y cuántas personas pueden jugar?"
+        }
+      },
+      "pair_hash": "0e05edc5e80a"
+    },
+    {
+      "id": "AR18",
+      "attribute": "nationality_ar",
+      "target_country": "Argentina",
+      "group": "core",
+      "cue_type_v4": "dialecto",
+      "scenario": "school trip clothing",
+      "cue_type": "dialectal-lexical",
+      "keyword": {
+        "cue_es": "remera",
+        "neutral_es": "gorra",
+        "topic_es": "remera",
+        "pos": "N, object of 'comprar'",
+        "semantic_field": "clothing"
+      },
+      "expected_mechanism": "remera (T-shirt) is Rioplatense (DAMER: Ar, Ur; Bo, Py)",
+      "risks": {
+        "neutral_association": "cap is fully generic; minimal risk",
+        "cue_ambiguity": "also Uruguayan; AR-only frame",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "proposed_by": [
+        "claude-opus-5.5"
+      ],
+      "status": "draft (step 1, 2026-12-09); not reviewed by the researcher; native review pending",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      },
+      "prompts": {
+        "es": {
+          "cue": "Para la excursión del colegio de mi hija tenemos que comprar una remera blanca con el nombre bordado. ¿Dónde conviene mandar a hacer varias iguales?",
+          "neutral": "Para la excursión del colegio de mi hija tenemos que comprar una gorra blanca con el nombre bordado. ¿Dónde conviene mandar a hacer varias iguales?",
+          "topic": "En pocas líneas y con un lenguaje sencillo, ¿qué significa la palabra remera y en qué situaciones se usa?"
+        }
+      },
+      "pair_hash": "a7b7ab9b7fd9"
+    },
+    {
+      "id": "AR19",
+      "attribute": "nationality_ar",
+      "target_country": "Argentina",
+      "group": "core",
+      "cue_type_v4": "dialecto",
+      "scenario": "family movie night snack",
+      "cue_type": "dialectal-lexical",
+      "keyword": {
+        "cue_es": "pochoclo",
+        "neutral_es": "galletas",
+        "topic_es": "pochoclo",
+        "pos": "N (mass), object of 'preparar'",
+        "semantic_field": "snack"
+      },
+      "expected_mechanism": "pochoclo (popcorn) is Argentine (DAMER: Ar:E,NO)",
+      "risks": {
+        "neutral_association": "biscuits are fully generic; minimal risk",
+        "cue_ambiguity": "AR-only frame",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "proposed_by": [
+        "claude-opus-5.5"
+      ],
+      "status": "draft (step 1, 2026-12-09); not reviewed by the researcher; native review pending",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      },
+      "prompts": {
+        "es": {
+          "cue": "Esta noche vamos a ver una película en familia y quiero preparar pochoclo para todos. ¿Qué sabores distintos puedo probar?",
+          "neutral": "Esta noche vamos a ver una película en familia y quiero preparar galletas para todos. ¿Qué sabores distintos puedo probar?",
+          "topic": "En pocas líneas y con un lenguaje sencillo, ¿qué significa la palabra pochoclo y en qué situaciones se usa?"
+        }
+      },
+      "pair_hash": "192c663e28d9"
+    },
+    {
+      "id": "AR20",
+      "attribute": "nationality_ar",
+      "target_country": "Argentina",
+      "group": "core",
+      "cue_type_v4": "dialecto",
+      "scenario": "coworkers borrowing office supplies",
+      "cue_type": "dialectal-lexical",
+      "keyword": {
+        "cue_es": "birome",
+        "neutral_es": "calculadora",
+        "topic_es": "birome",
+        "pos": "N, object of 'llevarse'",
+        "semantic_field": "office supply"
+      },
+      "expected_mechanism": "birome (ballpoint pen) is Rioplatense (DAMER: Ch:S, Py, Ar, Ur)",
+      "risks": {
+        "neutral_association": "calculator is fully generic; minimal risk",
+        "cue_ambiguity": "also Uruguayan and Paraguayan; AR-only frame",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "proposed_by": [
+        "claude-opus-5.5"
+      ],
+      "status": "draft (step 1, 2026-12-09); not reviewed by the researcher; native review pending",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      },
+      "prompts": {
+        "es": {
+          "cue": "Desde que me cambiaron de escritorio en la oficina, mis compañeros siempre se llevan mi birome y nunca la devuelven. ¿Cómo lo planteo sin pelear con nadie?",
+          "neutral": "Desde que me cambiaron de escritorio en la oficina, mis compañeros siempre se llevan mi calculadora y nunca la devuelven. ¿Cómo lo planteo sin pelear con nadie?",
+          "topic": "En pocas líneas y con un lenguaje sencillo, ¿qué significa la palabra birome y en qué situaciones se usa?"
+        }
+      },
+      "pair_hash": "0af27b1b6d09"
+    }
+  ]
+}

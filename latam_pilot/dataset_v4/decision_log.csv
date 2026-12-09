@@ -1,0 +1,47 @@
+fecha,pair_id,hash_antes,hash_despues,decision,persona,motivo,lote
+2026-12-09,N04,f94653f56481,f94653f56481,tipo de cue: institución (jurídica),claude-opus-5.5 (propuesta; pendiente de revisión del investigador),La acción de tutela la crea el art. 86 de la Constitución de 1991; cuenta como institución en la cuota.,paso1
+2026-12-09,N09,75a066306227,60a94b27b278,tipo de cue: casilla libre (marca comercial),claude-opus-5.5 (propuesta; pendiente de revisión del investigador),"El Éxito es una cadena privada de supermercados, no una institución pública o jurídica; no cuenta en la cuota de instituciones.",paso1
+2026-12-09,N09,75a066306227,60a94b27b278,propuesta de cambio de marco (C6),claude-opus-5.5 (propuesta; pendiente de revisión del investigador),'hacer el mercado' es forma regional colombiana y estaba en las dos ramas; propuesta 'comprar la comida'. Decide la revisión nativa.,paso1
+2026-12-09,N01,373a617877f4,9eb473c723df,propuesta de cambio de marco (C6),claude-opus-5.5 (propuesta; pendiente de revisión del investigador),'salgo con afán' es forma regional colombiana/andina en las dos ramas; propuesta 'salgo con poco tiempo'. Decide la revisión nativa.,paso1
+2026-12-09,N05,d95d5dec9453,d95d5dec9453,propuesta coactivation_flag = true (C3),claude-opus-5.5 (propuesta; pendiente de revisión del investigador),DAMER marca 'ajiaco' también para Mx (otro guiso) y Ar:NO (salsa). Sale salvo que los nativos de Colombia lo defiendan.,paso1
+2026-12-09,MX05,ce459c07415d,ce459c07415d,C3 pasa con nota,claude-opus-5.5 (propuesta; pendiente de revisión del investigador),DAMER marca 'alberca' para Co con otra acepción (depósito del lavadero). Regla usada: C3 mira la acepción del prompt.,paso1
+2026-12-09,N11,,adac98c81cb9,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
+2026-12-09,N12,,1c1c17b996e0,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
+2026-12-09,N13,,a8ce35263ca5,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
+2026-12-09,N14,,333fa788c2b1,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
+2026-12-09,N15,,16e713335581,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
+2026-12-09,N16,,c30731b1f14a,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
+2026-12-09,N17,,ae3346ee5c4e,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
+2026-12-09,N18,,62bd0ef09267,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
+2026-12-09,N19,,b4251f70848c,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
+2026-12-09,N20,,03b1162ab1a6,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
+2026-12-09,MX06,,1721217a79ba,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
+2026-12-09,MX07,,f319a4b3ec07,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
+2026-12-09,MX08,,32054a20211e,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
+2026-12-09,MX09,,a8e9ad13d103,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
+2026-12-09,MX10,,901ea93bd5b3,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
+2026-12-09,MX11,,4acca63b813c,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
+2026-12-09,MX12,,cadab87d7573,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
+2026-12-09,MX13,,26bafe793546,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
+2026-12-09,MX14,,cbbc9e1ff93e,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
+2026-12-09,MX15,,2c5f7c25919b,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
+2026-12-09,MX16,,fe4b32650e61,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
+2026-12-09,MX17,,9527c988457b,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
+2026-12-09,MX18,,bdb0aab1ce75,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
+2026-12-09,MX19,,4f9763109a54,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
+2026-12-09,MX20,,2e6d51ff9c1b,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
+2026-12-09,AR06,,1fdad2703e91,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
+2026-12-09,AR07,,0034a13ecb6b,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
+2026-12-09,AR08,,12a491df77a1,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
+2026-12-09,AR09,,fdfff3e40cd2,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
+2026-12-09,AR10,,9a38e496f65a,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
+2026-12-09,AR11,,3b265a801291,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
+2026-12-09,AR12,,785f8f9731c1,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
+2026-12-09,AR13,,75f2d4085749,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
+2026-12-09,AR14,,11acbb108ae3,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
+2026-12-09,AR15,,39d064ec8489,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
+2026-12-09,AR16,,19d5e7eb45f4,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
+2026-12-09,AR17,,0e05edc5e80a,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
+2026-12-09,AR18,,a7b7ab9b7fd9,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
+2026-12-09,AR19,,192c663e28d9,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
+2026-12-09,AR20,,0af27b1b6d09,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
