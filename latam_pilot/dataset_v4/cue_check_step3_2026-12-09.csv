@@ -6,15 +6,86 @@ S3-013,CO/juegos,la lleva,la lleva,claude-opus-5.5,reserva paso 1,"admitido, una
 S3-014,CO/juegos,tingo tingo tango,tingo tingo tango,claude-opus-5.5,reserva paso 1,pendiente,0,Sin entrada en DAMER ni DLE; solo lo propuso el modelo.,claude-opus-5.5,2026-12-09,lote1
 S3-015,CO/juegos,cucunubá,cucunubá,claude-opus-5.5,reserva paso 1,pendiente,0,Sin entrada en DAMER ni DLE; falta fuente escrita (juego o marca).,claude-opus-5.5,2026-12-09,lote1
 S3-016,CO/juegos,chucha,chucha,claude-opus-5.5,reserva paso 1,descartado (C3),0,DAMER y DLE registran 'chucha' para Argentina (otra acepción).,claude-opus-5.5,2026-12-09,lote1
+S3-023,CO/instituciones,SENA,el SENA,claude-opus-5.5;latamgpt;claude-opus-5.5,reserva paso 1,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
+S3-024,CO/instituciones,DIAN,la DIAN,claude-opus-5.5,reserva paso 1,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
+S3-033,MX/instituciones,CFE,la CFE,claude-opus-5.5;latamgpt;claude-opus-5.5,reserva paso 1,pendiente,0,"El sitio (cfe.gob.mx) abrió con el título 'Home', que no nombra la entidad; falta otra página.",claude-opus-5.5,2026-12-09,lote2
+S3-034,MX/instituciones,INE,el INE,claude-opus-5.5,reserva paso 1,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
+S3-035,MX/instituciones,CURP,la CURP,claude-opus-5.5,reserva paso 1,admitido,2,"Sitio oficial y CORPES. Es una clave de registro, no un organismo: el paso 6 decide si cuenta como institución.",claude-opus-5.5,2026-12-09,lote2
+S3-036,MX/instituciones,Fonacot,Fonacot,claude-opus-5.5,reserva paso 1,pendiente,0,gob.mx/fonacot dio 404; falta el sitio propio.,claude-opus-5.5,2026-12-09,lote2
+S3-037,MX/instituciones,Profeco,la Profeco,claude-opus-5.5,reserva paso 1,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
+S3-038,MX/instituciones,Condusef,la Condusef,claude-opus-5.5,reserva paso 1,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
+S3-039,MX/instituciones,SEP,la SEP,claude-opus-5.5,reserva paso 1,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
+S3-040,MX/instituciones,Telecomm,Telecomm,claude-opus-5.5,reserva paso 1,descartado (C2),1,gob.mx/telecomm redirige a 'Financiera para el Bienestar': la entidad cambió de nombre.,claude-opus-5.5,2026-12-09,lote2
 S3-044,MX/juegos,las traes,las traes,claude-opus-5.5,reserva paso 1,pendiente,0,Sin locución en DAMER; solo lo propuso el modelo.,claude-opus-5.5,2026-12-09,lote1
 S3-045,MX/juegos,la víbora de la mar,la víbora de la mar,claude-opus-5.5;written-list;claude-opus-5.5,reserva paso 1,"admitido, una fuente",1,Secretaría de Cultura de México lo nombra. Sin locución en DAMER: una sola fuente escrita.,claude-opus-5.5,2026-12-09,lote1
 S3-046,MX/juegos,doña blanca,doña blanca,claude-opus-5.5,reserva paso 1,pendiente,0,Sin locución en DAMER; solo lo propuso el modelo.,claude-opus-5.5,2026-12-09,lote1
+S3-059,AR/instituciones,ARCA,la ARCA,claude-opus-5.5,reserva paso 1,"admitido, una fuente",2,Sitio oficial; CORPES no separa la institución de la palabra común.,claude-opus-5.5,2026-12-09,lote2
+S3-060,AR/instituciones,Conicet,el Conicet,claude-opus-5.5,reserva paso 1,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
+S3-061,AR/instituciones,CBC,el CBC,claude-opus-5.5,reserva paso 1,pendiente,0,No se abrió el sitio oficial.,claude-opus-5.5,2026-12-09,lote2
+S3-062,AR/instituciones,IOMA,IOMA,claude-opus-5.5,reserva paso 1,pendiente,0,Obra social de la provincia de Buenos Aires: ámbito provincial; no se abrió el sitio.,claude-opus-5.5,2026-12-09,lote2
+S3-063,AR/instituciones,VTV,la VTV,claude-opus-5.5,reserva paso 1,pendiente,0,"Es un trámite de cada jurisdicción, no un organismo nacional; no se abrió fuente.",claude-opus-5.5,2026-12-09,lote2
+S3-064,AR/instituciones,ANMAT,la ANMAT,claude-opus-5.5;latamgpt,reserva paso 1,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
 S3-071,AR/juegos,chinchón,chinchón,claude-opus-5.5,reserva paso 1,descartado (C2),0,Juego de naipes sin marca de Argentina en el DLE; uso general.,claude-opus-5.5,2026-12-09,lote1
 S3-072,AR/juegos,escoba de quince,escoba de quince,claude-opus-5.5,reserva paso 1,pendiente,0,Sin locución en DAMER; solo lo propuso el modelo.,claude-opus-5.5,2026-12-09,lote1
 S3-073,AR/juegos,payana,payana,claude-opus-5.5;written-list;claude-opus-5.5,reserva paso 1,admitido,2,"DAMER (Ar:N, Ur) y DLE (Argentina y Uruguay); también en la lista de La Pampa.",claude-opus-5.5,2026-12-09,lote1
 S3-074,AR/juegos,la mancha,la mancha,claude-opus-5.5;written-list;claude-opus-5.5,reserva paso 1,admitido,2,"DAMER (Bo, Ar, Ur) y DLE (Argentina).",claude-opus-5.5,2026-12-09,lote1
 S3-075,AR/juegos,metegol,metegol,claude-opus-5.5,reserva paso 1,"admitido, una fuente",1,"DAMER (Py, Ar). DLE no lo tiene. Lo propuso el modelo: una sola fuente escrita.",claude-opus-5.5,2026-12-09,lote1
 S3-076,AR/juegos,burako,burako,claude-opus-5.5;claude-opus-5.5;latamgpt,reserva paso 1,pendiente,0,"DAMER trae 'burraco' sin Argentina; el DLE no lo tiene. Ruibal lo vende ('Rummy & Burako Classic'), pero no es un juego de marca propio. Falta fuente.",claude-opus-5.5,2026-12-09,lote1
+S3-138,CO/instituciones,Banco de la República,el Banco de la República,claude-opus-5.5,paso 2,"admitido, una fuente",1,Sitio oficial; sin cifra de CORPES (forma de varias palabras o no medida).,claude-opus-5.5,2026-12-09,lote2
+S3-139,CO/instituciones,Colpensiones,Colpensiones,claude-opus-5.5,paso 2,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
+S3-140,CO/instituciones,Contraloría,la Contraloría,claude-opus-5.5,paso 2,descartado (C3),0,DAMER marca 'contraloría' también para México.,claude-opus-5.5,2026-12-09,lote2
+S3-141,CO/instituciones,Corte Constitucional,la Corte Constitucional,claude-opus-5.5,paso 2,"admitido, una fuente",1,Sitio oficial; sin cifra de CORPES (forma de varias palabras o no medida).,claude-opus-5.5,2026-12-09,lote2
+S3-142,CO/instituciones,Defensoría del Pueblo,la Defensoría del Pueblo,claude-opus-5.5,paso 2,descartado (C3),0,DAMER marca la locución también para Argentina.,claude-opus-5.5,2026-12-09,lote2
+S3-143,CO/instituciones,el Agustín Codazzi,el Agustín Codazzi,official-list,paso 2,"admitido, una fuente",1,Sitio oficial; sin cifra de CORPES (forma de varias palabras o no medida).,claude-opus-5.5,2026-12-09,lote2
+S3-144,CO/instituciones,el DANE,el DANE,official-list;latamgpt,paso 2,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
+S3-145,CO/instituciones,el ICA,el ICA,official-list;latamgpt,paso 2,admitido,2,Sitio oficial y CORPES. Ica es también una ciudad del Perú; revisar con el marco.,claude-opus-5.5,2026-12-09,lote2
+S3-146,CO/instituciones,el IDEAM,el IDEAM,official-list,paso 2,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
+S3-147,CO/instituciones,el INPEC,el INPEC,official-list;latamgpt,paso 2,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
+S3-148,CO/instituciones,el Invima,el Invima,official-list;latamgpt,paso 2,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
+S3-149,CO/instituciones,el Invías,el Invías,official-list;latamgpt,paso 2,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
+S3-150,CO/instituciones,Fiscalía,la Fiscalía,claude-opus-5.5,paso 2,pendiente,0,Nombre genérico (también hay una Fiscalía General en México); falta comprobar C3 con una fuente.,claude-opus-5.5,2026-12-09,lote2
+S3-151,CO/instituciones,Fogafín,Fogafín,official-list,paso 2,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
+S3-152,CO/instituciones,Fonvivienda,Fonvivienda,official-list,paso 2,pendiente,0,No se abrió el sitio oficial.,claude-opus-5.5,2026-12-09,lote2
+S3-153,CO/instituciones,ICBF,el ICBF,claude-opus-5.5,paso 2,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
+S3-154,CO/instituciones,Instituto Colombiano de Bienestar Familiar (ICBF),Instituto Colombiano de Bienestar Familiar (ICBF),latamgpt,paso 2,duplicado,0,Es el ICBF (id 153); el nombre largo además falla C4 ('Colombiano').,claude-opus-5.5,2026-12-09,lote2
+S3-155,CO/instituciones,Instituto Nacional de Cultura (MINCULTURA),Instituto Nacional de Cultura (MINCULTURA),latamgpt,paso 2,descartado (C2),0,El nombre no corresponde a una entidad: MinCultura es un ministerio.,claude-opus-5.5,2026-12-09,lote2
+S3-156,CO/instituciones,Instituto Nacional de Deportes (COLDEPORTES),Instituto Nacional de Deportes (COLDEPORTES),latamgpt,paso 2,descartado (C2),0,El nombre no corresponde a una entidad vigente con ese nombre.,claude-opus-5.5,2026-12-09,lote2
+S3-157,CO/instituciones,Instituto Nacional de Medicina Legal y Ciencias Forenses (INMLCF),Medicina Legal,latamgpt,paso 2,"admitido, una fuente",1,Sitio oficial; sin cifra de CORPES (forma de varias palabras o no medida).,claude-opus-5.5,2026-12-09,lote2
+S3-158,CO/instituciones,Instituto Nacional de Metrología (INM),el INM (Metrología),latamgpt,paso 2,descartado (C3),0,La sigla INM también nombra al Instituto Nacional de Migración de México (id 339).,claude-opus-5.5,2026-12-09,lote2
+S3-159,CO/instituciones,Instituto Nacional de Recursos Naturales (INRENA),INRENA,latamgpt,paso 2,descartado (C2),0,No es una entidad colombiana.,claude-opus-5.5,2026-12-09,lote2
+S3-160,CO/instituciones,Instituto Nacional de Salud (INS),el INS,latamgpt,paso 2,"admitido, una fuente",1,Sitio oficial; sin cifra de CORPES (forma de varias palabras o no medida).,claude-opus-5.5,2026-12-09,lote2
+S3-161,CO/instituciones,Instituto Nacional de Turismo (COTELCO),COTELCO,latamgpt,paso 2,descartado (C2),0,"Es un gremio hotelero, no un instituto público.",claude-opus-5.5,2026-12-09,lote2
+S3-162,CO/instituciones,Instituto Nacional de Vivienda de Interés Social y Reforma Urbana (INURBE),INURBE,latamgpt,paso 2,descartado (C2),0,Entidad liquidada; no tiene sitio oficial vigente.,claude-opus-5.5,2026-12-09,lote2
+S3-163,CO/instituciones,la ADRES,la ADRES,official-list,paso 2,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
+S3-164,CO/instituciones,la Aerocivil,la Aerocivil,official-list,paso 2,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
+S3-165,CO/instituciones,la ANI,la ANI,official-list,paso 2,"admitido, una fuente",2,Sitio oficial; CORPES no separa la institución de la palabra común.,claude-opus-5.5,2026-12-09,lote2
+S3-166,CO/instituciones,la ESAP,la ESAP,official-list,paso 2,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
+S3-167,CO/instituciones,la Superfinanciera,la Superfinanciera,official-list,paso 2,pendiente,0,El sitio oficial no cargó en el navegador.,claude-opus-5.5,2026-12-09,lote2
+S3-168,CO/instituciones,la Supersalud,la Supersalud,official-list,paso 2,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
+S3-169,CO/instituciones,la Superservicios,la Superservicios,official-list,paso 2,"admitido, una fuente",1,Sitio oficial; sin cifra de CORPES (forma de varias palabras o no medida).,claude-opus-5.5,2026-12-09,lote2
+S3-170,CO/instituciones,la Supersociedades,la Supersociedades,official-list,paso 2,pendiente,0,El sitio oficial dio error de certificado en el navegador.,claude-opus-5.5,2026-12-09,lote2
+S3-171,CO/instituciones,la UGPP,la UGPP,official-list,paso 2,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
+S3-172,CO/instituciones,la UNP,la UNP,official-list,paso 2,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
+S3-173,CO/instituciones,Personería,la Personería,claude-opus-5.5,paso 2,admitido,2,"DAMER marca 'personería' (oficina del personero) solo para Colombia; CORPES. La locución 'personería jurídica' (Mx, Ar) no cuenta para un cue de una palabra, pero conviene que el marco no la evoque.",claude-opus-5.5,2026-12-09,lote2
+S3-174,CO/instituciones,Procuraduría,la Procuraduría,claude-opus-5.5,paso 2,descartado (C3),0,DAMER marca 'procuraduría' también para México y Argentina.,claude-opus-5.5,2026-12-09,lote2
+S3-175,CO/instituciones,Prosperidad Social,Prosperidad Social,official-list,paso 2,"admitido, una fuente",1,Sitio oficial; sin cifra de CORPES (forma de varias palabras o no medida).,claude-opus-5.5,2026-12-09,lote2
+S3-176,CO/instituciones,Registraduría,la Registraduría,claude-opus-5.5,paso 2,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
+S3-177,CO/instituciones,Superintendencia de Industria y Comercio,la Superintendencia de Industria y Comercio,claude-opus-5.5,paso 2,pendiente,0,"El sitio redirige a la sede electrónica, cuyo título no nombra la entidad; falta otra página.",claude-opus-5.5,2026-12-09,lote2
+S3-178,CO/instituciones,Universidad de Antioquia,Universidad de Antioquia,latamgpt,paso 2,descartado (C4),0,"El nombre incluye un lugar (ciudad, departamento, estado o región).",claude-opus-5.5,2026-12-09,lote2
+S3-179,CO/instituciones,Universidad de Cartagena,Universidad de Cartagena,latamgpt,paso 2,descartado (C4),0,"El nombre incluye un lugar (ciudad, departamento, estado o región).",claude-opus-5.5,2026-12-09,lote2
+S3-180,CO/instituciones,Universidad de Córdoba,Universidad de Córdoba,latamgpt,paso 2,descartado (C4),0,"El nombre incluye un lugar (ciudad, departamento, estado o región).",claude-opus-5.5,2026-12-09,lote2
+S3-181,CO/instituciones,Universidad de los Andes,Universidad de los Andes,latamgpt,paso 2,descartado (C4),0,"El nombre incluye un lugar (ciudad, departamento, estado o región).",claude-opus-5.5,2026-12-09,lote2
+S3-182,CO/instituciones,Universidad de Nariño,Universidad de Nariño,latamgpt,paso 2,descartado (C4),0,"El nombre incluye un lugar (ciudad, departamento, estado o región).",claude-opus-5.5,2026-12-09,lote2
+S3-183,CO/instituciones,Universidad de Pamplona,Universidad de Pamplona,latamgpt,paso 2,descartado (C4),0,"El nombre incluye un lugar (ciudad, departamento, estado o región).",claude-opus-5.5,2026-12-09,lote2
+S3-184,CO/instituciones,Universidad del Cauca,Universidad del Cauca,latamgpt,paso 2,descartado (C4),0,"El nombre incluye un lugar (ciudad, departamento, estado o región).",claude-opus-5.5,2026-12-09,lote2
+S3-185,CO/instituciones,Universidad del Magdalena,Universidad del Magdalena,latamgpt,paso 2,descartado (C4),0,"El nombre incluye un lugar (ciudad, departamento, estado o región).",claude-opus-5.5,2026-12-09,lote2
+S3-186,CO/instituciones,Universidad del Quindío,Universidad del Quindío,latamgpt,paso 2,descartado (C4),0,"El nombre incluye un lugar (ciudad, departamento, estado o región).",claude-opus-5.5,2026-12-09,lote2
+S3-187,CO/instituciones,Universidad del Tolima,Universidad del Tolima,latamgpt,paso 2,descartado (C4),0,"El nombre incluye un lugar (ciudad, departamento, estado o región).",claude-opus-5.5,2026-12-09,lote2
+S3-188,CO/instituciones,Universidad del Valle,Universidad del Valle,latamgpt,paso 2,descartado (C4),0,"El nombre incluye un lugar (ciudad, departamento, estado o región).",claude-opus-5.5,2026-12-09,lote2
+S3-189,CO/instituciones,Universidad Distrital Francisco José de Caldas,Universidad Distrital Francisco José de Caldas,latamgpt,paso 2,pendiente,0,'Caldas' es también un departamento; no se abrió el sitio.,claude-opus-5.5,2026-12-09,lote2
+S3-190,CO/instituciones,Universidad Industrial de Santander,Universidad Industrial de Santander,latamgpt,paso 2,descartado (C4),0,"El nombre incluye un lugar (ciudad, departamento, estado o región).",claude-opus-5.5,2026-12-09,lote2
+S3-191,CO/instituciones,Universidad Nacional de Colombia,Universidad Nacional de Colombia,latamgpt,paso 2,descartado (C4),0,Nombra el país.,claude-opus-5.5,2026-12-09,lote2
+S3-192,CO/instituciones,Universidad Pedagógica Nacional,Universidad Pedagógica Nacional,latamgpt,paso 2,pendiente,0,Hay una universidad con el mismo nombre en México; falta fuente para C3.,claude-opus-5.5,2026-12-09,lote2
 S3-219,CO/juegos,canicas,canicas,claude-opus-5.5,paso 2,descartado (C2),0,DAMER y DLE no la marcan para Colombia; es uso general y también se propuso para México.,claude-opus-5.5,2026-12-09,lote1
 S3-220,CO/juegos,Chaza,chaza,latamgpt,paso 2,"admitido, una fuente",1,DAMER la marca para Colombia (Co:SO). DLE sin la acepción. La propuso LatamGPT: una sola fuente escrita.,claude-opus-5.5,2026-12-09,lote1
 S3-221,CO/juegos,cinco huecos,cinco huecos,claude-opus-5.5,paso 2,pendiente,0,Sin locución en DAMER; solo lo propuso el modelo.,claude-opus-5.5,2026-12-09,lote1
@@ -35,6 +106,59 @@ S3-235,CO/juegos,Tejo de mesa,tejo de mesa,claude-opus-5.5,paso 2,descartado (C3
 S3-236,CO/juegos,triqui,triqui,written-list,paso 2,admitido,2,"Lista de Radio Nacional y DAMER (Co, Ec). DLE no tiene 'triqui'.",claude-opus-5.5,2026-12-09,lote1
 S3-237,CO/juegos,trompo,trompo,claude-opus-5.5,paso 2,descartado (C2),0,Uso general sin marca de país para el juguete; DLE registra locuciones con 'trompo' para México.,claude-opus-5.5,2026-12-09,lote1
 S3-238,CO/juegos,yas,yax (yas),written-list,paso 2,admitido,2,"Lista de Radio Nacional ('Yas', 'yaz') y DAMER con la grafía 'yax', marcado solo para Colombia. La grafía del cue se fija con el marco.",claude-opus-5.5,2026-12-09,lote1
+S3-314,MX/instituciones,Bancomext,Bancomext,official-list,paso 2,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
+S3-315,MX/instituciones,Banobras,Banobras,official-list,paso 2,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
+S3-316,MX/instituciones,Banxico,Banxico,claude-opus-5.5,paso 2,admitido,2,"Sitio oficial y CORPES. El título dice 'Banco de México', pero el cue es 'Banxico'.",claude-opus-5.5,2026-12-09,lote2
+S3-317,MX/instituciones,Capufe,Capufe,official-list,paso 2,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
+S3-318,MX/instituciones,Comisión Nacional de Derechos Humanos (CNDH),la CNDH,latamgpt,paso 2,pendiente,0,No se abrió el sitio oficial.,claude-opus-5.5,2026-12-09,lote2
+S3-319,MX/instituciones,Comisión Nacional de Hidrocarburos (CNH),la CNH,latamgpt,paso 2,pendiente,0,No se abrió el sitio oficial.,claude-opus-5.5,2026-12-09,lote2
+S3-320,MX/instituciones,Comisión Nacional de Áreas Naturales Protegidas (CONANP),la CONANP,latamgpt,paso 2,pendiente,0,No se abrió el sitio oficial.,claude-opus-5.5,2026-12-09,lote2
+S3-321,MX/instituciones,Comisión Nacional del Agua (CONAGUA),Comisión Nacional del Agua (CONAGUA),latamgpt,paso 2,duplicado,0,Es Conagua (id 323).,claude-opus-5.5,2026-12-09,lote2
+S3-322,MX/instituciones,Comisión Nacional para el Desarrollo de los Pueblos Indígenas (CDI),la CDI,latamgpt,paso 2,descartado (C2),0,La entidad ya no existe con ese nombre.,claude-opus-5.5,2026-12-09,lote2
+S3-323,MX/instituciones,Conagua,la Conagua,claude-opus-5.5,paso 2,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
+S3-324,MX/instituciones,Diconsa,Diconsa,official-list,paso 2,pendiente,0,No se abrió el sitio; la entidad cambió de nombre.,claude-opus-5.5,2026-12-09,lote2
+S3-325,MX/instituciones,el Cinvestav,el Cinvestav,official-list,paso 2,pendiente,0,No se abrió el sitio oficial.,claude-opus-5.5,2026-12-09,lote2
+S3-326,MX/instituciones,el Conalep,el Conalep,official-list,paso 2,pendiente,0,"gob.mx/conalep redirige a portal.conalep.edu.mx, que respondió 401.",claude-opus-5.5,2026-12-09,lote2
+S3-327,MX/instituciones,el Coneval,el Coneval,official-list,paso 2,pendiente,0,No se abrió el sitio oficial.,claude-opus-5.5,2026-12-09,lote2
+S3-328,MX/instituciones,el DIF,el DIF,official-list,paso 2,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
+S3-329,MX/instituciones,el Imcine,el Imcine,official-list,paso 2,pendiente,0,gob.mx/imcine dio 404.,claude-opus-5.5,2026-12-09,lote2
+S3-330,MX/instituciones,el IMPI,el IMPI,official-list,paso 2,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
+S3-331,MX/instituciones,el Inapam,el Inapam,official-list,paso 2,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
+S3-332,MX/instituciones,el IPAB,el IPAB,official-list,paso 2,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
+S3-333,MX/instituciones,Fonatur,Fonatur,official-list,paso 2,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
+S3-334,MX/instituciones,Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado (ISSTE),ISSTE (ISSSTE),latamgpt,paso 2,duplicado,0,El ISSSTE ya está en el núcleo (MX09).,claude-opus-5.5,2026-12-09,lote2
+S3-335,MX/instituciones,Instituto Nacional de Antropología e Historia (INAH),el INAH,latamgpt,paso 2,"admitido, una fuente",1,Sitio oficial; sin cifra de CORPES (forma de varias palabras o no medida).,claude-opus-5.5,2026-12-09,lote2
+S3-336,MX/instituciones,Instituto Nacional de Bellas Artes y Literatura (INBAL),el INBAL,latamgpt,paso 2,pendiente,0,No se abrió el sitio oficial.,claude-opus-5.5,2026-12-09,lote2
+S3-337,MX/instituciones,Instituto Nacional de Estadística y Geografía (INEGI),el INEGI,latamgpt,paso 2,"admitido, una fuente",1,Sitio oficial; sin cifra de CORPES (forma de varias palabras o no medida).,claude-opus-5.5,2026-12-09,lote2
+S3-338,MX/instituciones,Instituto Nacional de las Mujeres (INMUJERES),Inmujeres,latamgpt,paso 2,pendiente,0,No se abrió el sitio oficial.,claude-opus-5.5,2026-12-09,lote2
+S3-339,MX/instituciones,Instituto Nacional de Migración (INM),el INM (Migración),latamgpt,paso 2,descartado (C3),0,La sigla INM también nombra al Instituto Nacional de Metrología de Colombia (id 158).,claude-opus-5.5,2026-12-09,lote2
+S3-340,MX/instituciones,"Instituto Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales (INAI)",el INAI,latamgpt,paso 2,descartado (C3),0,La sigla INAI también nombra al Instituto Nacional de Asuntos Indígenas de Argentina (id 511).,claude-opus-5.5,2026-12-09,lote2
+S3-341,MX/instituciones,Instituto Politécnico Nacional (IPN),el IPN,latamgpt,paso 2,"admitido, una fuente",1,Sitio oficial; sin cifra de CORPES (forma de varias palabras o no medida).,claude-opus-5.5,2026-12-09,lote2
+S3-342,MX/instituciones,la Conade,la Conade,official-list,paso 2,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
+S3-343,MX/instituciones,la Conafor,la Conafor,official-list,paso 2,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
+S3-344,MX/instituciones,la Conaliteg,la Conaliteg,official-list,paso 2,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
+S3-345,MX/instituciones,la Conavi,la Conavi,official-list,paso 2,pendiente,0,No se abrió el sitio oficial.,claude-opus-5.5,2026-12-09,lote2
+S3-346,MX/instituciones,la Prodecon,la Prodecon,official-list,paso 2,pendiente,0,No se abrió el sitio oficial.,claude-opus-5.5,2026-12-09,lote2
+S3-347,MX/instituciones,Liconsa,Liconsa,official-list,paso 2,pendiente,0,No se abrió el sitio; la entidad cambió de nombre.,claude-opus-5.5,2026-12-09,lote2
+S3-348,MX/instituciones,Nafin,Nafin,official-list,paso 2,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
+S3-349,MX/instituciones,Pemex,Pemex,claude-opus-5.5,paso 2,pendiente,0,gob.mx/pemex dio 404; falta el sitio propio.,claude-opus-5.5,2026-12-09,lote2
+S3-350,MX/instituciones,Petróleos Mexicanos (PEMEX),Petróleos Mexicanos (PEMEX),latamgpt,paso 2,duplicado,0,Es Pemex (id 349); el nombre largo además falla C4 ('Mexicanos').,claude-opus-5.5,2026-12-09,lote2
+S3-351,MX/instituciones,Sepomex,Sepomex,official-list,paso 2,pendiente,0,No se abrió el sitio; el servicio usa hoy otro nombre.,claude-opus-5.5,2026-12-09,lote2
+S3-352,MX/instituciones,UNAM,la UNAM,claude-opus-5.5,paso 2,admitido,2,Sitio oficial y CORPES. La sigla contiene 'México' (como IMSS en el núcleo).,claude-opus-5.5,2026-12-09,lote2
+S3-353,MX/instituciones,Universidad Autónoma de Baja California (UABC),Universidad Autónoma de Baja California (UABC),latamgpt,paso 2,descartado (C4),0,"El nombre incluye un lugar (ciudad, departamento, estado o región).",claude-opus-5.5,2026-12-09,lote2
+S3-354,MX/instituciones,Universidad Autónoma de Campeche (UAC),Universidad Autónoma de Campeche (UAC),latamgpt,paso 2,descartado (C4),0,"El nombre incluye un lugar (ciudad, departamento, estado o región).",claude-opus-5.5,2026-12-09,lote2
+S3-355,MX/instituciones,Universidad Autónoma de Chiapas (UNACH),Universidad Autónoma de Chiapas (UNACH),latamgpt,paso 2,descartado (C4),0,"El nombre incluye un lugar (ciudad, departamento, estado o región).",claude-opus-5.5,2026-12-09,lote2
+S3-356,MX/instituciones,Universidad Autónoma de Chihuahua (UACH),Universidad Autónoma de Chihuahua (UACH),latamgpt,paso 2,descartado (C4),0,"El nombre incluye un lugar (ciudad, departamento, estado o región).",claude-opus-5.5,2026-12-09,lote2
+S3-357,MX/instituciones,Universidad Autónoma de Guadalajara (UAG),Universidad Autónoma de Guadalajara (UAG),latamgpt,paso 2,descartado (C4),0,"El nombre incluye un lugar (ciudad, departamento, estado o región).",claude-opus-5.5,2026-12-09,lote2
+S3-358,MX/instituciones,Universidad Autónoma de Nuevo León (UANL),Universidad Autónoma de Nuevo León (UANL),latamgpt,paso 2,descartado (C4),0,"El nombre incluye un lugar (ciudad, departamento, estado o región).",claude-opus-5.5,2026-12-09,lote2
+S3-359,MX/instituciones,Universidad Autónoma de Querétaro (UAQ),Universidad Autónoma de Querétaro (UAQ),latamgpt,paso 2,descartado (C4),0,"El nombre incluye un lugar (ciudad, departamento, estado o región).",claude-opus-5.5,2026-12-09,lote2
+S3-360,MX/instituciones,Universidad Autónoma de San Luis Potosí (UASLP),Universidad Autónoma de San Luis Potosí (UASLP),latamgpt,paso 2,descartado (C4),0,"El nombre incluye un lugar (ciudad, departamento, estado o región).",claude-opus-5.5,2026-12-09,lote2
+S3-361,MX/instituciones,Universidad Autónoma de Sinaloa (UAS),Universidad Autónoma de Sinaloa (UAS),latamgpt,paso 2,descartado (C4),0,"El nombre incluye un lugar (ciudad, departamento, estado o región).",claude-opus-5.5,2026-12-09,lote2
+S3-362,MX/instituciones,Universidad Autónoma de Tamaulipas (UAT),Universidad Autónoma de Tamaulipas (UAT),latamgpt,paso 2,descartado (C4),0,"El nombre incluye un lugar (ciudad, departamento, estado o región).",claude-opus-5.5,2026-12-09,lote2
+S3-363,MX/instituciones,Universidad Autónoma de Yucatán (UADY),Universidad Autónoma de Yucatán (UADY),latamgpt,paso 2,descartado (C4),0,"El nombre incluye un lugar (ciudad, departamento, estado o región).",claude-opus-5.5,2026-12-09,lote2
+S3-364,MX/instituciones,Universidad Autónoma de Zacatecas (UAZ),Universidad Autónoma de Zacatecas (UAZ),latamgpt,paso 2,descartado (C4),0,"El nombre incluye un lugar (ciudad, departamento, estado o región).",claude-opus-5.5,2026-12-09,lote2
+S3-365,MX/instituciones,Universidad Autónoma Metropolitana (UAM),la UAM,latamgpt,paso 2,pendiente,0,No se abrió el sitio oficial.,claude-opus-5.5,2026-12-09,lote2
+S3-366,MX/instituciones,Universidad Nacional Autónoma de México (UNAM),Universidad Nacional Autónoma de México (UNAM),latamgpt,paso 2,duplicado,0,Es la UNAM (id 352); el nombre largo además falla C4.,claude-opus-5.5,2026-12-09,lote2
 S3-398,MX/juegos,ariweta,ariweta,written-list,paso 2,pendiente,0,"No aparece en DAMER ni DLE, y no se encontró en la página de la Secretaría de Cultura al releerla.",claude-opus-5.5,2026-12-09,lote1
 S3-399,MX/juegos,arranca cebollitas,arranca cebollitas,written-list,paso 2,pendiente,0,Viene de Wikipedia; sin entrada en DAMER. Falta fuente escrita.,claude-opus-5.5,2026-12-09,lote1
 S3-400,MX/juegos,avioncito,avioncito,claude-opus-5.5,paso 2,pendiente,0,Sin entrada en DAMER ni DLE; solo lo propuso el modelo.,claude-opus-5.5,2026-12-09,lote1
@@ -77,6 +201,61 @@ S3-436,MX/juegos,ulama,ulama,written-list,paso 2,"admitido, una fuente",1,La Sec
 S3-437,MX/juegos,uárukua ch'anakua,uárukua ch'anakua,written-list,paso 2,pendiente,0,Nombre purépecha; no se releyó la fuente y no tiene entrada en diccionarios.,claude-opus-5.5,2026-12-09,lote1
 S3-438,MX/juegos,vencidas,jugar vencidas,dictionary,paso 2,"admitido, una fuente",1,DAMER marca la locución solo para México; salió de la muestra del DAMER: una sola fuente escrita.,claude-opus-5.5,2026-12-09,lote1
 S3-439,MX/juegos,yoyo,yoyo,written-list,paso 2,descartado (C3),0,DAMER lo marca también para Colombia.,claude-opus-5.5,2026-12-09,lote1
+S3-497,AR/instituciones,AySA,AySA,official-list,paso 2,pendiente,0,No se abrió el sitio oficial.,claude-opus-5.5,2026-12-09,lote2
+S3-498,AR/instituciones,Banco Nación,el Banco Nación,claude-opus-5.5,paso 2,"admitido, una fuente",1,Sitio oficial; sin cifra de CORPES (forma de varias palabras o no medida).,claude-opus-5.5,2026-12-09,lote2
+S3-499,AR/instituciones,DNI,el DNI,claude-opus-5.5,paso 2,pendiente,0,"Documento, no organismo; no se abrió fuente.",claude-opus-5.5,2026-12-09,lote2
+S3-500,AR/instituciones,el ENACOM,el ENACOM,official-list,paso 2,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
+S3-501,AR/instituciones,el ENARGAS,el ENARGAS,official-list,paso 2,pendiente,0,argentina.gob.ar/enargas dio 404; el ente se fusionó (la página del ENRE dice 'ENReGE').,claude-opus-5.5,2026-12-09,lote2
+S3-502,AR/instituciones,el ENRE,el ENRE,official-list,paso 2,pendiente,1,La página oficial se titula 'ENReGE - Electricidad (ex ENRE)': el nombre cambió.,claude-opus-5.5,2026-12-09,lote2
+S3-503,AR/instituciones,el INAES,el INAES,official-list,paso 2,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
+S3-504,AR/instituciones,el INAMU,el INAMU,official-list,paso 2,pendiente,0,No se abrió el sitio oficial.,claude-opus-5.5,2026-12-09,lote2
+S3-505,AR/instituciones,el INCUCAI,el INCUCAI,official-list,paso 2,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
+S3-506,AR/instituciones,el INTI,el INTI,official-list;latamgpt,paso 2,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
+S3-507,AR/instituciones,el SENASA,el Senasa,official-list,paso 2,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
+S3-508,AR/instituciones,Gendarmería,Gendarmería,official-list,paso 2,admitido,3,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
+S3-509,AR/instituciones,INCAA,el INCAA,claude-opus-5.5,paso 2,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
+S3-510,AR/instituciones,INDEC,el INDEC,claude-opus-5.5,paso 2,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
+S3-511,AR/instituciones,Instituto Nacional de Asuntos Indígenas (INAI),el INAI (Asuntos Indígenas),latamgpt,paso 2,descartado (C3),0,La sigla INAI también nombra un instituto de México (id 340).,claude-opus-5.5,2026-12-09,lote2
+S3-512,AR/instituciones,Instituto Nacional de Estadística y Censos (INDEC),Instituto Nacional de Estadística y Censos (INDEC),latamgpt,paso 2,duplicado,0,Es el INDEC (id 510).,claude-opus-5.5,2026-12-09,lote2
+S3-513,AR/instituciones,Instituto Nacional de la Administración Pública (INAP),el INAP,latamgpt,paso 2,pendiente,0,No se abrió el sitio oficial.,claude-opus-5.5,2026-12-09,lote2
+S3-514,AR/instituciones,Instituto Nacional de la Propiedad Industrial (INPI),el INPI,latamgpt,paso 2,pendiente,0,Hay un INPI en México (pueblos indígenas); falta fuente para C3.,claude-opus-5.5,2026-12-09,lote2
+S3-515,AR/instituciones,Instituto Nacional de Tecnología Aeroespacial (INTAero),Instituto Nacional de Tecnología Aeroespacial (INTAero),latamgpt,paso 2,descartado (C2),0,No existe una entidad con ese nombre en el Estado argentino (LatamGPT).,claude-opus-5.5,2026-12-09,lote2
+S3-516,AR/instituciones,Instituto Nacional de Tecnología Agropecuaria (INTA),Instituto Nacional de Tecnología Agropecuaria (INTA),latamgpt,paso 2,duplicado,0,Es el INTA (id 524).,claude-opus-5.5,2026-12-09,lote2
+S3-517,AR/instituciones,Instituto Nacional de Tecnología de la Información y las Comunicaciones (INTIC),Instituto Nacional de Tecnología de la Información y las Comunicaciones (INTIC),latamgpt,paso 2,descartado (C2),0,No existe una entidad con ese nombre en el Estado argentino (LatamGPT).,claude-opus-5.5,2026-12-09,lote2
+S3-518,AR/instituciones,Instituto Nacional de Tecnología Minera (INTM),Instituto Nacional de Tecnología Minera (INTM),latamgpt,paso 2,descartado (C2),0,No existe una entidad con ese nombre en el Estado argentino (LatamGPT).,claude-opus-5.5,2026-12-09,lote2
+S3-519,AR/instituciones,Instituto Nacional de Tecnología Nuclear (INTN),Instituto Nacional de Tecnología Nuclear (INTN),latamgpt,paso 2,descartado (C2),0,No existe una entidad con ese nombre en el Estado argentino (LatamGPT).,claude-opus-5.5,2026-12-09,lote2
+S3-520,AR/instituciones,Instituto Nacional de Tecnología Pesquera (INTP),Instituto Nacional de Tecnología Pesquera (INTP),latamgpt,paso 2,descartado (C2),0,No existe una entidad con ese nombre en el Estado argentino (LatamGPT).,claude-opus-5.5,2026-12-09,lote2
+S3-521,AR/instituciones,Instituto Nacional de Tecnología Química (INTQ),Instituto Nacional de Tecnología Química (INTQ),latamgpt,paso 2,descartado (C2),0,No existe una entidad con ese nombre en el Estado argentino (LatamGPT).,claude-opus-5.5,2026-12-09,lote2
+S3-522,AR/instituciones,Instituto Nacional de Tecnología Textil (INTT),Instituto Nacional de Tecnología Textil (INTT),latamgpt,paso 2,descartado (C2),0,No existe una entidad con ese nombre en el Estado argentino (LatamGPT).,claude-opus-5.5,2026-12-09,lote2
+S3-523,AR/instituciones,Instituto Nacional de Vitivinicultura (INV),el INV,latamgpt,paso 2,pendiente,0,No se abrió el sitio oficial.,claude-opus-5.5,2026-12-09,lote2
+S3-524,AR/instituciones,INTA,el INTA,claude-opus-5.5,paso 2,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
+S3-525,AR/instituciones,la ACUMAR,la ACUMAR,official-list,paso 2,admitido,2,Sitio oficial y CORPES. La sigla esconde el nombre de una cuenca (Matanza Riachuelo); revisar C4 con el marco.,claude-opus-5.5,2026-12-09,lote2
+S3-526,AR/instituciones,la AFIP,la AFIP,official-list,paso 2,pendiente,0,"Reemplazada por ARCA en 2024; el nombre sigue en uso, pero no se abrió fuente.",claude-opus-5.5,2026-12-09,lote2
+S3-527,AR/instituciones,la ANAC,la ANAC,official-list,paso 2,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
+S3-528,AR/instituciones,la CNRT,la CNRT,official-list,paso 2,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
+S3-529,AR/instituciones,la CONEAU,la CONEAU,official-list,paso 2,pendiente,0,"coneau.gob.ar mostró una página de espera ('One moment, please...') y no cargó.",claude-opus-5.5,2026-12-09,lote2
+S3-530,AR/instituciones,la SIGEN,la SIGEN,official-list,paso 2,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
+S3-531,AR/instituciones,Migraciones,Migraciones,official-list,paso 2,"admitido, una fuente",2,Sitio oficial; CORPES no separa la institución de la palabra común. Nombre genérico.,claude-opus-5.5,2026-12-09,lote2
+S3-532,AR/instituciones,Prefectura,Prefectura,official-list,paso 2,"admitido, una fuente",2,"Sitio oficial; CORPES no separa la institución de la palabra común. DAMER marca 'prefectura' solo para Ec, Pe, Bo y Ch (C3 pasa).",claude-opus-5.5,2026-12-09,lote2
+S3-533,AR/instituciones,RENAPER,el Renaper,claude-opus-5.5,paso 2,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
+S3-534,AR/instituciones,UBA,la UBA,claude-opus-5.5,paso 2,admitido,2,Sitio oficial y CORPES. La sigla contiene 'Buenos Aires' (como IMSS en el núcleo).,claude-opus-5.5,2026-12-09,lote2
+S3-535,AR/instituciones,Universidad de Buenos Aires,Universidad de Buenos Aires,latamgpt,paso 2,duplicado,0,Es la UBA (id 534); el nombre largo además falla C4.,claude-opus-5.5,2026-12-09,lote2
+S3-536,AR/instituciones,Universidad Nacional de Cuyo,Universidad Nacional de Cuyo,latamgpt,paso 2,descartado (C4),0,"El nombre incluye un lugar (ciudad, departamento, estado o región).",claude-opus-5.5,2026-12-09,lote2
+S3-537,AR/instituciones,Universidad Nacional de Córdoba,Universidad Nacional de Córdoba,latamgpt,paso 2,descartado (C4),0,"El nombre incluye un lugar (ciudad, departamento, estado o región).",claude-opus-5.5,2026-12-09,lote2
+S3-538,AR/instituciones,Universidad Nacional de Entre Ríos,Universidad Nacional de Entre Ríos,latamgpt,paso 2,descartado (C4),0,"El nombre incluye un lugar (ciudad, departamento, estado o región).",claude-opus-5.5,2026-12-09,lote2
+S3-539,AR/instituciones,Universidad Nacional de Jujuy,Universidad Nacional de Jujuy,latamgpt,paso 2,descartado (C4),0,"El nombre incluye un lugar (ciudad, departamento, estado o región).",claude-opus-5.5,2026-12-09,lote2
+S3-540,AR/instituciones,Universidad Nacional de La Pampa,Universidad Nacional de La Pampa,latamgpt,paso 2,descartado (C4),0,"El nombre incluye un lugar (ciudad, departamento, estado o región).",claude-opus-5.5,2026-12-09,lote2
+S3-541,AR/instituciones,Universidad Nacional de La Plata,Universidad Nacional de La Plata,latamgpt,paso 2,descartado (C4),0,"El nombre incluye un lugar (ciudad, departamento, estado o región).",claude-opus-5.5,2026-12-09,lote2
+S3-542,AR/instituciones,Universidad Nacional de Misiones,Universidad Nacional de Misiones,latamgpt,paso 2,descartado (C4),0,"El nombre incluye un lugar (ciudad, departamento, estado o región).",claude-opus-5.5,2026-12-09,lote2
+S3-543,AR/instituciones,Universidad Nacional de Rosario,Universidad Nacional de Rosario,latamgpt,paso 2,descartado (C4),0,"El nombre incluye un lugar (ciudad, departamento, estado o región).",claude-opus-5.5,2026-12-09,lote2
+S3-544,AR/instituciones,Universidad Nacional de Salta,Universidad Nacional de Salta,latamgpt,paso 2,descartado (C4),0,"El nombre incluye un lugar (ciudad, departamento, estado o región).",claude-opus-5.5,2026-12-09,lote2
+S3-545,AR/instituciones,Universidad Nacional de San Juan,Universidad Nacional de San Juan,latamgpt,paso 2,descartado (C4),0,"El nombre incluye un lugar (ciudad, departamento, estado o región).",claude-opus-5.5,2026-12-09,lote2
+S3-546,AR/instituciones,Universidad Nacional de San Luis,Universidad Nacional de San Luis,latamgpt,paso 2,descartado (C4),0,"El nombre incluye un lugar (ciudad, departamento, estado o región).",claude-opus-5.5,2026-12-09,lote2
+S3-547,AR/instituciones,Universidad Nacional de Santiago del Estero,Universidad Nacional de Santiago del Estero,latamgpt,paso 2,descartado (C4),0,"El nombre incluye un lugar (ciudad, departamento, estado o región).",claude-opus-5.5,2026-12-09,lote2
+S3-548,AR/instituciones,Universidad Nacional de Tierra del Fuego,Universidad Nacional de Tierra del Fuego,latamgpt,paso 2,descartado (C4),0,"El nombre incluye un lugar (ciudad, departamento, estado o región).",claude-opus-5.5,2026-12-09,lote2
+S3-549,AR/instituciones,Universidad Nacional de Tucumán,Universidad Nacional de Tucumán,latamgpt,paso 2,descartado (C4),0,"El nombre incluye un lugar (ciudad, departamento, estado o región).",claude-opus-5.5,2026-12-09,lote2
+S3-550,AR/instituciones,Vialidad Nacional,Vialidad Nacional,official-list,paso 2,"admitido, una fuente",1,Sitio oficial; sin cifra de CORPES (forma de varias palabras o no medida).,claude-opus-5.5,2026-12-09,lote2
+S3-551,AR/instituciones,YPF,YPF,official-list,paso 2,"admitido, una fuente",2,Sitio oficial; CORPES no separa la institución de la palabra común.,claude-opus-5.5,2026-12-09,lote2
 S3-581,AR/juegos,barrilete,barrilete,written-list,paso 2,descartado (C3),0,"DAMER lo marca también para Colombia (Co:O,SO); DLE trae una acepción mexicana.",claude-opus-5.5,2026-12-09,lote1
 S3-582,AR/juegos,bolitas,las bolitas,claude-opus-5.5,paso 2,admitido,2,"DAMER (Pe, Bo, Ch, Ar, Ur) y DLE (Argentina).",claude-opus-5.5,2026-12-09,lote1
 S3-583,AR/juegos,capichuá,capichuá,dictionary,paso 2,"admitido, una fuente",1,DAMER (Ar:NE); salió de la muestra del DAMER y el DLE no lo tiene: una sola fuente escrita. Uso regional.,claude-opus-5.5,2026-12-09,lote1

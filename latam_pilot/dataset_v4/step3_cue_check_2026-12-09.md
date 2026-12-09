@@ -32,22 +32,22 @@ La comprobación la hizo Claude Opus 5.5 (no Sonnet 5.5, como dice el plan), con
 
 ## Cobertura
 
-"Sin revisar" son los candidatos de lotes que todavía no se hicieron.
+"Sin revisar" son los candidatos de lotes que todavía no se hicieron. Los duplicados (un candidato repetido o un par que ya está en el núcleo) van con los descartados.
 
-| País | Tipo | Núcleo | Admitidos | Admitidos con una fuente | Pendientes | Descartados | Sin revisar | Núcleo + admitidos | Con una fuente incluida |
+| País | Tipo | Núcleo | Admitidos | Admitidos con una fuente | Pendientes | Descartados o duplicados | Sin revisar | Núcleo + admitidos | Con una fuente incluida |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Colombia | platos | 4 | 0 | 0 | 0 | 0 | 56 | 4 | 4 |
-| Colombia | instituciones | 4 | 0 | 0 | 0 | 0 | 57 | 4 | 4 |
+| Colombia | instituciones | 4 | 19 | 8 | 7 | 23 | 0 | 23 | 31 |
 | Colombia | música | 4 | 0 | 0 | 0 | 0 | 32 | 4 | 4 |
 | Colombia | juegos | 3 | 3 | 5 | 7 | 12 | 0 | 6 | 11 |
 | Colombia | dialecto | 4 | 0 | 0 | 0 | 0 | 34 | 4 | 4 |
 | México | platos | 5 | 0 | 0 | 0 | 0 | 55 | 5 | 5 |
-| México | instituciones | 5 | 0 | 0 | 0 | 0 | 61 | 5 | 5 |
+| México | instituciones | 5 | 20 | 3 | 18 | 20 | 0 | 25 | 28 |
 | México | música | 3 | 0 | 0 | 0 | 0 | 35 | 3 | 3 |
 | México | juegos | 3 | 2 | 9 | 19 | 17 | 0 | 5 | 14 |
 | México | dialecto | 4 | 0 | 0 | 0 | 0 | 31 | 4 | 4 |
 | Argentina | platos | 4 | 0 | 0 | 0 | 0 | 40 | 4 | 4 |
-| Argentina | instituciones | 4 | 0 | 0 | 0 | 0 | 61 | 4 | 4 |
+| Argentina | instituciones | 4 | 17 | 6 | 13 | 25 | 0 | 21 | 27 |
 | Argentina | música | 4 | 0 | 0 | 0 | 0 | 35 | 4 | 4 |
 | Argentina | juegos | 4 | 8 | 9 | 4 | 13 | 0 | 12 | 21 |
 | Argentina | dialecto | 4 | 0 | 0 | 0 | 0 | 32 | 4 | 4 |
@@ -72,9 +72,19 @@ Notas por cue:
 - `charrería` y `la rueda de la fortuna` pasan, pero son más deporte o atracción que juego. El paso 6 decide si cuentan en la casilla.
 - Los juegos de marca del núcleo (MX04 el Turista, AR04 el Estanciero) siguen sin página del editor; tampoco la tienen Maratón, Toma Todo, Lotería Don Clemente, Concéntrese, Dígalo con Mímica ni Pictogramas. Se buscaron y solo aparecieron tiendas.
 
+## Lote 2: instituciones
+
+Se revisaron los 179 candidatos de instituciones. Las tres casillas pasan de 20 con dos fuentes: Colombia 23, México 25, Argentina 21 (núcleo incluido).
+
+- C2: sitio oficial y CORPES, como pide la tabla del plan. La cita del sitio es el título de la portada; el país y el ámbito nacional los fija el dominio (gov.co, gob.mx, gob.ar) o el propio título. Las cifras de CORPES son las del paso 2 (`corpes_log_step2_2026-12-09.csv`). Cuando la sigla es también una palabra común (ARCA, ANI, Prefectura, Migraciones, YPF), CORPES no separa la institución y el cue queda con una fuente.
+- C3: salen la Contraloría y la Procuraduría (el DAMER las marca para México y Argentina) y la Defensoría del Pueblo (Argentina). Las siglas que nombran instituciones distintas en dos países del estudio salen en los dos (INM Colombia y México, INAI México y Argentina). La Personería pasa: el DAMER solo la marca para Colombia; la locución "personería jurídica" (Mx, Ar) no cuenta para un cue de una palabra, y el informe lo deja anotado.
+- C4: salen las universidades cuyo nombre lleva un lugar (Universidad de Antioquia, del Valle, Nacional de Córdoba y otras) y los nombres largos con gentilicio (Instituto Colombiano de Bienestar Familiar, Petróleos Mexicanos), que además repiten una sigla ya admitida. Las siglas que esconden un país o una ciudad (UNAM, UBA, ACUMAR) pasan, como el IMSS del núcleo, con nota.
+- Entidades que no existen o cambiaron de nombre: varios "Institutos Nacionales de Tecnología" que propuso LatamGPT para Argentina no existen; INRENA es peruano; COTELCO es un gremio; Telecomm redirige hoy a Financiera para el Bienestar; el ENRE y el ENARGAS se fusionaron. Salen o quedan pendientes.
+- Pendientes: sitios que no cargaron (Superfinanciera, Supersociedades, CONEAU), que dieron 404 (Fonacot, Pemex, Imcine en gob.mx) o que no se abrieron. Ninguna casilla los necesita para llegar a 20.
+
 ## Pendiente
 
 1. Decisión del investigador sobre los juegos: si los "admitidos, una fuente" cuentan para la cuota y, si no, de dónde salen más candidatos (sobre todo para Colombia y México).
-2. Lotes 2 a 4: instituciones, el resto de Colombia y el resto de México y Argentina.
+2. Lotes 3 y 4: el resto de Colombia y el resto de México y Argentina.
 3. DEM: consulta manual para las palabras mexicanas de dialecto.
 4. Cotejar en el navegador la cita del PDF de La Pampa.

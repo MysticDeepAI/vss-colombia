@@ -9,7 +9,7 @@ V4 = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 from common import ESTADOS, ADM, ADM1, PEND, FECHA
 
-LOTES = [("lote1", "decisions_juegos")]  # se agregan lotes aquí
+LOTES = [("lote1", "decisions_juegos"), ("lote2", "decisions_instituciones")]  # se agregan lotes aquí
 # Pares del núcleo por casilla (paso 2, tabla "Núcleo").
 CORE = {"CO/platos": 4, "CO/instituciones": 4, "CO/música": 4, "CO/juegos": 3, "CO/dialecto": 4,
         "MX/platos": 5, "MX/instituciones": 5, "MX/música": 3, "MX/juegos": 3, "MX/dialecto": 4,
@@ -55,13 +55,13 @@ def main():
     c = defaultdict(Counter); total = Counter()
     for m in master: total[m["casilla"]] += 1
     for r in rows: c[r["casilla"]][r["estado"]] += 1
-    lines = ["| País | Tipo | Núcleo | Admitidos | Admitidos con una fuente | Pendientes | Descartados | Sin revisar | Núcleo + admitidos | Con una fuente incluida |",
+    lines = ["| País | Tipo | Núcleo | Admitidos | Admitidos con una fuente | Pendientes | Descartados o duplicados | Sin revisar | Núcleo + admitidos | Con una fuente incluida |",
              "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |"]
     below = []
     for cc, name in PAISES:
         for t in TIPOS:
             k = f"{cc}/{t}"; x = c[k]
-            desc = sum(v for e, v in x.items() if e.startswith("descartado"))
+            desc = sum(v for e, v in x.items() if e.startswith("descartado") or e == "duplicado")
             done = sum(x.values()); left = total[k] - done
             a, a1 = x[ADM], x[ADM1]
             s, s1 = CORE[k] + a, CORE[k] + a + a1
