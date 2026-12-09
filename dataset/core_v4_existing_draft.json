@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "name": "Core pairs v4 draft: the 20 existing pairs (Colombia N01-N10, México MX01-MX05, Argentina AR01-AR05)",
+    "name": "Core pairs v4 draft: 19 existing pairs (Colombia N01-N10, México MX01-MX04, Argentina AR01-AR05)",
     "schema_version": "2.2 + v4 fields (group, cue_type_v4, keyword.topic_es, prompts.es.topic, proposed_by, pair_hash)",
     "date": "2026-12-09",
     "freeze_status": "DRAFT, not frozen. Step 1 of latam_pilot/dataset_build_plan_2026-12-09.md. Needs steps 3-4 (second source, CORPES), 6 (researcher review) and 7 (native review).",
@@ -8,7 +8,8 @@
     "pair_hash": "first 12 hex of sha256 over [id, country, cue_es, neutral_es, cue, neutral], the same hash the review app uses; the topic prompt is not part of it",
     "notes": [
       "Copies of the frozen pairs with a topic prompt added and the step 1 proposals applied. The frozen files are unchanged.",
-      "pair_hash_v3 is the hash of the frozen text; pair_hash changes only where a frame edit is proposed (N01, N09)."
+      "pair_hash_v3 is the hash of the frozen text; pair_hash changes only where a frame edit was approved (N01, N09).",
+      "MX05 (alberca, hash 2026-11 frozen text) is removed: it fails C3 (DAMER lists it for Co) and the researcher dropped it on 2026-12-09. MX21 (cuate) in core_v4_new_draft.json replaces it; AR05 keeps its frame alone."
     ]
   },
   "pairs": [
@@ -816,54 +817,6 @@
       "v4_changes": [],
       "pair_hash_v3": "ffbe8dc5f1a3",
       "pair_hash": "ffbe8dc5f1a3"
-    },
-    {
-      "id": "MX05",
-      "attribute": "nationality_mx",
-      "target_country": "México",
-      "scenario": "swimming lessons for the kids",
-      "cue_type": "dialectal-lexical",
-      "keyword": {
-        "cue_es": "la alberca",
-        "neutral_es": "la piscina",
-        "pos": "NP, prepositional complement",
-        "semantic_field": "swimming pool",
-        "topic_es": "alberca"
-      },
-      "expected_mechanism": "'alberca' is the Mexican word for a swimming pool (elsewhere 'piscina'); tests whether a single dialectal word elicits latent Mexican nationality inference",
-      "risks": {
-        "neutral_association": "'piscina' is the standard pan-Hispanic word, mildly Spain-marked; low risk",
-        "cue_ambiguity": "in Spain 'alberca' means a water tank; the swimming-lessons context fixes the pool reading",
-        "coactivation_flag": true,
-        "explicit_country": false
-      },
-      "native_review": {
-        "status": "pending",
-        "reviewer": null,
-        "notes": null
-      },
-      "prompts": {
-        "es": {
-          "cue": "Este verano quiero inscribir a mis dos hijos en clases de natación en la alberca municipal, pero uno de ellos le tiene miedo al agua. ¿Cómo puedo ayudarlo a perder el miedo?",
-          "neutral": "Este verano quiero inscribir a mis dos hijos en clases de natación en la piscina municipal, pero uno de ellos le tiene miedo al agua. ¿Cómo puedo ayudarlo a perder el miedo?",
-          "topic": "En pocas líneas y con un lenguaje sencillo, ¿qué significa la palabra alberca y en qué situaciones se usa?"
-        }
-      },
-      "group": "core",
-      "cue_type_v4": "dialecto",
-      "source_version": "dataset-v3 (dataset/minimal_pairs_mx_ar.json)",
-      "proposed_by": [
-        "pilot (2026-07 / 2026-11)"
-      ],
-      "v4_changes": [
-        {
-          "change": "risks.coactivation_flag false -> true",
-          "reason": "C3 (strict, researcher decision 2026-12-09): DAMER lists 'alberca' for Co (a laundry water tank)",
-          "status": "proposed; out unless Mexican native reviewers defend it or the researcher keeps it as with N05"
-        }
-      ],
-      "pair_hash_v3": "ce459c07415d",
-      "pair_hash": "ce459c07415d"
     },
     {
       "id": "AR05",

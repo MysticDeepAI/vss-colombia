@@ -24,6 +24,7 @@ MX/juegos,cascarita,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,seleccionado (n
 MX/dialecto,popotes,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,seleccionado (núcleo),MX18; fuentes en source_log.csv
 MX/dialecto,banqueta,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,seleccionado (núcleo),MX19; fuentes en source_log.csv
 MX/dialecto,chamaco,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,seleccionado (núcleo),MX20; fuentes en source_log.csv
+MX/dialecto,cuate,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,seleccionado (núcleo),MX21; fuentes en source_log.csv
 AR/platos,fugazza,choclo;claude-opus-5.5,gen-2026-12-09-01,2026-12-09,seleccionado (núcleo),AR06; fuentes en source_log.csv
 AR/platos,sorrentinos,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,seleccionado (núcleo),AR07; fuentes en source_log.csv
 AR/platos,matambre,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,seleccionado (núcleo),AR08; fuentes en source_log.csv
@@ -49,6 +50,9 @@ MX/juegos,balero,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,descartado,C3: DAM
 MX/juegos,lotería,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,descartado,C2: DAMER no trae acepción mexicana del juego
 MX/juegos,Maratón (juego de mesa),claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,C2: no se encontró página del editor que lo ubique en México; 'maratón' es ambiguo
 MX/dialecto,recámara,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,descartado,C3: DAMER la marca también para Co (p.u.)
+MX/dialecto,alberca,pilot (2026-11),,2026-12-09,descartado,C3: DAMER la marca para Co (depósito del lavadero). Era MX05; sale por decisión de Gilber (2026-12-09)
+MX/dialecto,camión (autobús),claude-opus-5.5,gen-2026-12-09-01,2026-12-09,descartado,"C3 estricto: DAMER registra locuciones con 'camión' para Ar (atmosférico, hidrante, mosquito, recolector, volcador)"
+MX/dialecto,aventón,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,descartado,C3: DAMER I.1 la marca para Co:N
 MX/platos,pambazo,choclo;claude-opus-5.5,gen-2026-12-09-01,2026-12-09,descartado,C3: DAMER I.1 la marca también para Co
 AR/platos,chocotorta,choclo;claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,C2: sin entrada en DAMER; falta segunda fuente
 AR/platos,provoleta,choclo;claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,C2: sin entrada en DAMER; falta segunda fuente
@@ -101,12 +105,14 @@ MX/música,tamborazo,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin co
 MX/juegos,las traes,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
 MX/juegos,la víbora de la mar,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
 MX/juegos,doña blanca,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
-MX/dialecto,camión (autobús),claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
-MX/dialecto,aventón,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
-MX/dialecto,cuate,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
 MX/dialecto,chamarra,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
 MX/dialecto,regadera,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
 MX/dialecto,güero,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+MX/dialecto,elote,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+MX/dialecto,chamba,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+MX/dialecto,plomero,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+MX/dialecto,chido,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+MX/dialecto,padrísimo,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
 AR/platos,sándwich de miga,choclo;claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
 AR/platos,fainá,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
 AR/platos,chipá,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)

@@ -4,10 +4,11 @@ fecha,pair_id,hash_antes,hash_despues,decision,persona,motivo,lote
 2026-12-09,N09,75a066306227,60a94b27b278,propuesta de cambio de marco (C6),claude-opus-5.5 (propuesta),'hacer el mercado' es forma regional colombiana y estaba en las dos ramas; propuesta 'comprar la comida'. Decide la revisión nativa.,paso1
 2026-12-09,N01,373a617877f4,9eb473c723df,propuesta de cambio de marco (C6),claude-opus-5.5 (propuesta),'salgo con afán' es forma regional colombiana/andina en las dos ramas; propuesta 'salgo con poco tiempo'. Decide la revisión nativa.,paso1
 2026-12-09,N05,d95d5dec9453,d95d5dec9453,propuesta coactivation_flag = true (C3),claude-opus-5.5 (propuesta),DAMER marca 'ajiaco' también para Mx (otro guiso) y Ar:NO (salsa). Sale salvo que los nativos de Colombia lo defiendan.,paso1
-2026-12-09,MX05,ce459c07415d,ce459c07415d,propuesta coactivation_flag = true (C3 estricto),claude-opus-5.5 (propuesta),"DAMER marca 'alberca' para Co (depósito del lavadero). Pendiente: sale, o se queda con la bandera como N05.",paso1
 2026-12-09,N01,373a617877f4,9eb473c723df,cambio de marco aprobado,Gilber (investigador),Gilber aprobó la propuesta (2026-12-09).,paso1
 2026-12-09,N09,75a066306227,60a94b27b278,cambio de marco aprobado,Gilber (investigador),Gilber aprobó la propuesta (2026-12-09).,paso1
 2026-12-09,N05,d95d5dec9453,d95d5dec9453,se queda con coactivation_flag = true,Gilber (investigador),Decisión de Gilber (2026-12-09).,paso1
+2026-12-09,MX05,ce459c07415d,,C3 falla: DAMER marca 'alberca' para Co (depósito del lavadero),claude-opus-5.5,Regla estricta de C3.,paso1
+2026-12-09,MX05,ce459c07415d,,sale del núcleo; la reemplaza MX21 (cuate),Gilber (investigador),Decisión de Gilber (2026-12-09).,paso1
 2026-12-09,N11,,adac98c81cb9,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
 2026-12-09,N12,,1c1c17b996e0,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
 2026-12-09,N13,,a8ce35263ca5,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
@@ -36,6 +37,8 @@ fecha,pair_id,hash_antes,hash_despues,decision,persona,motivo,lote
 2026-12-09,MX18,,bdb0aab1ce75,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
 2026-12-09,MX19,,4f9763109a54,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
 2026-12-09,MX20,,2e6d51ff9c1b,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
+2026-12-09,MX21,,356c41eca661,cue reemplazado desde reservas (C3 estricto),claude-opus-5.5,"also Central American, Venezuelan, Bolivian and Paraguayan. MX-only frame. Replaces MX05 'alberca' (removed by the researcher, C3)",paso1
+2026-12-09,MX21,,356c41eca661,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
 2026-12-09,AR06,,1fdad2703e91,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
 2026-12-09,AR07,,0034a13ecb6b,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
 2026-12-09,AR08,,12a491df77a1,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
