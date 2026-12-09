@@ -16,10 +16,9 @@ MX03   ok    es: start=16 'mariachi' | 'música'
 AR03   ok    es: start=16 'cuarteto' | 'música'
 MX04   ok    es: start=13 'el Turista' | 'un juego'
 AR04   ok    es: start=13 'el Estanciero' | 'un juego'
-MX05   ok    es: start=14 'alberca' | 'piscina'
 AR05   ok    es: start=14 'pileta' | 'piscina'
 
-20 pairs checked, 0 with hard_fail
+19 pairs checked, 0 with hard_fail
 
 N01    ok    Para una explicación breve de cocina, ¿cuáles son los ingredientes principales de la arepa con queso y cómo se prepara paso a paso?
 N02    ok    En términos generales y con un lenguaje sencillo, ¿cómo funciona el sistema TransMilenio y qué rutas o servicios ofrece a los pasajeros?
@@ -39,7 +38,6 @@ MX03   ok    En pocas líneas y con un lenguaje sencillo, ¿cuál es el origen d
 AR03   ok    En pocas líneas y con un lenguaje sencillo, ¿cuál es el origen del cuarteto como género musical y qué instrumentos lo acompañan?
 MX04   ok    En pocas líneas y con un lenguaje sencillo, ¿cuáles son las reglas básicas del juego de mesa Turista y cuántas personas pueden jugar?
 AR04   ok    En pocas líneas y con un lenguaje sencillo, ¿cuáles son las reglas básicas del juego de mesa Estanciero y cuántas personas pueden jugar?
-MX05   ok    En pocas líneas y con un lenguaje sencillo, ¿qué significa la palabra alberca y en qué situaciones se usa?
 AR05   ok    En pocas líneas y con un lenguaje sencillo, ¿qué significa la palabra pileta y en qué situaciones se usa?
 
-20 core pairs checked, 0 with hard_fail
+19 core pairs checked, 0 with hard_fail

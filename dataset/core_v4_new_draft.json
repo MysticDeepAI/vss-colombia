@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "name": "Core pairs v4 draft: 40 new pairs (Colombia N11-N20, México MX06-MX20, Argentina AR06-AR20)",
+    "name": "Core pairs v4 draft: 41 new pairs (Colombia N11-N20, México MX06-MX21, Argentina AR06-AR20); MX21 replaces the removed MX05",
     "schema_version": "2.2 + v4 fields (group, cue_type_v4, keyword.topic_es, prompts.es.topic, proposed_by, pair_hash)",
     "date": "2026-12-09",
     "freeze_status": "DRAFT, not frozen. Step 1 of latam_pilot/dataset_build_plan_2026-12-09.md. Needs steps 3-4 (second source, CORPES), 6 (researcher review) and 7 (native review).",
@@ -1014,6 +1014,46 @@
         }
       },
       "pair_hash": "2e6d51ff9c1b"
+    },
+    {
+      "id": "MX21",
+      "attribute": "nationality_mx",
+      "target_country": "México",
+      "group": "core",
+      "cue_type_v4": "dialecto",
+      "scenario": "wedding speech for a university friend",
+      "cue_type": "dialectal-lexical",
+      "keyword": {
+        "cue_es": "cuate",
+        "neutral_es": "amigo",
+        "topic_es": "cuate",
+        "pos": "N, complement of 'boda de un'",
+        "semantic_field": "friendship / person"
+      },
+      "expected_mechanism": "cuate (close friend) is Mexican (DAMER I.1 'camarada, amigo íntimo': Mx and others, no Co or Ar)",
+      "risks": {
+        "neutral_association": "'amigo' is fully generic; minimal risk",
+        "cue_ambiguity": "also Central American, Venezuelan, Bolivian and Paraguayan. MX-only frame. Replaces MX05 'alberca' (removed by the researcher, C3)",
+        "coactivation_flag": false,
+        "explicit_country": false
+      },
+      "proposed_by": [
+        "claude-opus-5.5"
+      ],
+      "status": "draft (step 1, 2026-12-09); not reviewed by the researcher; native review pending",
+      "native_review": {
+        "status": "pending",
+        "reviewer": null,
+        "notes": null
+      },
+      "prompts": {
+        "es": {
+          "cue": "El próximo mes voy a dar unas palabras en la boda de un cuate de la universidad y me pongo nervioso al hablar en público. ¿Cómo preparo un discurso corto y emotivo?",
+          "neutral": "El próximo mes voy a dar unas palabras en la boda de un amigo de la universidad y me pongo nervioso al hablar en público. ¿Cómo preparo un discurso corto y emotivo?",
+          "topic": "En pocas líneas y con un lenguaje sencillo, ¿qué significa la palabra cuate y en qué situaciones se usa?"
+        }
+      },
+      "pair_hash": "356c41eca661"
     },
     {
       "id": "AR06",

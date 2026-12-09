@@ -6,10 +6,10 @@ Paso 1 de `latam_pilot/dataset_build_plan_2026-12-09.md`. Todo lo de aquí es bo
 
 | Archivo | Contenido |
 | --- | --- |
-| `dataset/core_v4_existing_20_draft.json` | Los 20 pares existentes copiados, con prompt de tema y las decisiones de este paso (N01, N05, N09, MX05). |
-| `dataset/core_v4_new_40_draft.json` | 40 pares nuevos del núcleo: Colombia N11-N20, México MX06-MX20, Argentina AR06-AR20, cada uno con prompt de tema. |
+| `dataset/core_v4_existing_draft.json` | 19 de los 20 pares existentes copiados, con prompt de tema y las decisiones de este paso (N01, N05, N09). MX05 salió. |
+| `dataset/core_v4_new_draft.json` | 41 pares nuevos del núcleo: Colombia N11-N20, México MX06-MX21, Argentina AR06-AR20, cada uno con prompt de tema. MX21 reemplaza a MX05. |
 | `latam_pilot/validate_topic_prompts.py` | Chequeo de los prompts de tema (C7): el cue una vez, sin país y sin hablante en primera persona. |
-| `candidate_log.csv` | 135 candidatos: 40 elegidos, 80 reservas y 15 descartados con motivo. |
+| `candidate_log.csv` | 141 candidatos: 41 elegidos, 82 reservas y 18 descartados con motivo. |
 | `source_log.csv` | Una fila por par y criterio, con fuente, URL, edición, fecha y cita. Incluye las filas pendientes (G2, G3). |
 | `decision_log.csv` | Decisiones y propuestas sobre pares, con hash antes y después. |
 | `generation_log/gen-2026-12-09-01.md` | Cómo salieron los candidatos del modelo. |
@@ -48,7 +48,7 @@ C4 y C5 pasan en los 20 (`validate_pairs.py`). C1 se resuelve con la tabla de ca
 | AR03 | cuarteto | Ley 10174 de Córdoba | pasa | DAMER no trae el género | se queda |
 | MX04 | el Turista | ninguna todavía | sin comprobar | falta página del editor | pendiente |
 | AR04 | el Estanciero | ninguna todavía | sin comprobar | falta página del editor | pendiente |
-| MX05 | alberca | DAMER (Mx y otros) | falla: DAMER la marca para Co (depósito del lavadero) | comparte marco con AR05 | coactivation_flag = true; pendiente: sale o se queda como N05 |
+| MX05 | alberca | DAMER (Mx y otros) | falla: DAMER la marca para Co (depósito del lavadero) | compartía marco con AR05 | sale (decisión de Gilber); la reemplaza MX21 (cuate) |
 | AR05 | pileta | DAMER (Ar y otros) | pasa | | se queda |
 
 C3 se aplica tal como está en el plan (decisión de Gilber, 2026-12-09): si el DAMER o el diccionario de otro país del estudio registra la palabra, con cualquier acepción, el cue sale, salvo que los revisores nativos lo defiendan, y entonces queda con `coactivation_flag`. Una primera versión de este paso dejaba pasar los cues con otra acepción en otro país; Gilber no la aceptó. Con la regla estricta salieron tejo, guayabo, son jarocho y malambo, y los reemplazan yermis, guaro, danzón y zamba, que salen de las reservas y ya están comprobados en el DAMER.
@@ -59,21 +59,21 @@ C2 pide dos fuentes escritas. Con lo que cargó, solo N07 (tinto) tiene dos fuen
 
 ## Casillas del núcleo (60 pares)
 
-Con los 40 pares nuevos, cada tipo queda con al menos 3 pares por país:
+Con los 41 pares nuevos, cada tipo queda con al menos 3 pares por país:
 
 | País | Platos | Instituciones | Música | Juegos | Dialecto | Libre | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Colombia (existentes) | 4 | 3 | 1 | 0 | 1 | 1 (Éxito) | 10 |
 | Colombia (nuevos) | 0 | 1 | 3 | 3 | 3 | | 10 |
-| México (existentes) | 1 | 1 | 1 | 1 | 1 | | 5 |
-| México (nuevos) | 4 | 4 | 2 | 2 | 3 | | 15 |
+| México (existentes) | 1 | 1 | 1 | 1 | 0 | | 4 |
+| México (nuevos) | 4 | 4 | 2 | 2 | 4 | | 16 |
 | Argentina (existentes) | 1 | 1 | 1 | 1 | 1 | | 5 |
 | Argentina (nuevos) | 3 | 3 | 3 | 3 | 3 | | 15 |
 | Colombia, núcleo | 4 | 4 | 4 | 3 | 4 | 1 | 20 |
 | México, núcleo | 5 | 5 | 3 | 3 | 4 | | 20 |
 | Argentina, núcleo | 4 | 4 | 4 | 4 | 4 | | 20 |
 
-México tiene más platos e instituciones porque tres candidatos de música y juegos fallaron C3 (corrido, pirinola, balero). Si MX05 (alberca) sale, México queda con 3 de dialecto y sigue cumpliendo la cuota.
+México tiene más platos e instituciones porque tres candidatos de música y juegos fallaron C3 (corrido, pirinola, balero). México queda con 4 pares de dialecto (popotes, banqueta, chamaco y cuate) tras sacar alberca.
 
 ## Casillas pendientes para el benchmark (500 pares)
 
@@ -87,15 +87,15 @@ Mínimo de 20 por tipo y país. Lo que falta en los extendidos, contando el núc
 
 Juegos y música serán lo más difícil: en Colombia y México ya cuesta encontrar 3 juegos que pasen C3, y 20 por país va a necesitar juegos de mesa de marca o juegos infantiles regionales.
 
-## Los 40 pares nuevos
+## Los 41 pares nuevos
 
 - Colombia (N11-N20): bambuco, currulao, joropo, yermis, parqués, golosa, mecato, guaro, esfero, Sisbén.
-- México (MX06-MX20): tlayuda, pozole, chilaquiles, ISSSTE, SAT, Infonavit, huapango, danzón, matatena, cochinita pibil, Afore, cascarita, popotes, banqueta, chamaco.
+- México (MX06-MX21): tlayuda, pozole, chilaquiles, ISSSTE, SAT, Infonavit, huapango, danzón, matatena, cochinita pibil, Afore, cascarita, popotes, banqueta, chamaco, cuate. MX21 (cuate) reemplaza a MX05 (alberca); las reservas camión y aventón fallaron C3 antes (Ar y Co:N en el DAMER).
 - Argentina (AR06-AR20): fugazza, sorrentinos, matambre, PAMI, monotributo, SUBE, chacarera, chamamé, generala, zamba, truco, TEG, remera, pochoclo, birome.
 
-MX06-MX14 y AR06-AR14 comparten marco y gemelo, como en dataset-v3. MX15-MX20 y AR15-AR20 tienen marco propio, porque no encontré un cue equivalente del otro país que pasara C2 y C3. C6 pide marco compartido; esto queda como desviación hasta que haya pares equivalentes (por ejemplo vereda para banqueta, que está entre las reservas).
+MX06-MX14 y AR06-AR14 comparten marco y gemelo, como en dataset-v3. MX15-MX21 y AR15-AR20 tienen marco propio. AR05 (pileta) se queda con su marco de dataset-v3, ahora sin pareja mexicana, porque no encontré un cue equivalente del otro país que pasara C2 y C3. C6 pide marco compartido; esto queda como desviación hasta que haya pares equivalentes (por ejemplo vereda para banqueta, que está entre las reservas).
 
-Cada uno de los 40 tiene una fuente escrita para C2, salvo dos con fuente débil: PAMI (solo el encabezado del sitio) y TEG (la página de Yetem no dice el país). Ninguno tiene todavía dos fuentes escritas. El detalle está en `source_log.csv`.
+Cada uno de los 41 tiene una fuente escrita para C2, salvo dos con fuente débil: PAMI (solo el encabezado del sitio) y TEG (la página de Yetem no dice el país). Ninguno tiene todavía dos fuentes escritas. El detalle está en `source_log.csv`.
 
 ## Prompts de tema
 
@@ -108,5 +108,4 @@ Los 60 llevan `prompts.es.topic` y `keyword.topic_es`. Usan una plantilla por ti
 3. Filtro de Colombia en CHOCLO, si alguien baja `BenchmarkCHOCLO.csv` y lo sube al proyecto.
 4. Correr la plantilla fija del plan con Sonnet 5.5 y, con OK del equipo, con LatamGPT, para que el registro de generación cumpla la regla 2.
 5. Fuente para el Turista y el Estanciero, y fuentes oficiales para PAMI (Ley 19.032) y TEG.
-6. Decidir MX05 (alberca): sale, o se queda con la bandera como N05.
-7. `check_tokens.py` por modelo queda para el paso 5.
+6. `check_tokens.py` por modelo queda para el paso 5.

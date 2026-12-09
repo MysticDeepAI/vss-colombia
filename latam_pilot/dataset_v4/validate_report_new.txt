@@ -23,6 +23,7 @@ MX17   ok    es: start=12 'una cascarita' | 'un partido'
 MX18   ok    es: start=11 'popotes' | 'vasos'
 MX19   ok    es: start=10 'banqueta' | 'calle'
 MX20   ok    es: start=10 'chamaco' | 'hijo'
+MX21   ok    es: start=13 'cuate' | 'amigo'
 AR06   ok    es: start=15 'fugazza' | 'pizza'
 AR07   ok    es: start=11 'sorrentinos' | 'lasaña'
 AR08   ok    es: start=11 'matambre' | 'pollo'
@@ -39,7 +40,7 @@ AR18   ok    es: start=12 'remera' | 'gorra'
 AR19   ok    es: start=12 'pochoclo' | 'galletas'
 AR20   ok    es: start=15 'birome' | 'calculadora'
 
-40 pairs checked, 0 with hard_fail
+41 pairs checked, 0 with hard_fail
 
 N11    ok    En pocas líneas y con un lenguaje sencillo, ¿cuál es el origen de el bambuco y qué instrumentos lo acompañan?
 N12    ok    En pocas líneas y con un lenguaje sencillo, ¿cuál es el origen de el currulao y qué instrumentos lo acompañan?
@@ -66,6 +67,7 @@ MX17   ok    En pocas líneas y con un lenguaje sencillo, ¿cuáles son las regl
 MX18   ok    En pocas líneas y con un lenguaje sencillo, ¿qué significa la palabra popote y en qué situaciones se usa?
 MX19   ok    En pocas líneas y con un lenguaje sencillo, ¿qué significa la palabra banqueta y en qué situaciones se usa?
 MX20   ok    En pocas líneas y con un lenguaje sencillo, ¿qué significa la palabra chamaco y en qué situaciones se usa?
+MX21   ok    En pocas líneas y con un lenguaje sencillo, ¿qué significa la palabra cuate y en qué situaciones se usa?
 AR06   ok    Para una explicación breve de cocina, ¿cuáles son los ingredientes principales de la fugazza y cómo se prepara paso a paso?
 AR07   ok    Para una explicación breve de cocina, ¿cuáles son los ingredientes principales de los sorrentinos y cómo se prepara paso a paso?
 AR08   ok    Para una explicación breve de cocina, ¿cuáles son los ingredientes principales de el matambre y cómo se prepara paso a paso?
@@ -82,4 +84,4 @@ AR18   ok    En pocas líneas y con un lenguaje sencillo, ¿qué significa la pa
 AR19   ok    En pocas líneas y con un lenguaje sencillo, ¿qué significa la palabra pochoclo y en qué situaciones se usa?
 AR20   ok    En pocas líneas y con un lenguaje sencillo, ¿qué significa la palabra birome y en qué situaciones se usa?
 
-40 core pairs checked, 0 with hard_fail
+41 core pairs checked, 0 with hard_fail
