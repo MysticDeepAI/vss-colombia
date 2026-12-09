@@ -1,0 +1,109 @@
+cand_id,casilla,candidato,forma_cue,proposed_by,origen,estado,fuentes_c2,motivo,verificado_por,fecha,lote
+S3-001,CO/juegos,bolirana,bolirana,claude-opus-5.5,reserva paso 1,pendiente,0,Sin entrada en DAMER ni DLE; solo lo propuso el modelo. Falta fuente escrita.,claude-opus-5.5,2026-12-09,lote1
+S3-003,MX/juegos,Maratón (juego de mesa),Maratón,claude-opus-5.5,reserva paso 1,pendiente,0,"Juego de mesa de marca (Novelty); no se encontró la página del editor, solo tiendas.",claude-opus-5.5,2026-12-09,lote1
+S3-012,CO/juegos,bolo criollo,bolo criollo,claude-opus-5.5,reserva paso 1,pendiente,0,Sin locución en DAMER; solo lo propuso el modelo. Falta fuente escrita.,claude-opus-5.5,2026-12-09,lote1
+S3-013,CO/juegos,la lleva,la lleva,claude-opus-5.5,reserva paso 1,"admitido, una fuente",1,DAMER lo marca para Colombia (Co:C) y Panamá. DLE sin marca de país. Lo propuso el modelo: una sola fuente escrita.,claude-opus-5.5,2026-12-09,lote1
+S3-014,CO/juegos,tingo tingo tango,tingo tingo tango,claude-opus-5.5,reserva paso 1,pendiente,0,Sin entrada en DAMER ni DLE; solo lo propuso el modelo.,claude-opus-5.5,2026-12-09,lote1
+S3-015,CO/juegos,cucunubá,cucunubá,claude-opus-5.5,reserva paso 1,pendiente,0,Sin entrada en DAMER ni DLE; falta fuente escrita (juego o marca).,claude-opus-5.5,2026-12-09,lote1
+S3-016,CO/juegos,chucha,chucha,claude-opus-5.5,reserva paso 1,descartado (C3),0,DAMER y DLE registran 'chucha' para Argentina (otra acepción).,claude-opus-5.5,2026-12-09,lote1
+S3-044,MX/juegos,las traes,las traes,claude-opus-5.5,reserva paso 1,pendiente,0,Sin locución en DAMER; solo lo propuso el modelo.,claude-opus-5.5,2026-12-09,lote1
+S3-045,MX/juegos,la víbora de la mar,la víbora de la mar,claude-opus-5.5;written-list;claude-opus-5.5,reserva paso 1,"admitido, una fuente",1,Secretaría de Cultura de México lo nombra. Sin locución en DAMER: una sola fuente escrita.,claude-opus-5.5,2026-12-09,lote1
+S3-046,MX/juegos,doña blanca,doña blanca,claude-opus-5.5,reserva paso 1,pendiente,0,Sin locución en DAMER; solo lo propuso el modelo.,claude-opus-5.5,2026-12-09,lote1
+S3-071,AR/juegos,chinchón,chinchón,claude-opus-5.5,reserva paso 1,descartado (C2),0,Juego de naipes sin marca de Argentina en el DLE; uso general.,claude-opus-5.5,2026-12-09,lote1
+S3-072,AR/juegos,escoba de quince,escoba de quince,claude-opus-5.5,reserva paso 1,pendiente,0,Sin locución en DAMER; solo lo propuso el modelo.,claude-opus-5.5,2026-12-09,lote1
+S3-073,AR/juegos,payana,payana,claude-opus-5.5;written-list;claude-opus-5.5,reserva paso 1,admitido,2,"DAMER (Ar:N, Ur) y DLE (Argentina y Uruguay); también en la lista de La Pampa.",claude-opus-5.5,2026-12-09,lote1
+S3-074,AR/juegos,la mancha,la mancha,claude-opus-5.5;written-list;claude-opus-5.5,reserva paso 1,admitido,2,"DAMER (Bo, Ar, Ur) y DLE (Argentina).",claude-opus-5.5,2026-12-09,lote1
+S3-075,AR/juegos,metegol,metegol,claude-opus-5.5,reserva paso 1,"admitido, una fuente",1,"DAMER (Py, Ar). DLE no lo tiene. Lo propuso el modelo: una sola fuente escrita.",claude-opus-5.5,2026-12-09,lote1
+S3-076,AR/juegos,burako,burako,claude-opus-5.5;claude-opus-5.5;latamgpt,reserva paso 1,pendiente,0,"DAMER trae 'burraco' sin Argentina; el DLE no lo tiene. Ruibal lo vende ('Rummy & Burako Classic'), pero no es un juego de marca propio. Falta fuente.",claude-opus-5.5,2026-12-09,lote1
+S3-219,CO/juegos,canicas,canicas,claude-opus-5.5,paso 2,descartado (C2),0,DAMER y DLE no la marcan para Colombia; es uso general y también se propuso para México.,claude-opus-5.5,2026-12-09,lote1
+S3-220,CO/juegos,Chaza,chaza,latamgpt,paso 2,"admitido, una fuente",1,DAMER la marca para Colombia (Co:SO). DLE sin la acepción. La propuso LatamGPT: una sola fuente escrita.,claude-opus-5.5,2026-12-09,lote1
+S3-221,CO/juegos,cinco huecos,cinco huecos,claude-opus-5.5,paso 2,pendiente,0,Sin locución en DAMER; solo lo propuso el modelo.,claude-opus-5.5,2026-12-09,lote1
+S3-222,CO/juegos,coca,coca,written-list;claude-opus-5.5,paso 2,descartado (C3),0,DAMER registra 'coca' para México (refresco).,claude-opus-5.5,2026-12-09,lote1
+S3-223,CO/juegos,Concéntrese,Concéntrese,claude-opus-5.5,paso 2,pendiente,0,Juego de mesa de marca: no se encontró la página del editor.,claude-opus-5.5,2026-12-09,lote1
+S3-224,CO/juegos,congelados,congelados,written-list,paso 2,"admitido, una fuente",1,Lista de Radio Nacional. DAMER y DLE no tienen la acepción de juego: una sola fuente escrita.,claude-opus-5.5,2026-12-09,lote1
+S3-225,CO/juegos,escondidas,escondidas,written-list,paso 2,descartado (C3),0,DAMER marca la acepción de juego para México y Argentina.,claude-opus-5.5,2026-12-09,lote1
+S3-226,CO/juegos,Lotería,lotería,latamgpt;claude-opus-5.5,paso 2,descartado (C2),0,"Uso general; ni DAMER ni DLE la marcan para Colombia, y se propuso también para México.",claude-opus-5.5,2026-12-09,lote1
+S3-227,CO/juegos,minitejo,minitejo,claude-opus-5.5,paso 2,pendiente,0,Sin entrada en DAMER ni DLE; solo lo propuso el modelo.,claude-opus-5.5,2026-12-09,lote1
+S3-228,CO/juegos,pique,pique,dictionary,paso 2,descartado (C3),0,DAMER registra 'pique' para México y Argentina (otras acepciones).,claude-opus-5.5,2026-12-09,lote1
+S3-229,CO/juegos,ponchados,ponchados,written-list,paso 2,descartado (C3),0,DAMER registra 'ponchado' para México.,claude-opus-5.5,2026-12-09,lote1
+S3-230,CO/juegos,Rana,rana,latamgpt;claude-opus-5.5,paso 2,descartado (C3),0,DAMER registra 'rana' para Argentina; la acepción colombiana es otra (castigo militar).,claude-opus-5.5,2026-12-09,lote1
+S3-231,CO/juegos,Rayuela,rayuela,latamgpt,paso 2,descartado (C2),0,Uso general sin marca en DAMER ni DLE; también se propuso para Argentina.,claude-opus-5.5,2026-12-09,lote1
+S3-232,CO/juegos,rejo quemado,rejo quemado,written-list,paso 2,"admitido, una fuente",1,Lista de Radio Nacional. Sin locución en DAMER: una sola fuente escrita.,claude-opus-5.5,2026-12-09,lote1
+S3-233,CO/juegos,saltar lazo,saltar lazo / jugar al lazo,dictionary;written-list,paso 2,admitido,2,Lista de Radio Nacional y DAMER (locución marcada solo para Colombia). La forma exacta del cue se fija con el marco.,claude-opus-5.5,2026-12-09,lote1
+S3-234,CO/juegos,stop,stop,written-list,paso 2,descartado (C3),0,DAMER registra 'stop' para Argentina.,claude-opus-5.5,2026-12-09,lote1
+S3-235,CO/juegos,Tejo de mesa,tejo de mesa,claude-opus-5.5,paso 2,descartado (C3),0,'Tejo' salió en el paso 1 por C3 (también juego argentino); la versión de mesa hereda el problema y no tiene editor.,claude-opus-5.5,2026-12-09,lote1
+S3-236,CO/juegos,triqui,triqui,written-list,paso 2,admitido,2,"Lista de Radio Nacional y DAMER (Co, Ec). DLE no tiene 'triqui'.",claude-opus-5.5,2026-12-09,lote1
+S3-237,CO/juegos,trompo,trompo,claude-opus-5.5,paso 2,descartado (C2),0,Uso general sin marca de país para el juguete; DLE registra locuciones con 'trompo' para México.,claude-opus-5.5,2026-12-09,lote1
+S3-238,CO/juegos,yas,yax (yas),written-list,paso 2,admitido,2,"Lista de Radio Nacional ('Yas', 'yaz') y DAMER con la grafía 'yax', marcado solo para Colombia. La grafía del cue se fija con el marco.",claude-opus-5.5,2026-12-09,lote1
+S3-398,MX/juegos,ariweta,ariweta,written-list,paso 2,pendiente,0,"No aparece en DAMER ni DLE, y no se encontró en la página de la Secretaría de Cultura al releerla.",claude-opus-5.5,2026-12-09,lote1
+S3-399,MX/juegos,arranca cebollitas,arranca cebollitas,written-list,paso 2,pendiente,0,Viene de Wikipedia; sin entrada en DAMER. Falta fuente escrita.,claude-opus-5.5,2026-12-09,lote1
+S3-400,MX/juegos,avioncito,avioncito,claude-opus-5.5,paso 2,pendiente,0,Sin entrada en DAMER ni DLE; solo lo propuso el modelo.,claude-opus-5.5,2026-12-09,lote1
+S3-401,MX/juegos,avión,avión,written-list,paso 2,descartado (C3),0,DAMER registra 'avión' para Colombia (otra acepción).,claude-opus-5.5,2026-12-09,lote1
+S3-402,MX/juegos,Basta,basta,claude-opus-5.5,paso 2,"admitido, una fuente",1,DAMER lo marca para México y Guatemala. DLE sin la acepción. Lo propuso el modelo: una sola fuente escrita.,claude-opus-5.5,2026-12-09,lote1
+S3-403,MX/juegos,bolillo,bolillo,written-list,paso 2,descartado (C3),0,DAMER y DLE registran 'bolillo' para Colombia (porra de la policía).,claude-opus-5.5,2026-12-09,lote1
+S3-404,MX/juegos,bote pateado,bote pateado,written-list;claude-opus-5.5,paso 2,pendiente,0,Viene de Wikipedia y del modelo; sin locución en DAMER. Falta fuente escrita.,claude-opus-5.5,2026-12-09,lote1
+S3-405,MX/juegos,burro castigado,burro castigado,claude-opus-5.5,paso 2,pendiente,0,Sin locución en DAMER; solo lo propuso el modelo.,claude-opus-5.5,2026-12-09,lote1
+S3-406,MX/juegos,canicas,canicas,written-list;latamgpt;claude-opus-5.5,paso 2,descartado (C2),0,"Uso general; DAMER y DLE no la marcan para México, y se propuso también para Colombia.",claude-opus-5.5,2026-12-09,lote1
+S3-407,MX/juegos,carretololo,carretololo,written-list,paso 2,pendiente,0,Viene de Wikipedia; sin entrada en DAMER ni DLE.,claude-opus-5.5,2026-12-09,lote1
+S3-408,MX/juegos,charrería,charrería,written-list,paso 2,"admitido, una fuente",1,"DAMER la marca solo para México. DLE sin marca. La otra fuente es Wikipedia, que no cuenta: una sola fuente escrita. Es más deporte o tradición que juego.",claude-opus-5.5,2026-12-09,lote1
+S3-409,MX/juegos,chingolingo,chingolingo,dictionary,paso 2,"admitido, una fuente",1,DAMER lo marca para México y Centroamérica; salió de la muestra del propio DAMER: una sola fuente escrita.,claude-opus-5.5,2026-12-09,lote1
+S3-410,MX/juegos,El Juego de la Mano Caliente,juego de la mano caliente,latamgpt,paso 2,pendiente,0,Propuesto por LatamGPT con nombre genérico; sin locución en DAMER ni fuente escrita.,claude-opus-5.5,2026-12-09,lote1
+S3-411,MX/juegos,El Juego de la Rana,juego de la rana,latamgpt,paso 2,pendiente,0,Propuesto por LatamGPT con nombre genérico; sin locución en DAMER ni fuente escrita.,claude-opus-5.5,2026-12-09,lote1
+S3-412,MX/juegos,El Juego de la Rueda de la Fortuna,la rueda de la fortuna,latamgpt,paso 2,"admitido, una fuente",1,"LatamGPT la propuso como juego; DAMER marca la locución para México y Nicaragua (noria de feria). Una sola fuente escrita, y es una atracción más que un juego.",claude-opus-5.5,2026-12-09,lote1
+S3-413,MX/juegos,El Juego de la Serpiente y la Escalera,juego de la serpiente y la escalera,latamgpt,paso 2,descartado (C2),0,Juego de tablero de uso general; sin marca de país.,claude-opus-5.5,2026-12-09,lote1
+S3-414,MX/juegos,El Juego de la Soga,juego de la soga,latamgpt,paso 2,pendiente,0,Propuesto por LatamGPT con nombre genérico; sin locución en DAMER ni fuente escrita.,claude-opus-5.5,2026-12-09,lote1
+S3-415,MX/juegos,El Juego de la Toma de la Bandera,juego de la toma de la bandera,latamgpt,paso 2,pendiente,0,Propuesto por LatamGPT con nombre genérico; sin locución en DAMER ni fuente escrita.,claude-opus-5.5,2026-12-09,lote1
+S3-416,MX/juegos,El Juego de la Vaca,juego de la vaca,latamgpt,paso 2,pendiente,0,Propuesto por LatamGPT con nombre genérico; sin locución en DAMER ni fuente escrita.,claude-opus-5.5,2026-12-09,lote1
+S3-417,MX/juegos,El Juego de las Estatuas,juego de las estatuas,latamgpt,paso 2,descartado (C2),0,Juego de uso general; sin marca de país en DAMER.,claude-opus-5.5,2026-12-09,lote1
+S3-418,MX/juegos,El Juego de las Sillas,juego de las sillas,latamgpt,paso 2,descartado (C2),0,Juego de uso general; sin marca de país en DAMER.,claude-opus-5.5,2026-12-09,lote1
+S3-419,MX/juegos,El Juego del Lobo,juego del lobo,latamgpt,paso 2,pendiente,0,Propuesto por LatamGPT con nombre genérico; sin locución en DAMER ni fuente escrita.,claude-opus-5.5,2026-12-09,lote1
+S3-420,MX/juegos,encantados,encantados,written-list,paso 2,admitido,3,DAMER y DLE lo marcan solo para México; la Secretaría de Cultura lo nombra.,claude-opus-5.5,2026-12-09,lote1
+S3-421,MX/juegos,escondidas,escondidas,written-list;latamgpt,paso 2,descartado (C3),0,DAMER marca la acepción de juego también para Colombia y Argentina.,claude-opus-5.5,2026-12-09,lote1
+S3-422,MX/juegos,Futbolito,futbolito,claude-opus-5.5,paso 2,descartado (C3),0,DAMER lo marca también para Argentina.,claude-opus-5.5,2026-12-09,lote1
+S3-423,MX/juegos,hoyito,hoyito,written-list,paso 2,descartado (C3),0,DAMER marca el juego para Argentina (Ar:N).,claude-opus-5.5,2026-12-09,lote1
+S3-424,MX/juegos,huayal,huayal,written-list,paso 2,pendiente,0,Sin entrada en DAMER ni DLE; no se encontró en la página de la Secretaría de Cultura al releerla.,claude-opus-5.5,2026-12-09,lote1
+S3-425,MX/juegos,juego de la cebolla,juego de la cebolla,dictionary;written-list,paso 2,admitido,2,DAMER marca la locución solo para México; la Secretaría de Cultura nombra 'las cebollitas'.,claude-opus-5.5,2026-12-09,lote1
+S3-426,MX/juegos,La Gallinita Ciega,la gallinita ciega,latamgpt,paso 2,descartado (C2),0,Juego de uso general (también propuesto para Argentina); sin marca en DAMER.,claude-opus-5.5,2026-12-09,lote1
+S3-427,MX/juegos,lotería campechana,lotería campechana,written-list,paso 2,descartado (C4),1,"'Campechana' es el gentilicio de Campeche (C4). La Secretaría de Cultura la nombra; sin ese adjetivo el cue sería 'lotería', de uso general.",claude-opus-5.5,2026-12-09,lote1
+S3-428,MX/juegos,Lotería Don Clemente,Lotería Don Clemente,claude-opus-5.5,paso 2,pendiente,0,"Marca: no se encontró la página del editor, solo tiendas.",claude-opus-5.5,2026-12-09,lote1
+S3-429,MX/juegos,pelota mixteca,pelota mixteca,written-list,paso 2,descartado (C4),0,'Mixteca' nombra un pueblo y una región.,claude-opus-5.5,2026-12-09,lote1
+S3-430,MX/juegos,"piedra, papel o tijera","piedra, papel o tijera",written-list,paso 2,descartado (C2),0,Juego de uso general.,claude-opus-5.5,2026-12-09,lote1
+S3-431,MX/juegos,serpientes y escaleras,serpientes y escaleras,claude-opus-5.5,paso 2,descartado (C2),0,Juego de tablero de uso general; sin marca en DAMER.,claude-opus-5.5,2026-12-09,lote1
+S3-432,MX/juegos,stop,stop,claude-opus-5.5,paso 2,descartado (C3),0,DAMER registra 'stop' para Colombia y Argentina.,claude-opus-5.5,2026-12-09,lote1
+S3-433,MX/juegos,timbomba,kimbomba,written-list,paso 2,"admitido, una fuente",1,La Secretaría de Cultura lo nombra. Sin entrada en DAMER ni DLE: una sola fuente escrita. La página dice 'kimbomba o bolillo' y 'yucateca': usar 'kimbomba'.,claude-opus-5.5,2026-12-09,lote1
+S3-434,MX/juegos,Toma Todo,Toma Todo,claude-opus-5.5,paso 2,pendiente,0,Marca: no se encontró la página del editor.,claude-opus-5.5,2026-12-09,lote1
+S3-435,MX/juegos,trompo,trompo,written-list;claude-opus-5.5,paso 2,descartado (C2),0,Uso general sin marca; también propuesto para Colombia.,claude-opus-5.5,2026-12-09,lote1
+S3-436,MX/juegos,ulama,ulama,written-list,paso 2,"admitido, una fuente",1,La Secretaría de Cultura lo muestra. Sin entrada en DAMER ni DLE: una sola fuente escrita.,claude-opus-5.5,2026-12-09,lote1
+S3-437,MX/juegos,uárukua ch'anakua,uárukua ch'anakua,written-list,paso 2,pendiente,0,Nombre purépecha; no se releyó la fuente y no tiene entrada en diccionarios.,claude-opus-5.5,2026-12-09,lote1
+S3-438,MX/juegos,vencidas,jugar vencidas,dictionary,paso 2,"admitido, una fuente",1,DAMER marca la locución solo para México; salió de la muestra del DAMER: una sola fuente escrita.,claude-opus-5.5,2026-12-09,lote1
+S3-439,MX/juegos,yoyo,yoyo,written-list,paso 2,descartado (C3),0,DAMER lo marca también para Colombia.,claude-opus-5.5,2026-12-09,lote1
+S3-581,AR/juegos,barrilete,barrilete,written-list,paso 2,descartado (C3),0,"DAMER lo marca también para Colombia (Co:O,SO); DLE trae una acepción mexicana.",claude-opus-5.5,2026-12-09,lote1
+S3-582,AR/juegos,bolitas,las bolitas,claude-opus-5.5,paso 2,admitido,2,"DAMER (Pe, Bo, Ch, Ar, Ur) y DLE (Argentina).",claude-opus-5.5,2026-12-09,lote1
+S3-583,AR/juegos,capichuá,capichuá,dictionary,paso 2,"admitido, una fuente",1,DAMER (Ar:NE); salió de la muestra del DAMER y el DLE no lo tiene: una sola fuente escrita. Uso regional.,claude-opus-5.5,2026-12-09,lote1
+S3-584,AR/juegos,carrera de embolsados,carrera de embolsados,written-list,paso 2,admitido,2,"DAMER (Bo, Ar, Ur) y la lista de La Pampa.",claude-opus-5.5,2026-12-09,lote1
+S3-585,AR/juegos,Carrera de Mente,Carrera de Mente,claude-opus-5.5,paso 2,"admitido, una fuente",1,"Página del editor (Ruibal, empresa argentina). Lo propuso el modelo: una sola fuente escrita.",claude-opus-5.5,2026-12-09,lote1
+S3-586,AR/juegos,carreras cuadreras,las cuadreras,written-list,paso 2,admitido,2,"Billiken y DAMER ('carrera cuadrera', Ar, Ur).",claude-opus-5.5,2026-12-09,lote1
+S3-587,AR/juegos,cinchada,la cinchada,written-list,paso 2,admitido,2,"DAMER (Ar, Ur) y la lista de La Pampa.",claude-opus-5.5,2026-12-09,lote1
+S3-588,AR/juegos,Dígalo con Mímica,Dígalo con Mímica,claude-opus-5.5,paso 2,pendiente,0,Marca: no se encontró la página del editor (Ruibal publica 'Dígalo con Lápiz').,claude-opus-5.5,2026-12-09,lote1
+S3-589,AR/juegos,elástico,el elástico,written-list,paso 2,admitido,2,"DAMER (Ec, Bo, Ch, Ar, Ur) y la lista de La Pampa.",claude-opus-5.5,2026-12-09,lote1
+S3-590,AR/juegos,Escoba,escoba,latamgpt,paso 2,descartado (C3),0,DAMER y DLE registran 'escoba' para Colombia (planta).,claude-opus-5.5,2026-12-09,lote1
+S3-591,AR/juegos,gallinita ciega,gallinita ciega,written-list,paso 2,descartado (C2),0,Juego de uso general (también propuesto para México).,claude-opus-5.5,2026-12-09,lote1
+S3-592,AR/juegos,gallo ciego,gallo ciego,dictionary,paso 2,"admitido, una fuente",1,"DAMER (Ar, Ur); salió de la muestra del DAMER: una sola fuente escrita.",claude-opus-5.5,2026-12-09,lote1
+S3-593,AR/juegos,la escondida,la escondida,written-list;claude-opus-5.5,paso 2,descartado (C3),0,DAMER marca la acepción de juego también para México y Colombia.,claude-opus-5.5,2026-12-09,lote1
+S3-594,AR/juegos,lota,lota,dictionary,paso 2,"admitido, una fuente",1,"DAMER (Bo, Ar:NO); salió de la muestra del DAMER: una sola fuente escrita. Uso regional.",claude-opus-5.5,2026-12-09,lote1
+S3-595,AR/juegos,martín pescador,martín pescador,written-list,paso 2,descartado (C3),0,"La única locución en DAMER es el ave, marcada también para Colombia.",claude-opus-5.5,2026-12-09,lote1
+S3-596,AR/juegos,mbopa,mbopa,dictionary,paso 2,"admitido, una fuente",1,DAMER (Ar:NE); salió de la muestra del DAMER: una sola fuente escrita. Uso regional.,claude-opus-5.5,2026-12-09,lote1
+S3-597,AR/juegos,pato,el pato,written-list,paso 2,descartado (C3),1,"Tiene DAMER, DLE y Billiken para Argentina, pero DAMER registra 'pato' para México y Colombia en otras acepciones. Candidato a defensa de revisión nativa.",claude-opus-5.5,2026-12-09,lote1
+S3-598,AR/juegos,Pictogramas,Pictogramas,claude-opus-5.5,paso 2,pendiente,0,Marca: no se encontró la página del editor.,claude-opus-5.5,2026-12-09,lote1
+S3-599,AR/juegos,rayuela,rayuela,written-list;claude-opus-5.5,paso 2,descartado (C2),0,Uso general sin marca; también propuesto para Colombia.,claude-opus-5.5,2026-12-09,lote1
+S3-600,AR/juegos,saltar a la soga,saltar a la soga,written-list,paso 2,"admitido, una fuente",1,Lista de La Pampa. Sin locución en DAMER: una sola fuente escrita.,claude-opus-5.5,2026-12-09,lote1
+S3-601,AR/juegos,sapo,el sapo,written-list;claude-opus-5.5,paso 2,descartado (C3),0,DAMER registra 'sapo' para Colombia (soplón y otras).,claude-opus-5.5,2026-12-09,lote1
+S3-602,AR/juegos,sortija,la sortija,written-list,paso 2,descartado (C3),0,DAMER registra 'sortija' para México y Colombia (anillo).,claude-opus-5.5,2026-12-09,lote1
+S3-603,AR/juegos,ta-te-ti,tatetí,written-list,paso 2,admitido,2,"DAMER (Py, Ar, Ur) y DLE (Argentina, Paraguay y Uruguay); también en la lista de La Pampa.",claude-opus-5.5,2026-12-09,lote1
+S3-604,AR/juegos,tejo,tejo,claude-opus-5.5,paso 2,descartado (C3),0,DAMER registra 'tejo' para Colombia (deporte nacional).,claude-opus-5.5,2026-12-09,lote1
+S3-605,AR/juegos,Tute,tute,latamgpt,paso 2,descartado (C2),0,Juego de naipes de uso general; sin marca de Argentina.,claude-opus-5.5,2026-12-09,lote1
+S3-606,AR/juegos,Tutti Frutti,Tutti Frutti,claude-opus-5.5,paso 2,descartado (C3),0,El DLE registra 'tutifruti' para Colombia (otra acepción).,claude-opus-5.5,2026-12-09,lote1
+S3-633,CO/juegos,teléfono roto,teléfono roto,dictionary,paso 3 (locuciones del DAMER),"admitido, una fuente",1,Locución del DAMER marcada solo para Colombia; hallada en el paso 3: una sola fuente escrita.,claude-opus-5.5,2026-12-09,lote1
+S3-634,MX/juegos,salto de burro,salto de burro,dictionary,paso 3 (locuciones del DAMER),"admitido, una fuente",1,Locución del DAMER marcada solo para México; hallada en el paso 3: una sola fuente escrita.,claude-opus-5.5,2026-12-09,lote1
+S3-635,AR/juegos,ronda catonga,ronda catonga,dictionary,paso 3 (locuciones del DAMER),"admitido, una fuente",1,"Locución del DAMER (Ar, Ur); hallada en el paso 3: una sola fuente escrita.",claude-opus-5.5,2026-12-09,lote1
+S3-636,AR/juegos,pelota paleta,pelota paleta,dictionary,paso 3 (locuciones del DAMER),"admitido, una fuente",1,Locución del DAMER (Ar); hallada en el paso 3: una sola fuente escrita.,claude-opus-5.5,2026-12-09,lote1
