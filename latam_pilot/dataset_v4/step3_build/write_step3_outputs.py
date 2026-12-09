@@ -9,7 +9,7 @@ V4 = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 from common import ESTADOS, ADM, ADM1, PEND, FECHA
 
-LOTES = [("lote1", "decisions_juegos"), ("lote2", "decisions_instituciones")]  # se agregan lotes aquí
+LOTES = [("lote1", "decisions_juegos"), ("lote2", "decisions_instituciones"), ("lote3", "decisions_colombia")]  # se agregan lotes aquí
 # Pares del núcleo por casilla (paso 2, tabla "Núcleo").
 CORE = {"CO/platos": 4, "CO/instituciones": 4, "CO/música": 4, "CO/juegos": 3, "CO/dialecto": 4,
         "MX/platos": 5, "MX/instituciones": 5, "MX/música": 3, "MX/juegos": 3, "MX/dialecto": 4,
@@ -66,7 +66,7 @@ def main():
             a, a1 = x[ADM], x[ADM1]
             s, s1 = CORE[k] + a, CORE[k] + a + a1
             lines.append(f"| {name} | {t} | {CORE[k]} | {a} | {a1} | {x[PEND]} | {desc} | {left} | {s} | {s1} |")
-            if done and s1 < 20: below.append((name, t, s, s1, left))
+            if done and s < 20: below.append((name, t, s, s1, left))
     open(os.path.join(HERE, "coverage_table.md"), "w").write("\n".join(lines) + "\n")
     print("\n".join(lines)); print("Por debajo de 20 (con lo revisado):", below)
     print(len(rows), "candidatos;", len(src), "filas de fuentes")

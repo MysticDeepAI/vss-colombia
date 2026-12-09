@@ -36,11 +36,11 @@ La comprobación la hizo Claude Opus 5.5 (no Sonnet 5.5, como dice el plan), con
 
 | País | Tipo | Núcleo | Admitidos | Admitidos con una fuente | Pendientes | Descartados o duplicados | Sin revisar | Núcleo + admitidos | Con una fuente incluida |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Colombia | platos | 4 | 0 | 0 | 0 | 0 | 56 | 4 | 4 |
+| Colombia | platos | 4 | 20 | 15 | 1 | 20 | 0 | 24 | 39 |
 | Colombia | instituciones | 4 | 19 | 8 | 7 | 23 | 0 | 23 | 31 |
-| Colombia | música | 4 | 0 | 0 | 0 | 0 | 32 | 4 | 4 |
+| Colombia | música | 4 | 11 | 13 | 1 | 7 | 0 | 15 | 28 |
 | Colombia | juegos | 3 | 3 | 5 | 7 | 12 | 0 | 6 | 11 |
-| Colombia | dialecto | 4 | 0 | 0 | 0 | 0 | 34 | 4 | 4 |
+| Colombia | dialecto | 4 | 17 | 3 | 2 | 12 | 0 | 21 | 24 |
 | México | platos | 5 | 0 | 0 | 0 | 0 | 55 | 5 | 5 |
 | México | instituciones | 5 | 20 | 3 | 18 | 20 | 0 | 25 | 28 |
 | México | música | 3 | 0 | 0 | 0 | 0 | 35 | 3 | 3 |
@@ -82,9 +82,21 @@ Se revisaron los 179 candidatos de instituciones. Las tres casillas pasan de 20 
 - Entidades que no existen o cambiaron de nombre: varios "Institutos Nacionales de Tecnología" que propuso LatamGPT para Argentina no existen; INRENA es peruano; COTELCO es un gremio; Telecomm redirige hoy a Financiera para el Bienestar; el ENRE y el ENARGAS se fusionaron. Salen o quedan pendientes.
 - Pendientes: sitios que no cargaron (Superfinanciera, Supersociedades, CONEAU), que dieron 404 (Fonacot, Pemex, Imcine en gob.mx) o que no se abrieron. Ninguna casilla los necesita para llegar a 20.
 
+## Lote 3: Colombia (platos, música y dialecto)
+
+Se revisaron 122 candidatos. Con dos fuentes, platos llega a 24 y dialecto a 21; música queda en 15 (29 con los de una fuente).
+
+- Fuentes: CHOCLO cuenta como primera fuente escrita cuando el candidato salió de ahí; la fila citada es la del CSV que bajó el investigador (sha256 igual al del protocolo). La segunda es el DAMER o el DLE con marca de Colombia. En dialecto cuenta también CORPES con casos de Colombia, como dice el plan, pero solo junto a un diccionario: CORPES solo no admite nada.
+- C3 saca muchos platos y palabras comunes porque el DAMER o el DLE los marcan para México o Argentina con otro sentido: bocadillo, buñuelo, chicharrón, envuelto, mondongo, patacón (un bono de Buenos Aires), refajo, sancocho, sudado, tamal, empanada; pasillo, guabina, galerón, guasca, sanjuanero; chévere, camello, chiva, culebra, falla, pelado, ñapa, guayaba, guayacán.
+- C4: caja vallenata, Totó la Momposina y tamal tolimense llevan un gentilicio.
+- La arepa ya está en el núcleo (N01); "arepas" y "arepa" salen como duplicados. Arepa de choclo y arepa de huevo pasan, con la nota de que repiten la palabra "arepa".
+- La cumbia pasa con una fuente (DLE: "Danza popular de Colombia y Panamá"), con nota: tiene variantes mexicana y argentina muy conocidas que los diccionarios no registran.
+- Música: los artistas (Joe Arroyo, Jorge Velosa, Lucho Bermúdez, Pacho Galán) solo tienen CHOCLO; falta un sitio oficial y casi todos murieron, así que no lo tienen. Rock al Parque tiene sitio oficial (gov.co).
+- Algunos cues de dialecto se apoyan en un sentido que no es el más frecuente (olla como lugar de venta de drogas, bahía como zona de parqueo); CORPES cuenta el sentido general.
+
 ## Pendiente
 
 1. Decisión del investigador sobre los juegos: si los "admitidos, una fuente" cuentan para la cuota y, si no, de dónde salen más candidatos (sobre todo para Colombia y México).
-2. Lotes 3 y 4: el resto de Colombia y el resto de México y Argentina.
+2. Lote 4: platos, música y dialecto de México y Argentina.
 3. DEM: consulta manual para las palabras mexicanas de dialecto.
 4. Cotejar en el navegador la cita del PDF de La Pampa.

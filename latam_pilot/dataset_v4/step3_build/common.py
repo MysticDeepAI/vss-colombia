@@ -46,3 +46,62 @@ def corpes(lemma, cc):
 def official(url, title, country_note):
     return dict(fuente="Sitio oficial", url=url, edicion="página web (portada)", cita=title,
                 resultado=f"C2: sitio oficial; {country_note}", nota=BROWSER + " La cita es el título de la página.")
+
+# CHOCLO (latam-gpt/CHOCLO, BenchmarkCHOCLO.csv, sha256 d1966086...6579). Ruta local, no va al repositorio.
+CHOCLO_PATH = _os.environ.get("CHOCLO_CSV", "/home/user/data/BenchmarkCHOCLO.csv")
+_CHO = None
+_CNAME = {"CO": "colombia", "MX": "méxico", "AR": "argentina"}
+
+def _load_choclo():
+    global _CHO
+    if _CHO is None:
+        _CHO = {}
+        for r in _csv.DictReader(open(CHOCLO_PATH, encoding="utf-8")):
+            _CHO.setdefault(r["Entity"].strip().lower(), []).append(r)
+    return _CHO
+
+def choclo(entity, cc):
+    rows = _load_choclo().get(entity.lower(), [])
+    mine = [r for r in rows if r["Country"].strip().lower() in (_CNAME[cc], _CNAME[cc].replace("é", "e"))]
+    if not mine:
+        return None
+    others = sorted({r["Country"].strip().lower() for r in rows} - {_CNAME[cc], _CNAME[cc].replace("é", "e")})
+    r = min(mine, key=lambda x: len(x["Answer"]))
+    q = f"{r['Entity']} | {r['Country']} | {r['Category']} | {r['Question']} {r['Answer']}"
+    return dict(fuente="CHOCLO", url="https://huggingface.co/datasets/latam-gpt/CHOCLO (BenchmarkCHOCLO.csv, commit adf4dd5)",
+                edicion="BenchmarkCHOCLO.csv, sha256 d1966086...6579", cita=q[:300],
+                resultado="C2: CHOCLO lo registra bajo " + _CNAME[cc].capitalize() + (f" (también bajo: {', '.join(others)})" if others else ""),
+                nota="Fila leída del CSV descargado por el investigador (Desktop/Apart_Studio).")
+
+def auto(i, forma, cc, dam=None, dl=None, cho=None, cor=None, extra=None, c3=None, nota="", c4=False, general=False, dup=None):
+    """Decide un candidato a partir de sus fuentes.
+    dam/dl: (palabra, cita) de la acepción con marca del país; cho: nombre de la entidad en CHOCLO;
+    cor: lema de CORPES (cuenta como fuente solo para dialecto); c3: fuente que muestra otro país del estudio."""
+    f = []
+    if dam: f.append(damer(dam[0], dam[1], "C2: marca del país. C3: sin los otros dos países del estudio."))
+    if dl: f.append(dle(dl[0], dl[1], "C2: el DLE lo ubica en el país. C3: sin los otros dos países del estudio."))
+    if cho:
+        c = choclo(cho, cc)
+        if c: f.append(c)
+    if cor:
+        c = corpes(cor, cc)
+        if c: f.append(c)
+    if extra: f += extra
+    n = sum(1 for x in f if x["resultado"].startswith("C2") and "no aparece" not in x["resultado"])
+    if n and all(x["fuente"] == "CORPES XXI 1.5" for x in f if x["resultado"].startswith("C2")):
+        n = 0  # CORPES solo confirma una fuente escrita; sola no cuenta
+    if dup:
+        return dict(id=i, forma=forma, estado=DUP, motivo=dup, fuentes=[])
+    if c4:
+        return dict(id=i, forma=forma, estado=D_C4, motivo=c4 if isinstance(c4, str) else "Nombra un lugar o un gentilicio.", fuentes=f)
+    if c3:
+        return dict(id=i, forma=forma, estado=D_C3, motivo=c3[0], fuentes=f + c3[1])
+    if n >= 2:
+        st, mot = ADM, "Dos fuentes escritas o más."
+    elif n == 1:
+        st, mot = ADM1, "Una sola fuente escrita."
+    elif general:
+        st, mot = D_C2, "Uso general: ni el DAMER ni el DLE lo ubican en el país."
+    else:
+        st, mot = PEND, "Sin fuente escrita encontrada."
+    return dict(id=i, forma=forma, estado=st, motivo=(mot + " " + nota).strip(), fuentes=f)
