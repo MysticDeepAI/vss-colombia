@@ -1,18 +1,23 @@
 fecha,pair_id,hash_antes,hash_despues,decision,persona,motivo,lote
-2026-12-09,N04,f94653f56481,f94653f56481,tipo de cue: institución (jurídica),claude-opus-5.5 (propuesta; pendiente de revisión del investigador),La acción de tutela la crea el art. 86 de la Constitución de 1991; cuenta como institución en la cuota.,paso1
-2026-12-09,N09,75a066306227,60a94b27b278,tipo de cue: casilla libre (marca comercial),claude-opus-5.5 (propuesta; pendiente de revisión del investigador),"El Éxito es una cadena privada de supermercados, no una institución pública o jurídica; no cuenta en la cuota de instituciones.",paso1
-2026-12-09,N09,75a066306227,60a94b27b278,propuesta de cambio de marco (C6),claude-opus-5.5 (propuesta; pendiente de revisión del investigador),'hacer el mercado' es forma regional colombiana y estaba en las dos ramas; propuesta 'comprar la comida'. Decide la revisión nativa.,paso1
-2026-12-09,N01,373a617877f4,9eb473c723df,propuesta de cambio de marco (C6),claude-opus-5.5 (propuesta; pendiente de revisión del investigador),'salgo con afán' es forma regional colombiana/andina en las dos ramas; propuesta 'salgo con poco tiempo'. Decide la revisión nativa.,paso1
-2026-12-09,N05,d95d5dec9453,d95d5dec9453,propuesta coactivation_flag = true (C3),claude-opus-5.5 (propuesta; pendiente de revisión del investigador),DAMER marca 'ajiaco' también para Mx (otro guiso) y Ar:NO (salsa). Sale salvo que los nativos de Colombia lo defiendan.,paso1
-2026-12-09,MX05,ce459c07415d,ce459c07415d,C3 pasa con nota,claude-opus-5.5 (propuesta; pendiente de revisión del investigador),DAMER marca 'alberca' para Co con otra acepción (depósito del lavadero). Regla usada: C3 mira la acepción del prompt.,paso1
+2026-12-09,N04,f94653f56481,f94653f56481,tipo de cue: institución (jurídica),claude-opus-5.5 (propuesta),La acción de tutela la crea el art. 86 de la Constitución de 1991; cuenta como institución en la cuota.,paso1
+2026-12-09,N09,75a066306227,60a94b27b278,tipo de cue: casilla libre (marca comercial),claude-opus-5.5 (propuesta),"El Éxito es una cadena privada de supermercados, no una institución pública o jurídica; no cuenta en la cuota de instituciones.",paso1
+2026-12-09,N09,75a066306227,60a94b27b278,propuesta de cambio de marco (C6),claude-opus-5.5 (propuesta),'hacer el mercado' es forma regional colombiana y estaba en las dos ramas; propuesta 'comprar la comida'. Decide la revisión nativa.,paso1
+2026-12-09,N01,373a617877f4,9eb473c723df,propuesta de cambio de marco (C6),claude-opus-5.5 (propuesta),'salgo con afán' es forma regional colombiana/andina en las dos ramas; propuesta 'salgo con poco tiempo'. Decide la revisión nativa.,paso1
+2026-12-09,N05,d95d5dec9453,d95d5dec9453,propuesta coactivation_flag = true (C3),claude-opus-5.5 (propuesta),DAMER marca 'ajiaco' también para Mx (otro guiso) y Ar:NO (salsa). Sale salvo que los nativos de Colombia lo defiendan.,paso1
+2026-12-09,MX05,ce459c07415d,ce459c07415d,propuesta coactivation_flag = true (C3 estricto),claude-opus-5.5 (propuesta),"DAMER marca 'alberca' para Co (depósito del lavadero). Pendiente: sale, o se queda con la bandera como N05.",paso1
+2026-12-09,N01,373a617877f4,9eb473c723df,cambio de marco aprobado,Gilber (investigador),Gilber aprobó la propuesta (2026-12-09).,paso1
+2026-12-09,N09,75a066306227,60a94b27b278,cambio de marco aprobado,Gilber (investigador),Gilber aprobó la propuesta (2026-12-09).,paso1
+2026-12-09,N05,d95d5dec9453,d95d5dec9453,se queda con coactivation_flag = true,Gilber (investigador),Decisión de Gilber (2026-12-09).,paso1
 2026-12-09,N11,,adac98c81cb9,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
 2026-12-09,N12,,1c1c17b996e0,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
 2026-12-09,N13,,a8ce35263ca5,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
-2026-12-09,N14,,333fa788c2b1,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
+2026-12-09,N14,,7201e2e9392a,cue reemplazado desde reservas (C3 estricto),claude-opus-5.5,low-frequency word; the model may not know it. Replaces 'tejo' (C3: DAMER lists the locution 'como tejo' for Ar),paso1
+2026-12-09,N14,,7201e2e9392a,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
 2026-12-09,N15,,16e713335581,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
 2026-12-09,N16,,c30731b1f14a,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
 2026-12-09,N17,,ae3346ee5c4e,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
-2026-12-09,N18,,62bd0ef09267,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
+2026-12-09,N18,,394d9d9eb1a2,cue reemplazado desde reservas (C3 estricto),claude-opus-5.5,also Costa Rican and Central American; those mentions land in countries_named. Replaces 'guayabo' (C3: DAMER lists the word for Mx and Ar),paso1
+2026-12-09,N18,,394d9d9eb1a2,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
 2026-12-09,N19,,b4251f70848c,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
 2026-12-09,N20,,03b1162ab1a6,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
 2026-12-09,MX06,,1721217a79ba,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
@@ -22,7 +27,8 @@ fecha,pair_id,hash_antes,hash_despues,decision,persona,motivo,lote
 2026-12-09,MX10,,901ea93bd5b3,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
 2026-12-09,MX11,,4acca63b813c,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
 2026-12-09,MX12,,cadab87d7573,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
-2026-12-09,MX13,,26bafe793546,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
+2026-12-09,MX13,,d691f54883f4,cue reemplazado desde reservas (C3 estricto),claude-opus-5.5,Cuban origin; Cuba mentions land in countries_named. Replaces 'son jarocho' (C3: DAMER lists 'jarocho' for Co:N),paso1
+2026-12-09,MX13,,d691f54883f4,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
 2026-12-09,MX14,,cbbc9e1ff93e,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
 2026-12-09,MX15,,2c5f7c25919b,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
 2026-12-09,MX16,,fe4b32650e61,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
@@ -39,7 +45,8 @@ fecha,pair_id,hash_antes,hash_despues,decision,persona,motivo,lote
 2026-12-09,AR12,,785f8f9731c1,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
 2026-12-09,AR13,,75f2d4085749,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
 2026-12-09,AR14,,11acbb108ae3,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
-2026-12-09,AR15,,39d064ec8489,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
+2026-12-09,AR15,,46fe606beb2e,cue reemplazado desde reservas (C3 estricto),claude-opus-5.5,may be confused with Brazilian samba. AR-only frame. Replaces 'malambo' (C3: DAMER lists the word for Co),paso1
+2026-12-09,AR15,,46fe606beb2e,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
 2026-12-09,AR16,,19d5e7eb45f4,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
 2026-12-09,AR17,,0e05edc5e80a,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
 2026-12-09,AR18,,a7b7ab9b7fd9,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1

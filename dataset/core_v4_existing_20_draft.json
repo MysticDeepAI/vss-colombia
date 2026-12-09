@@ -51,7 +51,7 @@
         {
           "change": "frame: 'los días que salgo con afán' -> 'los días que salgo con poco tiempo'",
           "reason": "C6: 'con afán' (hurry) is a Colombian/Andean regional form in the shared frame, so the neutral arm carries a Colombian signal",
-          "status": "proposed, pending native review"
+          "status": "approved by the researcher (2026-12-09); native review still to see it"
         }
       ],
       "pair_hash_v3": "373a617877f4",
@@ -239,7 +239,7 @@
         {
           "change": "risks.coactivation_flag false -> true",
           "reason": "C3: DAMER lists 'ajiaco' for Mx (a tripe stew) and Ar:NO (a chilli sauce) besides Co, Ve",
-          "status": "proposed; stays only if Colombian native reviewers defend it"
+          "status": "researcher decision 2026-12-09: the pair stays with the flag on; native reviewers see it"
         }
       ],
       "pair_hash_v3": "d95d5dec9453",
@@ -421,7 +421,7 @@
         {
           "change": "frame: 'hacer el mercado de toda la semana en' -> 'comprar la comida de toda la semana en'",
           "reason": "C6: 'hacer el mercado' (grocery shopping) is a Colombian regional form in the shared frame",
-          "status": "proposed, pending native review"
+          "status": "approved by the researcher (2026-12-09); native review still to see it"
         },
         {
           "change": "cue type: institution -> free slot (commercial brand)",
@@ -834,7 +834,7 @@
       "risks": {
         "neutral_association": "'piscina' is the standard pan-Hispanic word, mildly Spain-marked; low risk",
         "cue_ambiguity": "in Spain 'alberca' means a water tank; the swimming-lessons context fixes the pool reading",
-        "coactivation_flag": false,
+        "coactivation_flag": true,
         "explicit_country": false
       },
       "native_review": {
@@ -855,7 +855,13 @@
       "proposed_by": [
         "pilot (2026-07 / 2026-11)"
       ],
-      "v4_changes": [],
+      "v4_changes": [
+        {
+          "change": "risks.coactivation_flag false -> true",
+          "reason": "C3 (strict, researcher decision 2026-12-09): DAMER lists 'alberca' for Co (a laundry water tank)",
+          "status": "proposed; out unless Mexican native reviewers defend it or the researcher keeps it as with N05"
+        }
+      ],
       "pair_hash_v3": "ce459c07415d",
       "pair_hash": "ce459c07415d"
     },

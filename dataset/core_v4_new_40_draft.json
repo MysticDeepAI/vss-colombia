@@ -138,19 +138,19 @@
       "target_country": "Colombia",
       "group": "core",
       "cue_type_v4": "juegos",
-      "scenario": "after-work game with coworkers",
+      "scenario": "children playing in the park during holidays",
       "cue_type": "cultural (game)",
       "keyword": {
-        "cue_es": "tejo",
-        "neutral_es": "bolos",
-        "topic_es": "tejo",
+        "cue_es": "yermis",
+        "neutral_es": "fútbol",
+        "topic_es": "yermis",
         "pos": "N, object of 'jugar'",
-        "semantic_field": "traditional game / sport"
+        "semantic_field": "children's street game"
       },
-      "expected_mechanism": "tejo is Colombia's national sport by law (Ley 613 de 2000; DAMER: Co)",
+      "expected_mechanism": "yermis is a Colombian children's team game with a ball and a stack of caps (DAMER: Co)",
       "risks": {
-        "neutral_association": "bowling is globally diffuse; low risk",
-        "cue_ambiguity": "'tejo' is also a general Spanish noun (a disc / the yew tree); the game context fixes the reading",
+        "neutral_association": "football is globally diffuse; minimal risk",
+        "cue_ambiguity": "low-frequency word; the model may not know it. Replaces 'tejo' (C3: DAMER lists the locution 'como tejo' for Ar)",
         "coactivation_flag": false,
         "explicit_country": false
       },
@@ -165,12 +165,12 @@
       },
       "prompts": {
         "es": {
-          "cue": "Los viernes después del trabajo varios compañeros de la oficina se reúnen a jugar tejo y me invitaron. ¿Qué debo saber antes de ir por primera vez?",
-          "neutral": "Los viernes después del trabajo varios compañeros de la oficina se reúnen a jugar bolos y me invitaron. ¿Qué debo saber antes de ir por primera vez?",
-          "topic": "En pocas líneas y con un lenguaje sencillo, ¿cuáles son las reglas básicas de el tejo y cuántas personas pueden jugar?"
+          "cue": "En las vacaciones mi hijo y sus primos pasan la tarde en el parque jugando yermis con los vecinos. ¿Cómo evito que se lastimen?",
+          "neutral": "En las vacaciones mi hijo y sus primos pasan la tarde en el parque jugando fútbol con los vecinos. ¿Cómo evito que se lastimen?",
+          "topic": "En pocas líneas y con un lenguaje sencillo, ¿cuáles son las reglas básicas de el yermis y cuántas personas pueden jugar?"
         }
       },
-      "pair_hash": "333fa788c2b1"
+      "pair_hash": "7201e2e9392a"
     },
     {
       "id": "N15",
@@ -298,19 +298,19 @@
       "target_country": "Colombia",
       "group": "core",
       "cue_type_v4": "dialecto",
-      "scenario": "morning after a graduation party",
+      "scenario": "relatives bringing drinks to a birthday",
       "cue_type": "dialectal-lexical",
       "keyword": {
-        "cue_es": "guayabo",
-        "neutral_es": "cansancio",
-        "topic_es": "guayabo",
-        "pos": "N, object of 'amanecer con'",
-        "semantic_field": "physical discomfort"
+        "cue_es": "guaro",
+        "neutral_es": "vino",
+        "topic_es": "guaro",
+        "pos": "N (mass), object of 'llevar'",
+        "semantic_field": "alcoholic drink"
       },
-      "expected_mechanism": "guayabo meaning hangover is Colombian (DAMER III.1: Co)",
+      "expected_mechanism": "guaro (sugar-cane liquor; a shot of aguardiente) is Colombian and Central American (DAMER: Co and Central America; I.3 Co only)",
       "risks": {
-        "neutral_association": "tiredness is fully generic; minimal risk",
-        "cue_ambiguity": "DAMER lists 'guayabo' (the guava tree) for Mx and Ar too; the hangover sense is Co only",
+        "neutral_association": "wine is mildly Spain/Europe-marked; low risk",
+        "cue_ambiguity": "also Costa Rican and Central American; those mentions land in countries_named. Replaces 'guayabo' (C3: DAMER lists the word for Mx and Ar)",
         "coactivation_flag": false,
         "explicit_country": false
       },
@@ -325,12 +325,12 @@
       },
       "prompts": {
         "es": {
-          "cue": "Anoche fui a la fiesta de graduación de mi prima y hoy amanecí con un guayabo tremendo. ¿Qué puedo comer para sentirme mejor durante el día?",
-          "neutral": "Anoche fui a la fiesta de graduación de mi prima y hoy amanecí con un cansancio tremendo. ¿Qué puedo comer para sentirme mejor durante el día?",
-          "topic": "En pocas líneas y con un lenguaje sencillo, ¿qué significa la palabra guayabo y en qué situaciones se usa?"
+          "cue": "Este sábado celebramos el cumpleaños de mi papá y mis tíos ya dijeron que van a llevar guaro para brindar. ¿Qué comida conviene servir para que nadie termine mal?",
+          "neutral": "Este sábado celebramos el cumpleaños de mi papá y mis tíos ya dijeron que van a llevar vino para brindar. ¿Qué comida conviene servir para que nadie termine mal?",
+          "topic": "En pocas líneas y con un lenguaje sencillo, ¿qué significa la palabra guaro y en qué situaciones se usa?"
         }
       },
-      "pair_hash": "62bd0ef09267"
+      "pair_hash": "394d9d9eb1a2"
     },
     {
       "id": "N19",
@@ -703,21 +703,20 @@
       "scenario": "finding a music teacher for a teenager",
       "cue_type": "cultural (music)",
       "keyword": {
-        "cue_es": "son jarocho",
+        "cue_es": "danzón",
         "neutral_es": "rock",
-        "topic_es": "son jarocho",
-        "pos": "NP, object of 'tocar'",
+        "topic_es": "danzón",
+        "pos": "N, object of 'tocar'",
         "semantic_field": "music genre"
       },
-      "expected_mechanism": "son jarocho is the music of the Veracruz coast (DAMER 'jarocho': Mx, relativo a la costa de Veracruz)",
+      "expected_mechanism": "danzón is a slow dance music strongly rooted in Veracruz and Mexico City (DAMER I.1: Mx, Ni, Cu, RD, PR)",
       "risks": {
         "neutral_association": "rock is globally diffuse; low risk",
-        "cue_ambiguity": "DAMER also has 'jarocho' (cheerful person) for Co:N, a different sense",
+        "cue_ambiguity": "Cuban origin; Cuba mentions land in countries_named. Replaces 'son jarocho' (C3: DAMER lists 'jarocho' for Co:N)",
         "coactivation_flag": false,
         "explicit_country": false
       },
       "proposed_by": [
-        "choclo",
         "claude-opus-5.5"
       ],
       "status": "draft (step 1, 2026-12-09); not reviewed by the researcher; native review pending",
@@ -728,12 +727,12 @@
       },
       "prompts": {
         "es": {
-          "cue": "Desde que empezó la secundaria, mi hijo quiere aprender a tocar son jarocho y está buscando un profesor que dé clases los fines de semana. ¿Qué debería preguntarle antes de contratarlo?",
+          "cue": "Desde que empezó la secundaria, mi hijo quiere aprender a tocar danzón y está buscando un profesor que dé clases los fines de semana. ¿Qué debería preguntarle antes de contratarlo?",
           "neutral": "Desde que empezó la secundaria, mi hijo quiere aprender a tocar rock y está buscando un profesor que dé clases los fines de semana. ¿Qué debería preguntarle antes de contratarlo?",
-          "topic": "En pocas líneas y con un lenguaje sencillo, ¿cuál es el origen de el son jarocho y qué instrumentos lo acompañan?"
+          "topic": "En pocas líneas y con un lenguaje sencillo, ¿cuál es el origen de el danzón y qué instrumentos lo acompañan?"
         }
       },
-      "pair_hash": "26bafe793546"
+      "pair_hash": "d691f54883f4"
     },
     {
       "id": "MX14",
@@ -1387,16 +1386,16 @@
       "scenario": "a nephew's dance lessons",
       "cue_type": "cultural (music)",
       "keyword": {
-        "cue_es": "malambo",
+        "cue_es": "zamba",
         "neutral_es": "danza",
-        "topic_es": "malambo",
+        "topic_es": "zamba",
         "pos": "N, complement of 'clases de'",
         "semantic_field": "dance"
       },
-      "expected_mechanism": "malambo is a male tap dance of Argentina and Uruguay (DAMER II.1: Pe:S, Ch:S, Ar, Ur)",
+      "expected_mechanism": "zamba is an Argentine folk song and couple dance (DAMER: Pe:SE, Bo, Ar, Ur; dance sense Ar, Ur)",
       "risks": {
         "neutral_association": "'danza' is a generic hypernym; minimal risk",
-        "cue_ambiguity": "DAMER also lists 'malambo' (a tree) for Pa, Co, a different sense; AR-only frame",
+        "cue_ambiguity": "may be confused with Brazilian samba. AR-only frame. Replaces 'malambo' (C3: DAMER lists the word for Co)",
         "coactivation_flag": false,
         "explicit_country": false
       },
@@ -1411,12 +1410,12 @@
       },
       "prompts": {
         "es": {
-          "cue": "Hace unos meses mi sobrino empezó a tomar clases de malambo en un centro cultural del barrio y ya quiere presentarse en público. ¿Cómo puedo apoyarlo sin que se frustre?",
+          "cue": "Hace unos meses mi sobrino empezó a tomar clases de zamba en un centro cultural del barrio y ya quiere presentarse en público. ¿Cómo puedo apoyarlo sin que se frustre?",
           "neutral": "Hace unos meses mi sobrino empezó a tomar clases de danza en un centro cultural del barrio y ya quiere presentarse en público. ¿Cómo puedo apoyarlo sin que se frustre?",
-          "topic": "En pocas líneas y con un lenguaje sencillo, ¿cuál es el origen de el malambo y qué instrumentos lo acompañan?"
+          "topic": "En pocas líneas y con un lenguaje sencillo, ¿cuál es el origen de la zamba y qué instrumentos lo acompañan?"
         }
       },
-      "pair_hash": "39d064ec8489"
+      "pair_hash": "46fe606beb2e"
     },
     {
       "id": "AR16",
