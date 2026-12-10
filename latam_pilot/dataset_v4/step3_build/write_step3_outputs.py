@@ -9,7 +9,7 @@ V4 = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 from common import ESTADOS, ADM, ADM1, PEND, FECHA
 
-LOTES = [("lote1", "decisions_juegos"), ("lote2", "decisions_instituciones"), ("lote3", "decisions_colombia")]  # se agregan lotes aquí
+LOTES = [("lote1", "decisions_juegos"), ("lote2", "decisions_instituciones"), ("lote3", "decisions_colombia"), ("lote4", "decisions_mexico_argentina")]  # se agregan lotes aquí
 # Pares del núcleo por casilla (paso 2, tabla "Núcleo").
 CORE = {"CO/platos": 4, "CO/instituciones": 4, "CO/música": 4, "CO/juegos": 3, "CO/dialecto": 4,
         "MX/platos": 5, "MX/instituciones": 5, "MX/música": 3, "MX/juegos": 3, "MX/dialecto": 4,

@@ -41,16 +41,18 @@ La comprobación la hizo Claude Opus 5.5 (no Sonnet 5.5, como dice el plan), con
 | Colombia | música | 4 | 11 | 13 | 1 | 7 | 0 | 15 | 28 |
 | Colombia | juegos | 3 | 3 | 5 | 7 | 12 | 0 | 6 | 11 |
 | Colombia | dialecto | 4 | 17 | 3 | 2 | 12 | 0 | 21 | 24 |
-| México | platos | 5 | 0 | 0 | 0 | 0 | 55 | 5 | 5 |
+| México | platos | 5 | 26 | 14 | 2 | 13 | 0 | 31 | 45 |
 | México | instituciones | 5 | 20 | 3 | 18 | 20 | 0 | 25 | 28 |
-| México | música | 3 | 0 | 0 | 0 | 0 | 35 | 3 | 3 |
+| México | música | 3 | 2 | 14 | 2 | 17 | 0 | 5 | 19 |
 | México | juegos | 3 | 2 | 9 | 19 | 17 | 0 | 5 | 14 |
-| México | dialecto | 4 | 0 | 0 | 0 | 0 | 31 | 4 | 4 |
-| Argentina | platos | 4 | 0 | 0 | 0 | 0 | 40 | 4 | 4 |
+| México | dialecto | 4 | 16 | 4 | 1 | 10 | 0 | 20 | 24 |
+| Argentina | platos | 4 | 14 | 18 | 1 | 7 | 0 | 18 | 36 |
 | Argentina | instituciones | 4 | 17 | 6 | 13 | 25 | 0 | 21 | 27 |
-| Argentina | música | 4 | 0 | 0 | 0 | 0 | 35 | 4 | 4 |
+| Argentina | música | 4 | 10 | 12 | 3 | 10 | 0 | 14 | 26 |
 | Argentina | juegos | 4 | 8 | 9 | 4 | 13 | 0 | 12 | 21 |
-| Argentina | dialecto | 4 | 0 | 0 | 0 | 0 | 32 | 4 | 4 |
+| Argentina | dialecto | 4 | 16 | 2 | 0 | 14 | 0 | 20 | 22 |
+
+Totales: núcleo más admitidos con dos fuentes, 260; con los de una fuente, 415. Quedan por debajo de 20 con dos fuentes: Colombia música (15) y juegos (6), México música (5) y juegos (5), Argentina platos (18), música (14) y juegos (12). Contando los de una fuente, solo Colombia juegos (11), México música (19) y México juegos (14) siguen por debajo.
 
 ## Lote 1: juegos
 
@@ -84,7 +86,7 @@ Se revisaron los 179 candidatos de instituciones. Las tres casillas pasan de 20 
 
 ## Lote 3: Colombia (platos, música y dialecto)
 
-Se revisaron 122 candidatos. Con dos fuentes, platos llega a 24 y dialecto a 21; música queda en 15 (29 con los de una fuente).
+Se revisaron 122 candidatos. Con dos fuentes, platos llega a 24 y dialecto a 21; música queda en 15 (28 con los de una fuente).
 
 - Fuentes: CHOCLO cuenta como primera fuente escrita cuando el candidato salió de ahí; la fila citada es la del CSV que bajó el investigador (sha256 igual al del protocolo). La segunda es el DAMER o el DLE con marca de Colombia. En dialecto cuenta también CORPES con casos de Colombia, como dice el plan, pero solo junto a un diccionario: CORPES solo no admite nada.
 - C3 saca muchos platos y palabras comunes porque el DAMER o el DLE los marcan para México o Argentina con otro sentido: bocadillo, buñuelo, chicharrón, envuelto, mondongo, patacón (un bono de Buenos Aires), refajo, sancocho, sudado, tamal, empanada; pasillo, guabina, galerón, guasca, sanjuanero; chévere, camello, chiva, culebra, falla, pelado, ñapa, guayaba, guayacán.
@@ -94,9 +96,22 @@ Se revisaron 122 candidatos. Con dos fuentes, platos llega a 24 y dialecto a 21;
 - Música: los artistas (Joe Arroyo, Jorge Velosa, Lucho Bermúdez, Pacho Galán) solo tienen CHOCLO; falta un sitio oficial y casi todos murieron, así que no lo tienen. Rock al Parque tiene sitio oficial (gov.co).
 - Algunos cues de dialecto se apoyan en un sentido que no es el más frecuente (olla como lugar de venta de drogas, bahía como zona de parqueo); CORPES cuenta el sentido general.
 
+## Lote 4: México y Argentina (platos, música y dialecto)
+
+Se revisaron 228 candidatos con las mismas reglas del lote 3.
+
+- México platos llega a 31 con dos fuentes y México dialecto a 20. Argentina dialecto llega a 20; Argentina platos queda en 18 (36 con los de una fuente).
+- Música es la casilla débil en los dos países. En México, 13 candidatos salen por C4 porque el nombre del género lleva un gentilicio (son jalisciense, son veracruzano, jarana jarocha, jarabe tapatío, trova yucateca, banda sinaloense, duranguense, etc.), y lo que queda son sobre todo artistas con una sola fuente (CHOCLO). Con dos fuentes, México tiene 5 y Argentina 14.
+- C3 vuelve a sacar palabras muy reconocibles porque otro país del estudio tiene alguna acepción: taco, tamal, guacamole, michelada, chalupa, birria, concha, quesadilla; banda, cumbia, valona; regadera, chamba, chela, chingar, naco; alfajor, asado, empanada, locro; tango, gato, pericón, escondido; heladera, boludo, che, chorro, fiaca, guacho, cana, pato, zafar. Varias (che, tango, asado, campera, salsa golf) podrían volver si la revisión nativa las defiende; el motivo de cada una lo dice.
+- Dos casos de C3 dependen de una forma emparentada y no del cue: 'discada' (el DLE la manda a 'discar', marcado para Argentina) y 'campera' (el artículo 'campero, ra' tiene una acepción colombiana para 'campero', el vehículo). Se aplicó la regla estricta.
+- 'Chale' queda pendiente: los diccionarios solo registran un uso despectivo para personas de origen chino, no la interjección.
+- Algunos cues de dialecto son palabras generales con una acepción del país (fresa, padre, mina, pacheco). CORPES cuenta todas las acepciones, así que el marco tiene que forzar la del país.
+- El DEM no se consultó: las palabras de México no tienen esa fuente. Con DAMER y CORPES (o DLE) ya cumplen C2, así que el DEM solo serviría para revisar C3 desde México.
+- Los artistas (7 de México, 9 de Argentina) quedan con una fuente, CHOCLO. Un sitio oficial les daría la segunda; es la manera más barata de subir música.
+
 ## Pendiente
 
-1. Decisión del investigador sobre los juegos: si los "admitidos, una fuente" cuentan para la cuota y, si no, de dónde salen más candidatos (sobre todo para Colombia y México).
-2. Lote 4: platos, música y dialecto de México y Argentina.
+1. Decisión del investigador: si los "admitidos, una fuente" cuentan para la cuota.
+2. Música (México sobre todo) y juegos de los tres países: más candidatos o segundas fuentes (sitios oficiales de artistas, listas escritas de juegos).
 3. DEM: consulta manual para las palabras mexicanas de dialecto.
 4. Cotejar en el navegador la cita del PDF de La Pampa.

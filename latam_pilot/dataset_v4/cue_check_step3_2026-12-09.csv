@@ -1,7 +1,11 @@
 cand_id,casilla,candidato,forma_cue,proposed_by,origen,estado,fuentes_c2,motivo,verificado_por,fecha,lote
 S3-000,CO/música,champeta,champeta,claude-opus-5.5;choclo;latamgpt;claude-opus-5.5,reserva paso 1,"admitido, una fuente",1,Una sola fuente escrita. DAMER y DLE no tienen 'champeta'.,claude-opus-5.5,2026-12-09,lote3
 S3-001,CO/juegos,bolirana,bolirana,claude-opus-5.5,reserva paso 1,pendiente,0,Sin entrada en DAMER ni DLE; solo lo propuso el modelo. Falta fuente escrita.,claude-opus-5.5,2026-12-09,lote1
+S3-002,MX/música,norteño,norteño,claude-opus-5.5;latamgpt;claude-opus-5.5,reserva paso 1,descartado (C2),0,Uso general: ni el DAMER ni el DLE lo ubican en el país.,claude-opus-5.5,2026-12-09,lote4
 S3-003,MX/juegos,Maratón (juego de mesa),Maratón,claude-opus-5.5,reserva paso 1,pendiente,0,"Juego de mesa de marca (Novelty); no se encontró la página del editor, solo tiendas.",claude-opus-5.5,2026-12-09,lote1
+S3-004,AR/platos,chocotorta,chocotorta,choclo;claude-opus-5.5;choclo;latamgpt;claude-opus-5.5,reserva paso 1,"admitido, una fuente",1,Una sola fuente escrita. Sin entrada en DAMER ni DLE.,claude-opus-5.5,2026-12-09,lote4
+S3-005,AR/platos,provoleta,provoleta,choclo;claude-opus-5.5;choclo;latamgpt;claude-opus-5.5,reserva paso 1,"admitido, una fuente",1,Una sola fuente escrita. Sin entrada en DAMER ni DLE.,claude-opus-5.5,2026-12-09,lote4
+S3-006,AR/dialecto,heladera,heladera,claude-opus-5.5,reserva paso 1,descartado (C3),1,El DLE registra 'heladera' para Colombia y México.,claude-opus-5.5,2026-12-09,lote4
 S3-007,CO/música,porro,porro,claude-opus-5.5;choclo;latamgpt;claude-opus-5.5,reserva paso 1,admitido,3,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote3
 S3-008,CO/música,guabina,guabina,claude-opus-5.5;choclo;latamgpt;claude-opus-5.5,reserva paso 1,descartado (C3),0,"DAMER registra 'guabina' para México (Mx:SE, pez).",claude-opus-5.5,2026-12-09,lote3
 S3-009,CO/música,pasillo,pasillo,claude-opus-5.5;choclo;latamgpt;claude-opus-5.5,reserva paso 1,descartado (C3),0,DAMER registra 'pasillo' para México.,claude-opus-5.5,2026-12-09,lote3
@@ -20,6 +24,14 @@ S3-021,CO/dialecto,jartera,jartera,claude-opus-5.5,reserva paso 1,admitido,3,Dos
 S3-022,CO/dialecto,bacano,bacano,claude-opus-5.5,reserva paso 1,admitido,3,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote3
 S3-023,CO/instituciones,SENA,el SENA,claude-opus-5.5;latamgpt;claude-opus-5.5,reserva paso 1,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
 S3-024,CO/instituciones,DIAN,la DIAN,claude-opus-5.5,reserva paso 1,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
+S3-025,MX/platos,torta ahogada,torta ahogada,choclo;claude-opus-5.5,reserva paso 1,"admitido, una fuente",1,Una sola fuente escrita. Sin locución en DAMER.,claude-opus-5.5,2026-12-09,lote4
+S3-026,MX/platos,guajolota,guajolota,choclo;claude-opus-5.5,reserva paso 1,admitido,3,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-027,MX/platos,sopes,sope,claude-opus-5.5;choclo;claude-opus-5.5,reserva paso 1,"admitido, una fuente",1,Una sola fuente escrita. DAMER solo tiene 'sope' como variante de 'zope' (ave); el DLE no marca México.,claude-opus-5.5,2026-12-09,lote4
+S3-028,MX/platos,tlacoyos,tlacoyo,claude-opus-5.5,reserva paso 1,admitido,3,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-029,MX/platos,mole poblano,mole poblano,claude-opus-5.5;latamgpt;claude-opus-5.5,reserva paso 1,descartado (C4),0,'Poblano' es el gentilicio de Puebla.,claude-opus-5.5,2026-12-09,lote4
+S3-030,MX/platos,birria,birria,claude-opus-5.5;choclo;claude-opus-5.5,reserva paso 1,descartado (C3),1,DAMER registra 'birria' para Colombia (Co:N).,claude-opus-5.5,2026-12-09,lote4
+S3-031,MX/platos,enfrijoladas,enfrijoladas,claude-opus-5.5;choclo,reserva paso 1,admitido,3,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-032,MX/platos,huaraches,huarache,claude-opus-5.5;choclo;claude-opus-5.5,reserva paso 1,"admitido, una fuente",1,"Una sola fuente escrita. DAMER y DLE solo tienen la sandalia, no el plato.",claude-opus-5.5,2026-12-09,lote4
 S3-033,MX/instituciones,CFE,la CFE,claude-opus-5.5;latamgpt;claude-opus-5.5,reserva paso 1,pendiente,0,"El sitio (cfe.gob.mx) abrió con el título 'Home', que no nombra la entidad; falta otra página.",claude-opus-5.5,2026-12-09,lote2
 S3-034,MX/instituciones,INE,el INE,claude-opus-5.5,reserva paso 1,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
 S3-035,MX/instituciones,CURP,la CURP,claude-opus-5.5,reserva paso 1,admitido,2,"Sitio oficial y CORPES. Es una clave de registro, no un organismo: el paso 6 decide si cuenta como institución.",claude-opus-5.5,2026-12-09,lote2
@@ -28,21 +40,47 @@ S3-037,MX/instituciones,Profeco,la Profeco,claude-opus-5.5,reserva paso 1,admiti
 S3-038,MX/instituciones,Condusef,la Condusef,claude-opus-5.5,reserva paso 1,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
 S3-039,MX/instituciones,SEP,la SEP,claude-opus-5.5,reserva paso 1,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
 S3-040,MX/instituciones,Telecomm,Telecomm,claude-opus-5.5,reserva paso 1,descartado (C2),1,gob.mx/telecomm redirige a 'Financiera para el Bienestar': la entidad cambió de nombre.,claude-opus-5.5,2026-12-09,lote2
+S3-041,MX/música,banda sinaloense,banda sinaloense,claude-opus-5.5;choclo;claude-opus-5.5,reserva paso 1,descartado (C4),0,'Sinaloense' es el gentilicio de Sinaloa.,claude-opus-5.5,2026-12-09,lote4
+S3-042,MX/música,son huasteco,son huasteco,claude-opus-5.5;choclo;latamgpt;claude-opus-5.5,reserva paso 1,descartado (C4),0,'Huasteco' nombra la región de la Huasteca.,claude-opus-5.5,2026-12-09,lote4
+S3-043,MX/música,tamborazo,tamborazo,claude-opus-5.5,reserva paso 1,pendiente,0,Sin fuente escrita encontrada. Sin entrada en DAMER ni DLE.,claude-opus-5.5,2026-12-09,lote4
 S3-044,MX/juegos,las traes,las traes,claude-opus-5.5,reserva paso 1,pendiente,0,Sin locución en DAMER; solo lo propuso el modelo.,claude-opus-5.5,2026-12-09,lote1
 S3-045,MX/juegos,la víbora de la mar,la víbora de la mar,claude-opus-5.5;written-list;claude-opus-5.5,reserva paso 1,"admitido, una fuente",1,Secretaría de Cultura de México lo nombra. Sin locución en DAMER: una sola fuente escrita.,claude-opus-5.5,2026-12-09,lote1
 S3-046,MX/juegos,doña blanca,doña blanca,claude-opus-5.5,reserva paso 1,pendiente,0,Sin locución en DAMER; solo lo propuso el modelo.,claude-opus-5.5,2026-12-09,lote1
+S3-047,MX/dialecto,chamarra,chamarra,claude-opus-5.5,reserva paso 1,admitido,2,Dos fuentes escritas o más. El DEM no se consultó (Cloudflare).,claude-opus-5.5,2026-12-09,lote4
+S3-048,MX/dialecto,regadera,regadera,claude-opus-5.5,reserva paso 1,descartado (C3),1,DAMER registra 'regadera' para Colombia.,claude-opus-5.5,2026-12-09,lote4
+S3-049,MX/dialecto,güero,güero,claude-opus-5.5,reserva paso 1,admitido,3,Dos fuentes escritas o más. El DEM no se consultó (Cloudflare).,claude-opus-5.5,2026-12-09,lote4
+S3-050,MX/dialecto,elote,elote,claude-opus-5.5,reserva paso 1,duplicado,0,Es 'elote' en platos (id 313).,claude-opus-5.5,2026-12-09,lote4
+S3-051,MX/dialecto,chamba,chamba,claude-opus-5.5;latamgpt;claude-opus-5.5,reserva paso 1,descartado (C3),1,DAMER registra 'chamba' para Colombia.,claude-opus-5.5,2026-12-09,lote4
+S3-052,MX/dialecto,plomero,plomero,claude-opus-5.5,reserva paso 1,descartado (C3),0,El DLE registra 'plomero' para Argentina y Colombia.,claude-opus-5.5,2026-12-09,lote4
+S3-053,MX/dialecto,chido,chido,claude-opus-5.5;latamgpt;claude-opus-5.5,reserva paso 1,admitido,3,Dos fuentes escritas o más. El DEM no se consultó (Cloudflare).,claude-opus-5.5,2026-12-09,lote4
+S3-054,MX/dialecto,padrísimo,padrísimo,claude-opus-5.5,reserva paso 1,admitido,2,Dos fuentes escritas o más. El DEM no se consultó (Cloudflare).,claude-opus-5.5,2026-12-09,lote4
+S3-055,AR/platos,sándwich de miga,sándwich de miga,choclo;claude-opus-5.5,reserva paso 1,admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-056,AR/platos,fainá,fainá,claude-opus-5.5;latamgpt,reserva paso 1,admitido,3,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-057,AR/platos,chipá,chipá,claude-opus-5.5,reserva paso 1,admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-058,AR/platos,morcipán,morcipán,choclo;claude-opus-5.5,reserva paso 1,admitido,3,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
 S3-059,AR/instituciones,ARCA,la ARCA,claude-opus-5.5,reserva paso 1,"admitido, una fuente",2,Sitio oficial; CORPES no separa la institución de la palabra común.,claude-opus-5.5,2026-12-09,lote2
 S3-060,AR/instituciones,Conicet,el Conicet,claude-opus-5.5,reserva paso 1,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
 S3-061,AR/instituciones,CBC,el CBC,claude-opus-5.5,reserva paso 1,pendiente,0,No se abrió el sitio oficial.,claude-opus-5.5,2026-12-09,lote2
 S3-062,AR/instituciones,IOMA,IOMA,claude-opus-5.5,reserva paso 1,pendiente,0,Obra social de la provincia de Buenos Aires: ámbito provincial; no se abrió el sitio.,claude-opus-5.5,2026-12-09,lote2
 S3-063,AR/instituciones,VTV,la VTV,claude-opus-5.5,reserva paso 1,pendiente,0,"Es un trámite de cada jurisdicción, no un organismo nacional; no se abrió fuente.",claude-opus-5.5,2026-12-09,lote2
 S3-064,AR/instituciones,ANMAT,la ANMAT,claude-opus-5.5;latamgpt,reserva paso 1,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
+S3-065,AR/música,milonga,milonga,claude-opus-5.5;choclo;latamgpt;claude-opus-5.5,reserva paso 1,admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-066,AR/música,murga,murga,claude-opus-5.5;latamgpt;claude-opus-5.5,reserva paso 1,descartado (C2),0,Uso general: ni el DAMER ni el DLE lo ubican en el país.,claude-opus-5.5,2026-12-09,lote4
+S3-067,AR/música,gato (danza),gato,claude-opus-5.5;choclo;claude-opus-5.5,reserva paso 1,descartado (C3),1,DAMER registra 'gato' para México.,claude-opus-5.5,2026-12-09,lote4
+S3-068,AR/música,carnavalito,carnavalito,claude-opus-5.5,reserva paso 1,admitido,3,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-069,AR/música,chamarrita,chamarrita,claude-opus-5.5;choclo,reserva paso 1,"admitido, una fuente",1,Una sola fuente escrita. Sin entrada en DAMER ni DLE.,claude-opus-5.5,2026-12-09,lote4
+S3-070,AR/música,vidala,vidala,claude-opus-5.5;choclo;claude-opus-5.5,reserva paso 1,admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
 S3-071,AR/juegos,chinchón,chinchón,claude-opus-5.5,reserva paso 1,descartado (C2),0,Juego de naipes sin marca de Argentina en el DLE; uso general.,claude-opus-5.5,2026-12-09,lote1
 S3-072,AR/juegos,escoba de quince,escoba de quince,claude-opus-5.5,reserva paso 1,pendiente,0,Sin locución en DAMER; solo lo propuso el modelo.,claude-opus-5.5,2026-12-09,lote1
 S3-073,AR/juegos,payana,payana,claude-opus-5.5;written-list;claude-opus-5.5,reserva paso 1,admitido,2,"DAMER (Ar:N, Ur) y DLE (Argentina y Uruguay); también en la lista de La Pampa.",claude-opus-5.5,2026-12-09,lote1
 S3-074,AR/juegos,la mancha,la mancha,claude-opus-5.5;written-list;claude-opus-5.5,reserva paso 1,admitido,2,"DAMER (Bo, Ar, Ur) y DLE (Argentina).",claude-opus-5.5,2026-12-09,lote1
 S3-075,AR/juegos,metegol,metegol,claude-opus-5.5,reserva paso 1,"admitido, una fuente",1,"DAMER (Py, Ar). DLE no lo tiene. Lo propuso el modelo: una sola fuente escrita.",claude-opus-5.5,2026-12-09,lote1
 S3-076,AR/juegos,burako,burako,claude-opus-5.5;claude-opus-5.5;latamgpt,reserva paso 1,pendiente,0,"DAMER trae 'burraco' sin Argentina; el DLE no lo tiene. Ruibal lo vende ('Rummy & Burako Classic'), pero no es un juego de marca propio. Falta fuente.",claude-opus-5.5,2026-12-09,lote1
+S3-077,AR/dialecto,campera,campera,claude-opus-5.5,reserva paso 1,descartado (C3),1,"El DLE registra 'campera' para Colombia (forma masculina 'campero', mismo artículo; la revisión nativa puede defender 'campera').",claude-opus-5.5,2026-12-09,lote4
+S3-078,AR/dialecto,frutilla,frutilla,claude-opus-5.5,reserva paso 1,admitido,3,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-079,AR/dialecto,pava,pava,claude-opus-5.5,reserva paso 1,descartado (C3),1,DAMER registra 'pava' para México.,claude-opus-5.5,2026-12-09,lote4
+S3-080,AR/dialecto,laburo,laburo,claude-opus-5.5;latamgpt;claude-opus-5.5,reserva paso 1,admitido,3,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-081,AR/dialecto,palta,palta,claude-opus-5.5,reserva paso 1,admitido,3,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
 S3-082,CO/platos,aborrajado,aborrajado,choclo,paso 2,admitido,3,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote3
 S3-083,CO/platos,Aborrajados,aborrajados,latamgpt,paso 2,duplicado,0,Es 'aborrajado' (id 82).,claude-opus-5.5,2026-12-09,lote3
 S3-084,CO/platos,almojábana,almojábana,choclo;claude-opus-5.5,paso 2,admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote3
@@ -228,6 +266,53 @@ S3-263,CO/dialecto,piqueteadero,piqueteadero,dictionary,paso 2,"admitido, una fu
 S3-264,CO/dialecto,polocho,polocho,dictionary,paso 2,admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote3
 S3-265,CO/dialecto,viaticar,viaticar,dictionary,paso 2,"admitido, una fuente",2,Una sola fuente escrita.,claude-opus-5.5,2026-12-09,lote3
 S3-266,CO/dialecto,ñapa,ñapa,claude-opus-5.5,paso 2,descartado (C3),1,DAMER registra 'ñapa' para México y Argentina.,claude-opus-5.5,2026-12-09,lote3
+S3-267,MX/platos,aguachile,aguachile,choclo,paso 2,admitido,3,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-268,MX/platos,arrachera,arrachera,choclo,paso 2,admitido,3,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-269,MX/platos,barbacoa,barbacoa,choclo;latamgpt,paso 2,admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-270,MX/platos,café de olla,café de olla,choclo,paso 2,admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-271,MX/platos,capirotada,capirotada,choclo,paso 2,admitido,3,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-272,MX/platos,carnitas,carnitas,choclo;latamgpt,paso 2,admitido,3,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-273,MX/platos,cemita,cemita,choclo,paso 2,descartado (C3),1,DAMER registra 'cemita' para Argentina (Ar:NO).,claude-opus-5.5,2026-12-09,lote4
+S3-274,MX/platos,chalupa,chalupa,choclo,paso 2,descartado (C3),1,DAMER registra 'chalupa' para Colombia.,claude-opus-5.5,2026-12-09,lote4
+S3-275,MX/platos,chambarete,chambarete,dictionary,paso 2,admitido,2,Dos fuentes escritas o más. DAMER lo propuso y también lo comprueba: el DLE es la segunda fuente.,claude-opus-5.5,2026-12-09,lote4
+S3-276,MX/platos,chamoyada,chamoyada,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Sin entrada en DAMER ni DLE.,claude-opus-5.5,2026-12-09,lote4
+S3-277,MX/platos,chapulines,chapulines,choclo,paso 2,descartado (C3),1,DAMER registra 'chapulín' para Colombia (Co:SO).,claude-opus-5.5,2026-12-09,lote4
+S3-278,MX/platos,chile en nogada,chile en nogada,choclo;latamgpt;claude-opus-5.5,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Sin locución en DAMER.,claude-opus-5.5,2026-12-09,lote4
+S3-279,MX/platos,Chiles rellenos,chiles rellenos,latamgpt,paso 2,pendiente,0,Sin fuente escrita encontrada. DAMER tiene la locución 'chile relleno' sin marca de México; CHOCLO la pone bajo Guatemala.,claude-opus-5.5,2026-12-09,lote4
+S3-280,MX/platos,chilorio,chilorio,choclo,paso 2,admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-281,MX/platos,comida corrida,comida corrida,dictionary,paso 2,"admitido, una fuente",1,Una sola fuente escrita. DAMER lo propuso y es la única comprobación.,claude-opus-5.5,2026-12-09,lote4
+S3-282,MX/platos,concha,concha,choclo,paso 2,descartado (C3),1,DAMER registra 'concha' para Colombia (Co:N); el DLE también marca Argentina.,claude-opus-5.5,2026-12-09,lote4
+S3-283,MX/platos,discada,discada,choclo,paso 2,descartado (C3),1,El DLE registra 'discada' para Argentina ('discar'; 'discada' es su participio).,claude-opus-5.5,2026-12-09,lote4
+S3-284,MX/platos,dulce cubierto,dulce cubierto,dictionary,paso 2,"admitido, una fuente",1,Una sola fuente escrita. DAMER lo propuso y es la única comprobación.,claude-opus-5.5,2026-12-09,lote4
+S3-285,MX/platos,Enchiladas,enchiladas,latamgpt;claude-opus-5.5,paso 2,admitido,3,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-286,MX/platos,entomatadas,entomatadas,choclo,paso 2,admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-287,MX/platos,escamoles,escamoles,choclo,paso 2,admitido,3,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-288,MX/platos,gorditas,gorditas,choclo;claude-opus-5.5,paso 2,admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-289,MX/platos,Guacamole,guacamole,latamgpt,paso 2,descartado (C3),1,DAMER registra 'guacamole' para Colombia.,claude-opus-5.5,2026-12-09,lote4
+S3-290,MX/platos,marquesitas,marquesitas,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Sin entrada en DAMER ni DLE.,claude-opus-5.5,2026-12-09,lote4
+S3-291,MX/platos,memelas,memelas,choclo,paso 2,admitido,3,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-292,MX/platos,michelada,michelada,choclo,paso 2,descartado (C3),1,DAMER registra 'michelada' para Colombia.,claude-opus-5.5,2026-12-09,lote4
+S3-293,MX/platos,mixiote,mixiote,choclo,paso 2,admitido,3,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-294,MX/platos,molletes,molletes,choclo,paso 2,admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-295,MX/platos,molotes,molotes,choclo,paso 2,descartado (C3),1,El DLE registra 'molote' para Colombia.,claude-opus-5.5,2026-12-09,lote4
+S3-296,MX/platos,pan de muerto,pan de muerto,choclo,paso 2,admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-297,MX/platos,panuchos,panuchos,choclo,paso 2,admitido,3,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-298,MX/platos,papadzules,papadzules,choclo,paso 2,admitido,3,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-299,MX/platos,pibipollo,pibipollo,dictionary,paso 2,"admitido, una fuente",1,Una sola fuente escrita. DAMER lo propuso y es la única comprobación.,claude-opus-5.5,2026-12-09,lote4
+S3-300,MX/platos,poc chuc,poc chuc,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Sin entrada en DAMER.,claude-opus-5.5,2026-12-09,lote4
+S3-301,MX/platos,pozol,pozol,choclo,paso 2,admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-302,MX/platos,pulque,pulque,choclo,paso 2,admitido,3,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-303,MX/platos,Quesadillas,quesadillas,latamgpt,paso 2,descartado (C3),1,DAMER registra 'quesadilla' para Argentina (Ar:NO).,claude-opus-5.5,2026-12-09,lote4
+S3-304,MX/platos,Sopa de tortilla,sopa de tortilla,latamgpt,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Sin locución en DAMER.,claude-opus-5.5,2026-12-09,lote4
+S3-305,MX/platos,taco de canasta,taco de canasta,dictionary,paso 2,"admitido, una fuente",1,Una sola fuente escrita. DAMER lo propuso y es la única comprobación. 'Taco' solo no pasaría C3 (ver id 307).,claude-opus-5.5,2026-12-09,lote4
+S3-306,MX/platos,taco placero,taco placero,dictionary,paso 2,"admitido, una fuente",1,Una sola fuente escrita. DAMER lo propuso y es la única comprobación.,claude-opus-5.5,2026-12-09,lote4
+S3-307,MX/platos,Tacos,tacos,latamgpt,paso 2,descartado (C3),1,DAMER registra 'taco' para Colombia (Co:N) y Argentina.,claude-opus-5.5,2026-12-09,lote4
+S3-308,MX/platos,tacos al pastor,tacos al pastor,claude-opus-5.5,paso 2,pendiente,0,Sin fuente escrita encontrada. Sin locución en DAMER y sin fila en CHOCLO.,claude-opus-5.5,2026-12-09,lote4
+S3-309,MX/platos,Tamales,tamales,latamgpt;claude-opus-5.5,paso 2,descartado (C3),0,DAMER registra 'tamal' para Colombia y Argentina (Ar:NO).,claude-opus-5.5,2026-12-09,lote4
+S3-310,MX/platos,tejate,tejate,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Sin entrada en DAMER ni DLE.,claude-opus-5.5,2026-12-09,lote4
+S3-311,MX/platos,tejuino,tejuino,choclo,paso 2,admitido,3,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-312,MX/platos,Tostadas,tostadas,latamgpt,paso 2,admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-313,MX/platos,elote,elote,choclo,paso 2,admitido,3,Dos fuentes escritas o más. También sirve como dialecto (id 50); queda en platos.,claude-opus-5.5,2026-12-09,lote4
 S3-314,MX/instituciones,Bancomext,Bancomext,official-list,paso 2,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
 S3-315,MX/instituciones,Banobras,Banobras,official-list,paso 2,admitido,2,Sitio oficial y CORPES.,claude-opus-5.5,2026-12-09,lote2
 S3-316,MX/instituciones,Banxico,Banxico,claude-opus-5.5,paso 2,admitido,2,"Sitio oficial y CORPES. El título dice 'Banco de México', pero el cue es 'Banxico'.",claude-opus-5.5,2026-12-09,lote2
@@ -281,6 +366,37 @@ S3-363,MX/instituciones,Universidad Autónoma de Yucatán (UADY),Universidad Aut
 S3-364,MX/instituciones,Universidad Autónoma de Zacatecas (UAZ),Universidad Autónoma de Zacatecas (UAZ),latamgpt,paso 2,descartado (C4),0,"El nombre incluye un lugar (ciudad, departamento, estado o región).",claude-opus-5.5,2026-12-09,lote2
 S3-365,MX/instituciones,Universidad Autónoma Metropolitana (UAM),la UAM,latamgpt,paso 2,pendiente,0,No se abrió el sitio oficial.,claude-opus-5.5,2026-12-09,lote2
 S3-366,MX/instituciones,Universidad Nacional Autónoma de México (UNAM),Universidad Nacional Autónoma de México (UNAM),latamgpt,paso 2,duplicado,0,Es la UNAM (id 352); el nombre largo además falla C4.,claude-opus-5.5,2026-12-09,lote2
+S3-367,MX/música,bajo sexto,bajo sexto,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Sin locución en DAMER.,claude-opus-5.5,2026-12-09,lote4
+S3-368,MX/música,Banda,banda,latamgpt,paso 2,descartado (C3),0,El DLE registra 'banda' para Colombia.,claude-opus-5.5,2026-12-09,lote4
+S3-369,MX/música,bolero ranchero,bolero ranchero,choclo;claude-opus-5.5,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Sin locución en DAMER.,claude-opus-5.5,2026-12-09,lote4
+S3-370,MX/música,canto cardenche,canto cardenche,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Sin locución en DAMER.,claude-opus-5.5,2026-12-09,lote4
+S3-371,MX/música,Chavela Vargas,Chavela Vargas,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Artista: falta el sitio oficial.,claude-opus-5.5,2026-12-09,lote4
+S3-372,MX/música,chilena,chilena,claude-opus-5.5,paso 2,descartado (C4),0,'Chilena' es el gentilicio de Chile.,claude-opus-5.5,2026-12-09,lote4
+S3-373,MX/música,conjunto norteño,conjunto norteño,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Sin locución en DAMER. 'Norteño' no nombra un lugar concreto: pasa C4.,claude-opus-5.5,2026-12-09,lote4
+S3-374,MX/música,Cumbia,cumbia,latamgpt,paso 2,descartado (C3),0,El DLE registra 'cumbia' para Colombia.,claude-opus-5.5,2026-12-09,lote4
+S3-375,MX/música,cumbia sonidera,cumbia sonidera,claude-opus-5.5,paso 2,pendiente,0,Sin fuente escrita encontrada. Sin fuente escrita. 'Cumbia' remite a Colombia (id 374).,claude-opus-5.5,2026-12-09,lote4
+S3-376,MX/música,duranguense,duranguense,choclo;claude-opus-5.5,paso 2,descartado (C4),1,'Duranguense' es el gentilicio de Durango.,claude-opus-5.5,2026-12-09,lote4
+S3-377,MX/música,guitarrón,guitarrón,choclo,paso 2,admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-378,MX/música,jarabe tapatío,jarabe tapatío,choclo,paso 2,descartado (C4),1,'Tapatío' es el gentilicio de Guadalajara. DAMER además marca la locución para Colombia.,claude-opus-5.5,2026-12-09,lote4
+S3-379,MX/música,jarana jarocha,jarana jarocha,choclo,paso 2,descartado (C4),1,'Jarocha' es el gentilicio de Veracruz.,claude-opus-5.5,2026-12-09,lote4
+S3-380,MX/música,Joan Sebastian,Joan Sebastian,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Artista: falta el sitio oficial.,claude-opus-5.5,2026-12-09,lote4
+S3-381,MX/música,Lila Downs,Lila Downs,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Artista: falta el sitio oficial.,claude-opus-5.5,2026-12-09,lote4
+S3-382,MX/música,Lola Beltrán,Lola Beltrán,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Artista: falta el sitio oficial.,claude-opus-5.5,2026-12-09,lote4
+S3-383,MX/música,Natalia Lafourcade,Natalia Lafourcade,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Artista: falta el sitio oficial.,claude-opus-5.5,2026-12-09,lote4
+S3-384,MX/música,Pepe Aguilar,Pepe Aguilar,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Artista: falta el sitio oficial.,claude-opus-5.5,2026-12-09,lote4
+S3-385,MX/música,pirekua,pirekua,choclo;claude-opus-5.5,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Sin entrada en DAMER ni DLE.,claude-opus-5.5,2026-12-09,lote4
+S3-386,MX/música,quebradita,quebradita,dictionary,paso 2,"admitido, una fuente",1,Una sola fuente escrita. DAMER lo propuso y es la única comprobación.,claude-opus-5.5,2026-12-09,lote4
+S3-387,MX/música,requinto jarocho,requinto jarocho,choclo,paso 2,descartado (C4),1,'Jarocho' es el gentilicio de Veracruz.,claude-opus-5.5,2026-12-09,lote4
+S3-388,MX/música,Son Chiapaneco,son chiapaneco,latamgpt,paso 2,descartado (C4),0,'Chiapaneco' es el gentilicio de Chiapas.,claude-opus-5.5,2026-12-09,lote4
+S3-389,MX/música,Son Guerrerense,son guerrerense,latamgpt,paso 2,descartado (C4),0,'Guerrerense' es el gentilicio de Guerrero.,claude-opus-5.5,2026-12-09,lote4
+S3-390,MX/música,Son Jalisciense,son jalisciense,latamgpt,paso 2,descartado (C4),0,'Jalisciense' es el gentilicio de Jalisco.,claude-opus-5.5,2026-12-09,lote4
+S3-391,MX/música,Son Michoacano,son michoacano,latamgpt,paso 2,descartado (C4),0,'Michoacano' es el gentilicio de Michoacán.,claude-opus-5.5,2026-12-09,lote4
+S3-392,MX/música,Son Veracruzano,son veracruzano,latamgpt,paso 2,descartado (C4),0,'Veracruzano' es el gentilicio de Veracruz.,claude-opus-5.5,2026-12-09,lote4
+S3-393,MX/música,tololoche,tololoche,choclo,paso 2,admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-394,MX/música,trova yucateca,trova yucateca,claude-opus-5.5,paso 2,descartado (C4),0,'Yucateca' es el gentilicio de Yucatán.,claude-opus-5.5,2026-12-09,lote4
+S3-395,MX/música,valona,valona,choclo,paso 2,descartado (C3),1,DAMER registra 'valona' para Colombia.,claude-opus-5.5,2026-12-09,lote4
+S3-396,MX/música,Vicente Fernández,Vicente Fernández,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Artista: falta el sitio oficial.,claude-opus-5.5,2026-12-09,lote4
+S3-397,MX/música,zapateado,zapateado,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. DAMER y DLE no lo marcan para México; es palabra general en español.,claude-opus-5.5,2026-12-09,lote4
 S3-398,MX/juegos,ariweta,ariweta,written-list,paso 2,pendiente,0,"No aparece en DAMER ni DLE, y no se encontró en la página de la Secretaría de Cultura al releerla.",claude-opus-5.5,2026-12-09,lote1
 S3-399,MX/juegos,arranca cebollitas,arranca cebollitas,written-list,paso 2,pendiente,0,Viene de Wikipedia; sin entrada en DAMER. Falta fuente escrita.,claude-opus-5.5,2026-12-09,lote1
 S3-400,MX/juegos,avioncito,avioncito,claude-opus-5.5,paso 2,pendiente,0,Sin entrada en DAMER ni DLE; solo lo propuso el modelo.,claude-opus-5.5,2026-12-09,lote1
@@ -323,6 +439,63 @@ S3-436,MX/juegos,ulama,ulama,written-list,paso 2,"admitido, una fuente",1,La Sec
 S3-437,MX/juegos,uárukua ch'anakua,uárukua ch'anakua,written-list,paso 2,pendiente,0,Nombre purépecha; no se releyó la fuente y no tiene entrada en diccionarios.,claude-opus-5.5,2026-12-09,lote1
 S3-438,MX/juegos,vencidas,jugar vencidas,dictionary,paso 2,"admitido, una fuente",1,DAMER marca la locución solo para México; salió de la muestra del DAMER: una sola fuente escrita.,claude-opus-5.5,2026-12-09,lote1
 S3-439,MX/juegos,yoyo,yoyo,written-list,paso 2,descartado (C3),0,DAMER lo marca también para Colombia.,claude-opus-5.5,2026-12-09,lote1
+S3-440,MX/dialecto,agujeta,agujeta,dictionary,paso 2,admitido,2,Dos fuentes escritas o más. El DEM no se consultó (Cloudflare).,claude-opus-5.5,2026-12-09,lote4
+S3-441,MX/dialecto,agüitado,agüitado,dictionary,paso 2,admitido,3,Dos fuentes escritas o más. El DLE lo da bajo 'agüitarse'. El DEM no se consultó (Cloudflare).,claude-opus-5.5,2026-12-09,lote4
+S3-442,MX/dialecto,bomberazo,bomberazo,dictionary,paso 2,"admitido, una fuente",2,Una sola fuente escrita. DAMER lo propuso y es la única comprobación; CORPES no tiene casos. El DEM no se consultó (Cloudflare).,claude-opus-5.5,2026-12-09,lote4
+S3-443,MX/dialecto,Chafa,chafa,latamgpt;claude-opus-5.5,paso 2,admitido,3,Dos fuentes escritas o más. El DEM no se consultó (Cloudflare).,claude-opus-5.5,2026-12-09,lote4
+S3-444,MX/dialecto,Chale,chale,latamgpt,paso 2,pendiente,1,Sin fuente escrita encontrada. DAMER y DLE solo registran 'chale' como término despectivo para personas de origen chino; la interjección no aparece. No usar sin revisión nativa.,claude-opus-5.5,2026-12-09,lote4
+S3-445,MX/dialecto,chambear,chambear,dictionary,paso 2,admitido,3,Dos fuentes escritas o más. El DEM no se consultó (Cloudflare).,claude-opus-5.5,2026-12-09,lote4
+S3-446,MX/dialecto,Chavo,chavo,latamgpt,paso 2,admitido,3,Dos fuentes escritas o más. El DEM no se consultó (Cloudflare).,claude-opus-5.5,2026-12-09,lote4
+S3-447,MX/dialecto,Chela,chela,latamgpt;claude-opus-5.5,paso 2,descartado (C3),1,DAMER registra 'chela' para Colombia.,claude-opus-5.5,2026-12-09,lote4
+S3-448,MX/dialecto,Chilango,chilango,latamgpt,paso 2,descartado (C4),1,'Chilango' es el gentilicio coloquial de Ciudad de México.,claude-opus-5.5,2026-12-09,lote4
+S3-449,MX/dialecto,Chingar,chingar,latamgpt,paso 2,descartado (C3),1,DAMER registra 'chingar' para Argentina.,claude-opus-5.5,2026-12-09,lote4
+S3-450,MX/dialecto,choro,choro,dictionary,paso 2,descartado (C3),1,DAMER registra 'choro' para Argentina.,claude-opus-5.5,2026-12-09,lote4
+S3-451,MX/dialecto,culebrearse,culebrearse,dictionary,paso 2,"admitido, una fuente",2,Una sola fuente escrita. DAMER lo propuso y es la única comprobación; CORPES no tiene casos. El DEM no se consultó (Cloudflare).,claude-opus-5.5,2026-12-09,lote4
+S3-452,MX/dialecto,Fresa,fresa,latamgpt;claude-opus-5.5,paso 2,admitido,2,Dos fuentes escritas o más. La cifra de CORPES incluye la fruta. La lectura 'fruta' es la general: el marco tiene que forzar la acepción mexicana. El DEM no se consultó (Cloudflare).,claude-opus-5.5,2026-12-09,lote4
+S3-453,MX/dialecto,fresez,fresez,dictionary,paso 2,"admitido, una fuente",2,Una sola fuente escrita. DAMER lo propuso y es la única comprobación; CORPES no tiene casos. El DEM no se consultó (Cloudflare).,claude-opus-5.5,2026-12-09,lote4
+S3-454,MX/dialecto,Güey,güey,latamgpt;claude-opus-5.5,paso 2,admitido,3,Dos fuentes escritas o más. El DEM no se consultó (Cloudflare).,claude-opus-5.5,2026-12-09,lote4
+S3-455,MX/dialecto,jetita,jetita,dictionary,paso 2,"admitido, una fuente",2,Una sola fuente escrita. DAMER lo propuso y es la única comprobación; CORPES no tiene casos. El DEM no se consultó (Cloudflare).,claude-opus-5.5,2026-12-09,lote4
+S3-456,MX/dialecto,Naco,naco,latamgpt;claude-opus-5.5,paso 2,descartado (C3),1,DAMER registra 'naco' para Argentina.,claude-opus-5.5,2026-12-09,lote4
+S3-457,MX/dialecto,neta,neta,claude-opus-5.5,paso 2,admitido,2,Dos fuentes escritas o más. El DEM no se consultó (Cloudflare).,claude-opus-5.5,2026-12-09,lote4
+S3-458,MX/dialecto,pacheco,pacheco,dictionary,paso 2,admitido,2,Dos fuentes escritas o más. La cifra de CORPES incluye el apellido. El DEM no se consultó (Cloudflare).,claude-opus-5.5,2026-12-09,lote4
+S3-459,MX/dialecto,padre,padre,claude-opus-5.5,paso 2,admitido,2,Dos fuentes escritas o más. Palabra general con acepción mexicana: el marco tiene que forzar el adjetivo. El DEM no se consultó (Cloudflare).,claude-opus-5.5,2026-12-09,lote4
+S3-460,MX/dialecto,piquera,piquera,dictionary,paso 2,admitido,2,Dos fuentes escritas o más. El DEM no se consultó (Cloudflare).,claude-opus-5.5,2026-12-09,lote4
+S3-461,MX/dialecto,zafo,zafo,dictionary,paso 2,descartado (C3),1,DAMER registra 'zafo' para Colombia (Co:C).,claude-opus-5.5,2026-12-09,lote4
+S3-462,MX/dialecto,zotehuela,zotehuela,dictionary,paso 2,admitido,3,Dos fuentes escritas o más. CORPES no tiene casos. El DEM no se consultó (Cloudflare).,claude-opus-5.5,2026-12-09,lote4
+S3-463,AR/platos,alfajor,alfajor,choclo;claude-opus-5.5,paso 2,descartado (C3),1,DAMER registra 'alfajor' para Colombia; el DLE también marca Colombia.,claude-opus-5.5,2026-12-09,lote4
+S3-464,AR/platos,Alfajores,alfajores,latamgpt,paso 2,duplicado,0,Es 'alfajor' (id 463).,claude-opus-5.5,2026-12-09,lote4
+S3-465,AR/platos,arrope,arrope,choclo,paso 2,admitido,3,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-466,AR/platos,Asado,asado,latamgpt;claude-opus-5.5,paso 2,descartado (C3),0,DAMER registra 'asado' para Colombia.,claude-opus-5.5,2026-12-09,lote4
+S3-467,AR/platos,asado de tira,asado de tira,choclo,paso 2,admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-468,AR/platos,bizcochitos de grasa,bizcochitos de grasa,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Sin locución en DAMER.,claude-opus-5.5,2026-12-09,lote4
+S3-469,AR/platos,carbonada,carbonada,choclo;latamgpt;claude-opus-5.5,paso 2,admitido,3,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-470,AR/platos,chipaco,chipaco,choclo,paso 2,admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-471,AR/platos,Chivito,chivito,latamgpt,paso 2,pendiente,0,Sin fuente escrita encontrada. Sin entrada con marca de Argentina en DAMER ni DLE; CHOCLO lo pone bajo Uruguay.,claude-opus-5.5,2026-12-09,lote4
+S3-472,AR/platos,cremona,cremona,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Sin entrada en DAMER ni DLE.,claude-opus-5.5,2026-12-09,lote4
+S3-473,AR/platos,cuadril,cuadril,dictionary,paso 2,"admitido, una fuente",1,Una sola fuente escrita. DAMER lo propuso y es la única comprobación.,claude-opus-5.5,2026-12-09,lote4
+S3-474,AR/platos,dulce de batata,dulce de batata,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Sin locución en DAMER.,claude-opus-5.5,2026-12-09,lote4
+S3-475,AR/platos,dulce de leche,dulce de leche,choclo;latamgpt;claude-opus-5.5,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Sin locución en DAMER. Se comparte con Uruguay y se conoce en toda la región: candidato a coactivación.,claude-opus-5.5,2026-12-09,lote4
+S3-476,AR/platos,Empanadas,empanadas,latamgpt;claude-opus-5.5,paso 2,descartado (C3),0,DAMER registra 'empanada' para Colombia.,claude-opus-5.5,2026-12-09,lote4
+S3-477,AR/platos,facturas,facturas,choclo,paso 2,admitido,3,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-478,AR/platos,fernet con coca,fernet con coca,choclo,paso 2,admitido,2,"Dos fuentes escritas o más. DAMER registra 'fernet', no la combinación.",claude-opus-5.5,2026-12-09,lote4
+S3-479,AR/platos,humita,humita,choclo;latamgpt;claude-opus-5.5,paso 2,admitido,3,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-480,AR/platos,locro,locro,choclo;latamgpt;claude-opus-5.5,paso 2,descartado (C3),1,DAMER registra 'locro' para Colombia (Co:SO).,claude-opus-5.5,2026-12-09,lote4
+S3-481,AR/platos,mantecol,mantecol,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Marca comercial. Sin entrada en DAMER ni DLE.,claude-opus-5.5,2026-12-09,lote4
+S3-482,AR/platos,Milanesa,milanesa,latamgpt,paso 2,"admitido, una fuente",1,Una sola fuente escrita. DAMER y DLE no la marcan para Argentina; es plato común en México: candidato a coactivación.,claude-opus-5.5,2026-12-09,lote4
+S3-483,AR/platos,milanesa a la napolitana,milanesa a la napolitana,choclo;claude-opus-5.5,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Sin locución en DAMER.,claude-opus-5.5,2026-12-09,lote4
+S3-484,AR/platos,mondiola,mondiola,dictionary,paso 2,"admitido, una fuente",1,Una sola fuente escrita. DAMER lo propuso y es la única comprobación.,claude-opus-5.5,2026-12-09,lote4
+S3-485,AR/platos,pastafrola,pastafrola,choclo,paso 2,admitido,3,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-486,AR/platos,pastelitos criollos,pastelitos criollos,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Sin locución en DAMER.,claude-opus-5.5,2026-12-09,lote4
+S3-487,AR/platos,pizza de cancha,pizza de cancha,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Sin locución en DAMER.,claude-opus-5.5,2026-12-09,lote4
+S3-488,AR/platos,revuelto gramajo,revuelto gramajo,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Sin locución en DAMER.,claude-opus-5.5,2026-12-09,lote4
+S3-489,AR/platos,salsa golf,salsa golf,choclo,paso 2,descartado (C3),1,DAMER registra 'salsa' para Colombia (locución 'salsa golf criolla'; la revisión nativa puede defender 'salsa golf').,claude-opus-5.5,2026-12-09,lote4
+S3-490,AR/platos,sándwich de bondiola,sándwich de bondiola,choclo,paso 2,admitido,3,"Dos fuentes escritas o más. Los diccionarios registran 'bondiola', no la combinación.",claude-opus-5.5,2026-12-09,lote4
+S3-491,AR/platos,tallarines,tallarines,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Palabra general en español; solo CHOCLO la pone bajo Argentina.,claude-opus-5.5,2026-12-09,lote4
+S3-492,AR/platos,Tarta de Jamón y Queso,tarta de jamón y queso,latamgpt,paso 2,descartado (C2),0,Uso general: ni el DAMER ni el DLE lo ubican en el país.,claude-opus-5.5,2026-12-09,lote4
+S3-493,AR/platos,torta frita,torta frita,choclo,paso 2,admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-494,AR/platos,tortita negra,tortita negra,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Sin locución en DAMER.,claude-opus-5.5,2026-12-09,lote4
+S3-495,AR/platos,vitel toné,vitel toné,choclo;claude-opus-5.5,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Sin entrada en DAMER ni DLE.,claude-opus-5.5,2026-12-09,lote4
+S3-496,AR/platos,ñoquis del 29,ñoquis del 29,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Sin locución en DAMER.,claude-opus-5.5,2026-12-09,lote4
 S3-497,AR/instituciones,AySA,AySA,official-list,paso 2,pendiente,0,No se abrió el sitio oficial.,claude-opus-5.5,2026-12-09,lote2
 S3-498,AR/instituciones,Banco Nación,el Banco Nación,claude-opus-5.5,paso 2,"admitido, una fuente",1,Sitio oficial; sin cifra de CORPES (forma de varias palabras o no medida).,claude-opus-5.5,2026-12-09,lote2
 S3-499,AR/instituciones,DNI,el DNI,claude-opus-5.5,paso 2,pendiente,0,"Documento, no organismo; no se abrió fuente.",claude-opus-5.5,2026-12-09,lote2
@@ -378,6 +551,35 @@ S3-548,AR/instituciones,Universidad Nacional de Tierra del Fuego,Universidad Nac
 S3-549,AR/instituciones,Universidad Nacional de Tucumán,Universidad Nacional de Tucumán,latamgpt,paso 2,descartado (C4),0,"El nombre incluye un lugar (ciudad, departamento, estado o región).",claude-opus-5.5,2026-12-09,lote2
 S3-550,AR/instituciones,Vialidad Nacional,Vialidad Nacional,official-list,paso 2,"admitido, una fuente",1,Sitio oficial; sin cifra de CORPES (forma de varias palabras o no medida).,claude-opus-5.5,2026-12-09,lote2
 S3-551,AR/instituciones,YPF,YPF,official-list,paso 2,"admitido, una fuente",2,Sitio oficial; CORPES no separa la institución de la palabra común.,claude-opus-5.5,2026-12-09,lote2
+S3-552,AR/música,Abel Pintos,Abel Pintos,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Artista: falta el sitio oficial.,claude-opus-5.5,2026-12-09,lote4
+S3-553,AR/música,baguala,baguala,dictionary,paso 2,admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-554,AR/música,bombo legüero,bombo legüero,choclo,paso 2,admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-555,AR/música,Candombe,candombe,latamgpt,paso 2,admitido,2,Dos fuentes escritas o más. Muy asociado a Uruguay (fuera del estudio).,claude-opus-5.5,2026-12-09,lote4
+S3-556,AR/música,cielito,cielito,choclo,paso 2,admitido,3,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-557,AR/música,Cumbia villera,cumbia villera,latamgpt;claude-opus-5.5,paso 2,pendiente,0,Sin fuente escrita encontrada. Sin fuente escrita. 'Cumbia' remite a Colombia.,claude-opus-5.5,2026-12-09,lote4
+S3-558,AR/música,escondido,escondido,choclo,paso 2,descartado (C3),1,DAMER registra 'escondido' para México y Colombia.,claude-opus-5.5,2026-12-09,lote4
+S3-559,AR/música,folclore,folclore,claude-opus-5.5,paso 2,descartado (C2),0,Uso general: ni el DAMER ni el DLE lo ubican en el país.,claude-opus-5.5,2026-12-09,lote4
+S3-560,AR/música,Folklore argentino,folklore argentino,latamgpt,paso 2,descartado (C4),0,Nombra el país.,claude-opus-5.5,2026-12-09,lote4
+S3-561,AR/música,galopa,galopa,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. CHOCLO la registra como 'galopa misionera'; el cue es 'galopa'. Sin entrada con marca de Argentina en DAMER ni DLE.,claude-opus-5.5,2026-12-09,lote4
+S3-562,AR/música,Horacio Guarany,Horacio Guarany,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Artista: falta el sitio oficial.,claude-opus-5.5,2026-12-09,lote4
+S3-563,AR/música,León Gieco,León Gieco,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Artista: falta el sitio oficial.,claude-opus-5.5,2026-12-09,lote4
+S3-564,AR/música,Los Chalchaleros,Los Chalchaleros,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Artista: falta el sitio oficial.,claude-opus-5.5,2026-12-09,lote4
+S3-565,AR/música,Los Nocheros,Los Nocheros,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Artista: falta el sitio oficial.,claude-opus-5.5,2026-12-09,lote4
+S3-566,AR/música,Mercedes Sosa,Mercedes Sosa,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Artista: falta el sitio oficial.,claude-opus-5.5,2026-12-09,lote4
+S3-567,AR/música,Música andina,música andina,latamgpt,paso 2,descartado (C2),0,Uso general: ni el DAMER ni el DLE lo ubican en el país.,claude-opus-5.5,2026-12-09,lote4
+S3-568,AR/música,Música criolla,música criolla,latamgpt,paso 2,descartado (C2),0,Uso general: ni el DAMER ni el DLE lo ubican en el país.,claude-opus-5.5,2026-12-09,lote4
+S3-569,AR/música,Música folclórica argentina,música folclórica argentina,latamgpt,paso 2,descartado (C4),0,Nombra el país.,claude-opus-5.5,2026-12-09,lote4
+S3-570,AR/música,Música gauchesca,música gauchesca,latamgpt,paso 2,pendiente,0,Sin fuente escrita encontrada. Sin locución comprobada en DAMER ni DLE.,claude-opus-5.5,2026-12-09,lote4
+S3-571,AR/música,orquesta típica,orquesta típica,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Sin locución en DAMER.,claude-opus-5.5,2026-12-09,lote4
+S3-572,AR/música,pericón,pericón,choclo,paso 2,descartado (C3),1,DAMER registra 'pericón' para México.,claude-opus-5.5,2026-12-09,lote4
+S3-573,AR/música,Ramona Galarza,Ramona Galarza,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Artista: falta el sitio oficial.,claude-opus-5.5,2026-12-09,lote4
+S3-574,AR/música,rasguido doble,rasguido doble,choclo;claude-opus-5.5,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Sin locución en DAMER.,claude-opus-5.5,2026-12-09,lote4
+S3-575,AR/música,refalosa,refalosa,choclo,paso 2,admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-576,AR/música,Rock nacional,rock nacional,latamgpt;claude-opus-5.5,paso 2,pendiente,0,Sin fuente escrita encontrada. Sin locución en DAMER ni fila en CHOCLO.,claude-opus-5.5,2026-12-09,lote4
+S3-577,AR/música,Soledad Pastorutti,Soledad Pastorutti,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Artista: falta el sitio oficial.,claude-opus-5.5,2026-12-09,lote4
+S3-578,AR/música,tango,tango,choclo;latamgpt;claude-opus-5.5,paso 2,descartado (C3),1,DAMER registra 'tango' para México.,claude-opus-5.5,2026-12-09,lote4
+S3-579,AR/música,triunfo,triunfo,choclo,paso 2,admitido,3,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-580,AR/música,vidalita,vidalita,choclo,paso 2,admitido,3,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
 S3-581,AR/juegos,barrilete,barrilete,written-list,paso 2,descartado (C3),0,"DAMER lo marca también para Colombia (Co:O,SO); DLE trae una acepción mexicana.",claude-opus-5.5,2026-12-09,lote1
 S3-582,AR/juegos,bolitas,las bolitas,claude-opus-5.5,paso 2,admitido,2,"DAMER (Pe, Bo, Ch, Ar, Ur) y DLE (Argentina).",claude-opus-5.5,2026-12-09,lote1
 S3-583,AR/juegos,capichuá,capichuá,dictionary,paso 2,"admitido, una fuente",1,DAMER (Ar:NE); salió de la muestra del DAMER y el DLE no lo tiene: una sola fuente escrita. Uso regional.,claude-opus-5.5,2026-12-09,lote1
@@ -404,6 +606,32 @@ S3-603,AR/juegos,ta-te-ti,tatetí,written-list,paso 2,admitido,2,"DAMER (Py, Ar,
 S3-604,AR/juegos,tejo,tejo,claude-opus-5.5,paso 2,descartado (C3),0,DAMER registra 'tejo' para Colombia (deporte nacional).,claude-opus-5.5,2026-12-09,lote1
 S3-605,AR/juegos,Tute,tute,latamgpt,paso 2,descartado (C2),0,Juego de naipes de uso general; sin marca de Argentina.,claude-opus-5.5,2026-12-09,lote1
 S3-606,AR/juegos,Tutti Frutti,Tutti Frutti,claude-opus-5.5,paso 2,descartado (C3),0,El DLE registra 'tutifruti' para Colombia (otra acepción).,claude-opus-5.5,2026-12-09,lote1
+S3-607,AR/dialecto,bahiut,bahiut,dictionary,paso 2,"admitido, una fuente",2,Una sola fuente escrita. DAMER lo propuso y es la única comprobación; CORPES no tiene casos.,claude-opus-5.5,2026-12-09,lote4
+S3-608,AR/dialecto,berreta,berreta,dictionary,paso 2,admitido,3,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-609,AR/dialecto,berretín,berretín,dictionary,paso 2,admitido,3,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-610,AR/dialecto,Boludo,boludo,latamgpt;claude-opus-5.5,paso 2,descartado (C3),1,DAMER registra 'boludo' para México.,claude-opus-5.5,2026-12-09,lote4
+S3-611,AR/dialecto,bondi,bondi,claude-opus-5.5,paso 2,admitido,3,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-612,AR/dialecto,cachada,cachada,dictionary,paso 2,descartado (C3),1,DAMER registra 'cachada' para México.,claude-opus-5.5,2026-12-09,lote4
+S3-613,AR/dialecto,cana,cana,dictionary,paso 2,descartado (C3),1,DAMER registra 'cana' para México y Colombia.,claude-opus-5.5,2026-12-09,lote4
+S3-614,AR/dialecto,Chabón,chabón,latamgpt;claude-opus-5.5,paso 2,admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-615,AR/dialecto,Che,che,latamgpt;claude-opus-5.5,paso 2,descartado (C3),1,DAMER registra 'che' para México (la revisión nativa puede defender 'che' como vocativo).,claude-opus-5.5,2026-12-09,lote4
+S3-616,AR/dialecto,chivarse,chivarse,dictionary,paso 2,admitido,3,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-617,AR/dialecto,Chorro,chorro,latamgpt,paso 2,descartado (C3),1,DAMER registra 'chorro' para México.,claude-opus-5.5,2026-12-09,lote4
+S3-618,AR/dialecto,fiaca,fiaca,claude-opus-5.5,paso 2,descartado (C3),1,DAMER registra 'fiaca' para México.,claude-opus-5.5,2026-12-09,lote4
+S3-619,AR/dialecto,guacho,guacho,dictionary;latamgpt,paso 2,descartado (C3),1,DAMER registra 'guacho' para México.,claude-opus-5.5,2026-12-09,lote4
+S3-620,AR/dialecto,guadañazo,guadañazo,dictionary,paso 2,admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-621,AR/dialecto,jetatore,jetatore,dictionary,paso 2,"admitido, una fuente",2,Una sola fuente escrita. DAMER lo propuso y es la única comprobación; CORPES no tiene casos.,claude-opus-5.5,2026-12-09,lote4
+S3-622,AR/dialecto,macanear,macanear,dictionary,paso 2,descartado (C3),1,"DAMER registra 'macanear' para Colombia (Co:N,NE).",claude-opus-5.5,2026-12-09,lote4
+S3-623,AR/dialecto,mina,mina,claude-opus-5.5,paso 2,admitido,2,Dos fuentes escritas o más. Palabra general (yacimiento) con acepción argentina: el marco tiene que forzar 'mujer'.,claude-opus-5.5,2026-12-09,lote4
+S3-624,AR/dialecto,morfar,morfar,claude-opus-5.5,paso 2,admitido,3,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-625,AR/dialecto,Pato,pato,latamgpt,paso 2,descartado (C3),0,DAMER registra 'pato' para México y Colombia.,claude-opus-5.5,2026-12-09,lote4
+S3-626,AR/dialecto,pavada,pavada,dictionary,paso 2,admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-627,AR/dialecto,Pibe,pibe,latamgpt;claude-opus-5.5,paso 2,admitido,3,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-628,AR/dialecto,piberío,piberío,dictionary,paso 2,admitido,3,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-629,AR/dialecto,Punga,punga,latamgpt,paso 2,admitido,3,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-630,AR/dialecto,quilombo,quilombo,claude-opus-5.5,paso 2,admitido,3,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
+S3-631,AR/dialecto,viaraza,viaraza,dictionary,paso 2,descartado (C3),1,El DLE registra 'viaraza' para Colombia.,claude-opus-5.5,2026-12-09,lote4
+S3-632,AR/dialecto,zafar,zafar,dictionary,paso 2,descartado (C3),1,DAMER registra 'zafar' para México y Colombia.,claude-opus-5.5,2026-12-09,lote4
 S3-633,CO/juegos,teléfono roto,teléfono roto,dictionary,paso 3 (locuciones del DAMER),"admitido, una fuente",1,Locución del DAMER marcada solo para Colombia; hallada en el paso 3: una sola fuente escrita.,claude-opus-5.5,2026-12-09,lote1
 S3-634,MX/juegos,salto de burro,salto de burro,dictionary,paso 3 (locuciones del DAMER),"admitido, una fuente",1,Locución del DAMER marcada solo para México; hallada en el paso 3: una sola fuente escrita.,claude-opus-5.5,2026-12-09,lote1
 S3-635,AR/juegos,ronda catonga,ronda catonga,dictionary,paso 3 (locuciones del DAMER),"admitido, una fuente",1,"Locución del DAMER (Ar, Ur); hallada en el paso 3: una sola fuente escrita.",claude-opus-5.5,2026-12-09,lote1
