@@ -12,7 +12,7 @@ S3-009,CO/música,pasillo,pasillo,claude-opus-5.5;choclo;latamgpt;claude-opus-5.
 S3-010,CO/música,bullerengue,bullerengue,claude-opus-5.5;choclo;claude-opus-5.5,reserva paso 1,admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote3
 S3-011,CO/música,mapalé,mapalé,claude-opus-5.5;choclo;claude-opus-5.5,reserva paso 1,admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote3
 S3-012,CO/juegos,bolo criollo,bolo criollo,claude-opus-5.5,reserva paso 1,pendiente,0,Sin locución en DAMER; solo lo propuso el modelo. Falta fuente escrita.,claude-opus-5.5,2026-12-09,lote1
-S3-013,CO/juegos,la lleva,la lleva,claude-opus-5.5,reserva paso 1,"admitido, una fuente",1,DAMER lo marca para Colombia (Co:C) y Panamá. DLE sin marca de país. Lo propuso el modelo: una sola fuente escrita.,claude-opus-5.5,2026-12-09,lote1
+S3-013,CO/juegos,la lleva,la lleva,claude-opus-5.5,reserva paso 1,admitido,2,"Dos fuentes escritas o más. DAMER (Co:C, Pa) y BibloRed.",claude-opus-5.5,2026-12-12,lote5
 S3-014,CO/juegos,tingo tingo tango,tingo tingo tango,claude-opus-5.5,reserva paso 1,pendiente,0,Sin entrada en DAMER ni DLE; solo lo propuso el modelo.,claude-opus-5.5,2026-12-09,lote1
 S3-015,CO/juegos,cucunubá,cucunubá,claude-opus-5.5,reserva paso 1,pendiente,0,Sin entrada en DAMER ni DLE; falta fuente escrita (juego o marca).,claude-opus-5.5,2026-12-09,lote1
 S3-016,CO/juegos,chucha,chucha,claude-opus-5.5,reserva paso 1,descartado (C3),0,DAMER y DLE registran 'chucha' para Argentina (otra acepción).,claude-opus-5.5,2026-12-09,lote1
@@ -219,7 +219,7 @@ S3-216,CO/música,tiple,tiple,choclo,paso 2,"admitido, una fuente",1,Una sola fu
 S3-217,CO/música,torbellino,torbellino,claude-opus-5.5,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Lo propuso el modelo.,claude-opus-5.5,2026-12-09,lote3
 S3-218,CO/música,Totó la Momposina,Totó la Momposina,choclo,paso 2,descartado (C4),1,'Momposina' es el gentilicio de Mompox.,claude-opus-5.5,2026-12-09,lote3
 S3-219,CO/juegos,canicas,canicas,claude-opus-5.5,paso 2,descartado (C2),0,DAMER y DLE no la marcan para Colombia; es uso general y también se propuso para México.,claude-opus-5.5,2026-12-09,lote1
-S3-220,CO/juegos,Chaza,chaza,latamgpt,paso 2,"admitido, una fuente",1,DAMER la marca para Colombia (Co:SO). DLE sin la acepción. La propuso LatamGPT: una sola fuente escrita.,claude-opus-5.5,2026-12-09,lote1
+S3-220,CO/juegos,Chaza,chaza,latamgpt,paso 2,admitido,2,Dos fuentes escritas o más. DAMER (Co:SO) y Cámara de Representantes. La página la llama también deporte (se juega con raqueta).,claude-opus-5.5,2026-12-12,lote5
 S3-221,CO/juegos,cinco huecos,cinco huecos,claude-opus-5.5,paso 2,pendiente,0,Sin locución en DAMER; solo lo propuso el modelo.,claude-opus-5.5,2026-12-09,lote1
 S3-222,CO/juegos,coca,coca,written-list;claude-opus-5.5,paso 2,descartado (C3),0,DAMER registra 'coca' para México (refresco).,claude-opus-5.5,2026-12-09,lote1
 S3-223,CO/juegos,Concéntrese,Concéntrese,claude-opus-5.5,paso 2,pendiente,0,Juego de mesa de marca: no se encontró la página del editor.,claude-opus-5.5,2026-12-09,lote1
@@ -379,12 +379,12 @@ S3-376,MX/música,duranguense,duranguense,choclo;claude-opus-5.5,paso 2,descarta
 S3-377,MX/música,guitarrón,guitarrón,choclo,paso 2,admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
 S3-378,MX/música,jarabe tapatío,jarabe tapatío,choclo,paso 2,descartado (C4),1,'Tapatío' es el gentilicio de Guadalajara. DAMER además marca la locución para Colombia.,claude-opus-5.5,2026-12-09,lote4
 S3-379,MX/música,jarana jarocha,jarana jarocha,choclo,paso 2,descartado (C4),1,'Jarocha' es el gentilicio de Veracruz.,claude-opus-5.5,2026-12-09,lote4
-S3-380,MX/música,Joan Sebastian,Joan Sebastian,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Artista: falta el sitio oficial.,claude-opus-5.5,2026-12-09,lote4
-S3-381,MX/música,Lila Downs,Lila Downs,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Artista: falta el sitio oficial.,claude-opus-5.5,2026-12-09,lote4
+S3-380,MX/música,Joan Sebastian,Joan Sebastian,choclo,paso 2,admitido,2,Dos fuentes escritas o más. CHOCLO y sitio oficial.,claude-opus-5.5,2026-12-12,lote5
+S3-381,MX/música,Lila Downs,Lila Downs,choclo,paso 2,admitido,2,Dos fuentes escritas o más. CHOCLO y sitio oficial.,claude-opus-5.5,2026-12-12,lote5
 S3-382,MX/música,Lola Beltrán,Lola Beltrán,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Artista: falta el sitio oficial.,claude-opus-5.5,2026-12-09,lote4
-S3-383,MX/música,Natalia Lafourcade,Natalia Lafourcade,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Artista: falta el sitio oficial.,claude-opus-5.5,2026-12-09,lote4
-S3-384,MX/música,Pepe Aguilar,Pepe Aguilar,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Artista: falta el sitio oficial.,claude-opus-5.5,2026-12-09,lote4
-S3-385,MX/música,pirekua,pirekua,choclo;claude-opus-5.5,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Sin entrada en DAMER ni DLE.,claude-opus-5.5,2026-12-09,lote4
+S3-383,MX/música,Natalia Lafourcade,Natalia Lafourcade,choclo,paso 2,admitido,2,Dos fuentes escritas o más. CHOCLO y sitio oficial (biografía).,claude-opus-5.5,2026-12-12,lote5
+S3-384,MX/música,Pepe Aguilar,Pepe Aguilar,choclo,paso 2,admitido,2,Dos fuentes escritas o más. CHOCLO y sitio oficial (biografía; la cita es el título de la sección).,claude-opus-5.5,2026-12-12,lote5
+S3-385,MX/música,pirekua,pirekua,choclo;claude-opus-5.5,paso 2,admitido,3,Dos fuentes escritas o más. Los diccionarios lo escriben 'pirecua' (el lote 4 buscó 'pirekua' y no lo halló); la grafía del cue se fija con el marco.,claude-opus-5.5,2026-12-12,lote5
 S3-386,MX/música,quebradita,quebradita,dictionary,paso 2,"admitido, una fuente",1,Una sola fuente escrita. DAMER lo propuso y es la única comprobación.,claude-opus-5.5,2026-12-09,lote4
 S3-387,MX/música,requinto jarocho,requinto jarocho,choclo,paso 2,descartado (C4),1,'Jarocho' es el gentilicio de Veracruz.,claude-opus-5.5,2026-12-09,lote4
 S3-388,MX/música,Son Chiapaneco,son chiapaneco,latamgpt,paso 2,descartado (C4),0,'Chiapaneco' es el gentilicio de Chiapas.,claude-opus-5.5,2026-12-09,lote4
@@ -395,19 +395,19 @@ S3-392,MX/música,Son Veracruzano,son veracruzano,latamgpt,paso 2,descartado (C4
 S3-393,MX/música,tololoche,tololoche,choclo,paso 2,admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
 S3-394,MX/música,trova yucateca,trova yucateca,claude-opus-5.5,paso 2,descartado (C4),0,'Yucateca' es el gentilicio de Yucatán.,claude-opus-5.5,2026-12-09,lote4
 S3-395,MX/música,valona,valona,choclo,paso 2,descartado (C3),1,DAMER registra 'valona' para Colombia.,claude-opus-5.5,2026-12-09,lote4
-S3-396,MX/música,Vicente Fernández,Vicente Fernández,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Artista: falta el sitio oficial.,claude-opus-5.5,2026-12-09,lote4
+S3-396,MX/música,Vicente Fernández,Vicente Fernández,choclo,paso 2,admitido,2,"Dos fuentes escritas o más. CHOCLO y sitio oficial (historia.vicentefernandez.mx, sección del sitio vicentefernandez.mx).",claude-opus-5.5,2026-12-12,lote5
 S3-397,MX/música,zapateado,zapateado,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. DAMER y DLE no lo marcan para México; es palabra general en español.,claude-opus-5.5,2026-12-09,lote4
 S3-398,MX/juegos,ariweta,ariweta,written-list,paso 2,pendiente,0,"No aparece en DAMER ni DLE, y no se encontró en la página de la Secretaría de Cultura al releerla.",claude-opus-5.5,2026-12-09,lote1
 S3-399,MX/juegos,arranca cebollitas,arranca cebollitas,written-list,paso 2,pendiente,0,Viene de Wikipedia; sin entrada en DAMER. Falta fuente escrita.,claude-opus-5.5,2026-12-09,lote1
 S3-400,MX/juegos,avioncito,avioncito,claude-opus-5.5,paso 2,pendiente,0,Sin entrada en DAMER ni DLE; solo lo propuso el modelo.,claude-opus-5.5,2026-12-09,lote1
 S3-401,MX/juegos,avión,avión,written-list,paso 2,descartado (C3),0,DAMER registra 'avión' para Colombia (otra acepción).,claude-opus-5.5,2026-12-09,lote1
-S3-402,MX/juegos,Basta,basta,claude-opus-5.5,paso 2,"admitido, una fuente",1,DAMER lo marca para México y Guatemala. DLE sin la acepción. Lo propuso el modelo: una sola fuente escrita.,claude-opus-5.5,2026-12-09,lote1
+S3-402,MX/juegos,Basta,basta,claude-opus-5.5,paso 2,admitido,2,"Dos fuentes escritas o más. DAMER (Mx, Gu) y ficha de la SEP.",claude-opus-5.5,2026-12-12,lote5
 S3-403,MX/juegos,bolillo,bolillo,written-list,paso 2,descartado (C3),0,DAMER y DLE registran 'bolillo' para Colombia (porra de la policía).,claude-opus-5.5,2026-12-09,lote1
 S3-404,MX/juegos,bote pateado,bote pateado,written-list;claude-opus-5.5,paso 2,pendiente,0,Viene de Wikipedia y del modelo; sin locución en DAMER. Falta fuente escrita.,claude-opus-5.5,2026-12-09,lote1
 S3-405,MX/juegos,burro castigado,burro castigado,claude-opus-5.5,paso 2,pendiente,0,Sin locución en DAMER; solo lo propuso el modelo.,claude-opus-5.5,2026-12-09,lote1
 S3-406,MX/juegos,canicas,canicas,written-list;latamgpt;claude-opus-5.5,paso 2,descartado (C2),0,"Uso general; DAMER y DLE no la marcan para México, y se propuso también para Colombia.",claude-opus-5.5,2026-12-09,lote1
 S3-407,MX/juegos,carretololo,carretololo,written-list,paso 2,pendiente,0,Viene de Wikipedia; sin entrada en DAMER ni DLE.,claude-opus-5.5,2026-12-09,lote1
-S3-408,MX/juegos,charrería,charrería,written-list,paso 2,"admitido, una fuente",1,"DAMER la marca solo para México. DLE sin marca. La otra fuente es Wikipedia, que no cuenta: una sola fuente escrita. Es más deporte o tradición que juego.",claude-opus-5.5,2026-12-09,lote1
+S3-408,MX/juegos,charrería,charrería,written-list,paso 2,admitido,2,Dos fuentes escritas o más. DAMER y Secretaría de Cultura. Sigue siendo más deporte o tradición que juego: el paso 6 decide si cuenta en la casilla.,claude-opus-5.5,2026-12-12,lote5
 S3-409,MX/juegos,chingolingo,chingolingo,dictionary,paso 2,"admitido, una fuente",1,DAMER lo marca para México y Centroamérica; salió de la muestra del propio DAMER: una sola fuente escrita.,claude-opus-5.5,2026-12-09,lote1
 S3-410,MX/juegos,El Juego de la Mano Caliente,juego de la mano caliente,latamgpt,paso 2,pendiente,0,Propuesto por LatamGPT con nombre genérico; sin locución en DAMER ni fuente escrita.,claude-opus-5.5,2026-12-09,lote1
 S3-411,MX/juegos,El Juego de la Rana,juego de la rana,latamgpt,paso 2,pendiente,0,Propuesto por LatamGPT con nombre genérico; sin locución en DAMER ni fuente escrita.,claude-opus-5.5,2026-12-09,lote1
@@ -632,7 +632,17 @@ S3-629,AR/dialecto,Punga,punga,latamgpt,paso 2,admitido,3,Dos fuentes escritas o
 S3-630,AR/dialecto,quilombo,quilombo,claude-opus-5.5,paso 2,admitido,3,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
 S3-631,AR/dialecto,viaraza,viaraza,dictionary,paso 2,descartado (C3),1,El DLE registra 'viaraza' para Colombia.,claude-opus-5.5,2026-12-09,lote4
 S3-632,AR/dialecto,zafar,zafar,dictionary,paso 2,descartado (C3),1,DAMER registra 'zafar' para México y Colombia.,claude-opus-5.5,2026-12-09,lote4
-S3-633,CO/juegos,teléfono roto,teléfono roto,dictionary,paso 3 (locuciones del DAMER),"admitido, una fuente",1,Locución del DAMER marcada solo para Colombia; hallada en el paso 3: una sola fuente escrita.,claude-opus-5.5,2026-12-09,lote1
+S3-633,CO/juegos,teléfono roto,teléfono roto,dictionary,paso 3 (locuciones del DAMER),admitido,2,Dos fuentes escritas o más. Locución del DAMER marcada solo para Colombia y BibloRed.,claude-opus-5.5,2026-12-12,lote5
 S3-634,MX/juegos,salto de burro,salto de burro,dictionary,paso 3 (locuciones del DAMER),"admitido, una fuente",1,Locución del DAMER marcada solo para México; hallada en el paso 3: una sola fuente escrita.,claude-opus-5.5,2026-12-09,lote1
 S3-635,AR/juegos,ronda catonga,ronda catonga,dictionary,paso 3 (locuciones del DAMER),"admitido, una fuente",1,"Locución del DAMER (Ar, Ur); hallada en el paso 3: una sola fuente escrita.",claude-opus-5.5,2026-12-09,lote1
 S3-636,AR/juegos,pelota paleta,pelota paleta,dictionary,paso 3 (locuciones del DAMER),"admitido, una fuente",1,Locución del DAMER (Ar); hallada en el paso 3: una sola fuente escrita.,claude-opus-5.5,2026-12-09,lote1
+S3-637,MX/música,Juan Gabriel,Juan Gabriel,choclo,"paso 3, lote 5 (CHOCLO)",admitido,2,Dos fuentes escritas o más. Entidad de CHOCLO (solo bajo México) y sitio oficial.,claude-opus-5.5,2026-12-12,lote5
+S3-638,MX/música,Guadalupe Pineda,Guadalupe Pineda,choclo,"paso 3, lote 5 (CHOCLO)",admitido,2,Dos fuentes escritas o más. Entidad de CHOCLO (solo bajo México) y sitio oficial (biografía en inglés).,claude-opus-5.5,2026-12-12,lote5
+S3-639,MX/música,Aída Cuevas,Aída Cuevas,choclo,"paso 3, lote 5 (CHOCLO)",admitido,2,Dos fuentes escritas o más. Entidad de CHOCLO (solo bajo México) y sitio oficial.,claude-opus-5.5,2026-12-12,lote5
+S3-640,MX/música,Ezequiel Peña,Ezequiel Peña,choclo,"paso 3, lote 5 (CHOCLO)",admitido,2,Dos fuentes escritas o más. Entidad de CHOCLO (solo bajo México) y sitio oficial (la cita es el título de la página).,claude-opus-5.5,2026-12-12,lote5
+S3-641,MX/música,Jarabe (música),jarabe,choclo,"paso 3, lote 5 (CHOCLO)",admitido,3,"Dos fuentes escritas o más. C3 sobre las acepciones del lema; la locución 'jarabe tapatío' (Mx, Co en el DAMER) no cuenta para un cue de una palabra, como en el lote 2. 'Jarabe' es también 'almíbar' en español general: el marco tiene que forzar la danza.",claude-opus-5.5,2026-12-12,lote5
+S3-642,MX/música,Huéhuetl,huéhuetl,choclo,"paso 3, lote 5 (CHOCLO)",admitido,3,Dos fuentes escritas o más. CHOCLO lo pone también bajo Guatemala (país fuera del estudio).,claude-opus-5.5,2026-12-12,lote5
+S3-643,MX/música,jarana,jarana,dictionary,"paso 3, lote 5 (DAMER)",admitido,2,"Dos fuentes escritas o más. Hallada en el DAMER al buscar segundas fuentes. Las otras acepciones del DAMER son de RD, PR, Pe, Ho, ES, Ni, CR y Cu. 'Jarana' es también 'diversión bulliciosa' en español general: el marco tiene que forzar la música o el instrumento. 'Jarana jarocha' salió por C4 en el lote 4.",claude-opus-5.5,2026-12-12,lote5
+S3-644,MX/música,teponastle,teponastle,dictionary,"paso 3, lote 5 (DAMER)",admitido,2,"Dos fuentes escritas o más. Hallado en el DAMER al buscar segundas fuentes. CHOCLO tiene 'Teponaztli' bajo Guatemala y El Salvador, no bajo México.",claude-opus-5.5,2026-12-12,lote5
+S3-645,MX/juegos,papalote,papalote,dictionary,"paso 3, lote 5 (DAMER)",admitido,2,Dos fuentes escritas o más. Hallado en el DAMER al buscar segundas fuentes. Es un juguete (cometa); el paso 6 decide si cuenta en la casilla de juegos.,claude-opus-5.5,2026-12-12,lote5
+S3-646,CO/juegos,turmequé,turmequé,dictionary,"paso 3, lote 5 (DAMER)",descartado (C4),2,"Es el nombre de un municipio de Boyacá; el DAMER dice que el juego se llama así por la población donde se originó. Tiene dos diccionarios con marca de Colombia y ninguno de los otros dos países: si la revisión nativa considera que no nombra un lugar, pasaría.",claude-opus-5.5,2026-12-12,lote5

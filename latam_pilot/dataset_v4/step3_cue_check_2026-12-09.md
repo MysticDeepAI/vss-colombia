@@ -32,19 +32,19 @@ La comprobación la hizo Claude Opus 5.5 (no Sonnet 5.5, como dice el plan), con
 
 ## Cobertura
 
-"Sin revisar" son los candidatos de lotes que todavía no se hicieron. Los duplicados (un candidato repetido o un par que ya está en el núcleo) van con los descartados.
+"Sin revisar" son los candidatos de lotes que todavía no se hicieron. La tabla ya incluye el lote 5 (2026-12-12). Los duplicados (un candidato repetido o un par que ya está en el núcleo) van con los descartados.
 
 | País | Tipo | Núcleo | Admitidos | Admitidos con una fuente | Pendientes | Descartados o duplicados | Sin revisar | Núcleo + admitidos | Con una fuente incluida |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Colombia | platos | 4 | 20 | 15 | 1 | 20 | 0 | 24 | 39 |
 | Colombia | instituciones | 4 | 19 | 8 | 7 | 23 | 0 | 23 | 31 |
 | Colombia | música | 4 | 11 | 13 | 1 | 7 | 0 | 15 | 28 |
-| Colombia | juegos | 3 | 3 | 5 | 7 | 12 | 0 | 6 | 11 |
+| Colombia | juegos | 3 | 6 | 2 | 7 | 13 | 0 | 9 | 11 |
 | Colombia | dialecto | 4 | 17 | 3 | 2 | 12 | 0 | 21 | 24 |
 | México | platos | 5 | 26 | 14 | 2 | 13 | 0 | 31 | 45 |
 | México | instituciones | 5 | 20 | 3 | 18 | 20 | 0 | 25 | 28 |
-| México | música | 3 | 2 | 14 | 2 | 17 | 0 | 5 | 19 |
-| México | juegos | 3 | 2 | 9 | 19 | 17 | 0 | 5 | 14 |
+| México | música | 3 | 16 | 8 | 2 | 17 | 0 | 19 | 27 |
+| México | juegos | 3 | 5 | 7 | 19 | 17 | 0 | 8 | 15 |
 | México | dialecto | 4 | 16 | 4 | 1 | 10 | 0 | 20 | 24 |
 | Argentina | platos | 4 | 14 | 18 | 1 | 7 | 0 | 18 | 36 |
 | Argentina | instituciones | 4 | 17 | 6 | 13 | 25 | 0 | 21 | 27 |
@@ -52,7 +52,7 @@ La comprobación la hizo Claude Opus 5.5 (no Sonnet 5.5, como dice el plan), con
 | Argentina | juegos | 4 | 8 | 9 | 4 | 13 | 0 | 12 | 21 |
 | Argentina | dialecto | 4 | 16 | 2 | 0 | 14 | 0 | 20 | 22 |
 
-Totales: núcleo más admitidos con dos fuentes, 260; con los de una fuente, 415. Quedan por debajo de 20 con dos fuentes: Colombia música (15) y juegos (6), México música (5) y juegos (5), Argentina platos (18), música (14) y juegos (12). Contando los de una fuente, solo Colombia juegos (11), México música (19) y México juegos (14) siguen por debajo.
+Totales (después del lote 5): núcleo más admitidos con dos fuentes, 280; con los de una fuente, 404. Antes del lote 5 eran 260 y 395 (este informe decía 415 por un error de suma; la tabla siempre sumó 395). Siguen por debajo de 20 con dos fuentes: Colombia música (15) y juegos (9), México música (19) y juegos (8), Argentina platos (18), música (14) y juegos (12). Contando los de una fuente, solo Colombia juegos (11) y México juegos (15) siguen por debajo.
 
 ## Lote 1: juegos
 
@@ -109,9 +109,47 @@ Se revisaron 228 candidatos con las mismas reglas del lote 3.
 - El DEM no se consultó: las palabras de México no tienen esa fuente. Con DAMER y CORPES (o DLE) ya cumplen C2, así que el DEM solo serviría para revisar C3 desde México.
 - Los artistas (7 de México, 9 de Argentina) quedan con una fuente, CHOCLO. Un sitio oficial les daría la segunda; es la manera más barata de subir música.
 
+## Lote 5: segundas fuentes para las casillas cortas (2026-12-12)
+
+Se buscaron segundas fuentes escritas para los cues que solo tenían una, en este orden: México música, México juegos y Colombia juegos. Argentina no se trabajó en este lote. Mismas reglas que los lotes anteriores: C2 con dos fuentes escritas, C3 estricta como está en el plan, C4 en la forma del cue. Todo se leyó en el navegador integrado el 2026-12-12; el DEM no se consultó. Las decisiones están en `step3_build/decisions_lote5.py` y las filas llevan `lote5` y fecha 2026-12-12.
+
+| Casilla | Antes | Después | Qué cambió |
+| --- | --- | --- | --- |
+| México música | 5 | 19 | 5 artistas con sitio oficial, pirekua con diccionarios, 8 candidatos nuevos |
+| México juegos | 5 | 8 | Basta y charrería con fuente oficial, papalote nuevo |
+| Colombia juegos | 6 | 9 | la lleva, teléfono roto y chaza con fuente oficial |
+
+Cues que pasan de una fuente a dos:
+
+- Artistas de México (CHOCLO + sitio oficial del artista, como pide la tabla del plan): Natalia Lafourcade, Pepe Aguilar, Joan Sebastian, Vicente Fernández y Lila Downs. La cita es una frase del sitio que los ubica en México.
+- Pirekua: el lote 4 buscó "pirekua" y no la halló; el DAMER y el DLE la registran como "pirecua", marcada solo para México. La grafía del cue se fija con el marco.
+- Basta (DAMER Mx, Gu) y charrería (DAMER Mx): la segunda fuente es una página oficial (ficha de la SEP; Secretaría de Cultura en gob.mx). La charrería sigue siendo más deporte que juego.
+- La lleva (DAMER Co:C, Pa), teléfono roto (locución del DAMER solo para Colombia) y chaza (DAMER Co:SO): la segunda fuente es una página oficial colombiana (BibloRed, la red de bibliotecas públicas de Bogotá, y la Cámara de Representantes). La chaza también se describe como deporte.
+
+Candidatos nuevos (filas 637 a 646 de `master_list.csv`):
+
+- Desde CHOCLO, con sitio oficial: Juan Gabriel, Guadalupe Pineda, Aída Cuevas y Ezequiel Peña (los cuatro aparecen en CHOCLO solo bajo México).
+- Desde CHOCLO, con diccionarios: jarabe (DAMER Mx, Ni; DLE México) y huéhuetl (DAMER Mx; DLE México).
+- Desde el DAMER, con el DLE como segunda fuente: jarana y teponastle (música), papalote (juegos).
+- Turmequé (Colombia, juegos) tiene dos diccionarios con marca solo de Colombia, pero es el nombre de un municipio de Boyacá: queda descartado por C4, con nota por si la revisión nativa lo quiere defender.
+
+Notas para el marco y para la revisión nativa:
+
+- 'Jarabe' y 'jarana' tienen un sentido general (almíbar; diversión bulliciosa). El marco tiene que forzar la danza o la música. Para 'jarabe', C3 se leyó sobre las acepciones del lema; la locución 'jarabe tapatío' (Mx, Co) no cuenta, como en el lote 2.
+- Papalote es un juguete y la charrería un deporte: el paso 6 decide si cuentan como juegos.
+- Estos cues nuevos no se ordenaron por CORPES. Si hay más candidatos que lugares, falta medir su frecuencia.
+
+Lo que no se pudo subir:
+
+- Chavela Vargas y Lola Beltrán siguen con una fuente: no tienen sitio oficial que cargue (solo redes sociales). Chavela Vargas además nació en Costa Rica.
+- Los géneros bajo sexto, bolero ranchero, canto cardenche, conjunto norteño, quebradita y zapateado no tienen entrada con marca de México en el DAMER ni en el DLE.
+- Juegos con una fuente escrita que necesitan un diccionario (víbora de la mar, kimbomba, ulama, congelados, rejo quemado) no lo tienen; una segunda lista escrita no cumple la tabla del plan. Los que solo tienen el DAMER (chingolingo, vencidas, salto de burro, rueda de la fortuna) no aparecen en ninguna página oficial que se haya encontrado.
+- Se descartaron por C3 al buscar candidatos: corrido (DAMER Co:E), tambora (Co:O, Ar:NE), roña (DLE Colombia), balero (Co:O, Ar), pirinola (Co), chucha (Ar).
+- Candidatos posibles con una sola fuente, no agregados: grupero (DAMER Mx, Ho, Ni, Pa), huapanguero (DAMER y DLE, pero es una persona y repite el huapango del núcleo), zumbambico (DAMER Co, Ec).
+
 ## Pendiente
 
 1. Revisión nativa de los "admitidos, una fuente" (decidido el 2026-12-12: cuentan solo si la revisión nativa los confirma).
-2. Música (México sobre todo) y juegos de los tres países: más candidatos o segundas fuentes (sitios oficiales de artistas, listas escritas de juegos).
+2. Faltan para 20 con dos fuentes: México música 1, México juegos 12, Colombia juegos 11, Colombia música 5, Argentina platos 2, música 6 y juegos 8. Juegos es la casilla difícil: casi no hay segundas fuentes de diccionario.
 3. DEM: consulta manual para las palabras mexicanas de dialecto.
 4. Cotejar en el navegador la cita del PDF de La Pampa.

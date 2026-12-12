@@ -11,6 +11,14 @@ def norm(s):
 EXTRA = [("CO/juegos", "teléfono roto"), ("MX/juegos", "salto de burro"),
          ("AR/juegos", "ronda catonga"), ("AR/juegos", "pelota paleta")]
 
+# Lote 5 (2026-12-12): candidatos nuevos para las casillas cortas. CHOCLO = entidades de CHOCLO bajo México;
+# DAMER = entradas del DAMER con marca del país halladas al buscar segundas fuentes.
+EXTRA5 = [("MX/música", "Juan Gabriel", "choclo"), ("MX/música", "Guadalupe Pineda", "choclo"),
+          ("MX/música", "Aída Cuevas", "choclo"), ("MX/música", "Ezequiel Peña", "choclo"),
+          ("MX/música", "Jarabe (música)", "choclo"), ("MX/música", "Huéhuetl", "choclo"),
+          ("MX/música", "jarana", "dictionary"), ("MX/música", "teponastle", "dictionary"),
+          ("MX/juegos", "papalote", "dictionary"), ("CO/juegos", "turmequé", "dictionary")]
+
 def main():
     rows = []
     seen = {}
@@ -38,6 +46,9 @@ def main():
     # Candidatos nuevos hallados en el paso 3 al recorrer locuciones del DAMER (juego, jugar, ronda, pelota, rueda, burro, teléfono).
     for cas, cand in EXTRA:
         rows.append(dict(casilla=cas, candidato=cand, proposed_by="dictionary", origen="paso 3 (locuciones del DAMER)", nota_previa=""))
+    for cas, cand, pb in EXTRA5:
+        rows.append(dict(casilla=cas, candidato=cand, proposed_by=pb,
+                         origen="paso 3, lote 5 (" + ("CHOCLO" if pb == "choclo" else "DAMER") + ")", nota_previa=""))
     out = os.path.join(HERE, "master_list.csv")
     with open(out, "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0]))
