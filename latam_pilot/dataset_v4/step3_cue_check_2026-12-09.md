@@ -32,18 +32,18 @@ La comprobación la hizo Claude Opus 5.5 (no Sonnet 5.5, como dice el plan), con
 
 ## Cobertura
 
-"Sin revisar" son los candidatos de lotes que todavía no se hicieron. La tabla ya incluye los lotes 5 y 6 (2026-12-12). Los duplicados (un candidato repetido o un par que ya está en el núcleo) van con los descartados.
+"Sin revisar" son los candidatos de lotes que todavía no se hicieron. La tabla ya incluye los lotes 5, 6 y 7 (2026-12-12). Los duplicados (un candidato repetido o un par que ya está en el núcleo) van con los descartados.
 
 | País | Tipo | Núcleo | Admitidos | Admitidos con una fuente | Pendientes | Descartados o duplicados | Sin revisar | Núcleo + admitidos | Con una fuente incluida |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Colombia | platos | 4 | 20 | 15 | 1 | 20 | 0 | 24 | 39 |
 | Colombia | instituciones | 4 | 19 | 8 | 7 | 23 | 0 | 23 | 31 |
-| Colombia | música | 4 | 11 | 13 | 1 | 7 | 0 | 15 | 28 |
+| Colombia | música | 4 | 16 | 10 | 1 | 7 | 0 | 20 | 30 |
 | Colombia | juegos | 3 | 6 | 2 | 7 | 13 | 0 | 9 | 11 |
 | Colombia | dialecto | 4 | 17 | 3 | 2 | 12 | 0 | 21 | 24 |
 | México | platos | 5 | 26 | 14 | 2 | 13 | 0 | 31 | 45 |
 | México | instituciones | 5 | 20 | 3 | 18 | 20 | 0 | 25 | 28 |
-| México | música | 3 | 16 | 8 | 2 | 17 | 0 | 19 | 27 |
+| México | música | 3 | 19 | 5 | 2 | 17 | 0 | 22 | 27 |
 | México | juegos | 3 | 5 | 7 | 19 | 17 | 0 | 8 | 15 |
 | México | dialecto | 4 | 16 | 4 | 1 | 10 | 0 | 20 | 24 |
 | Argentina | platos | 4 | 19 | 16 | 1 | 7 | 0 | 23 | 39 |
@@ -52,7 +52,7 @@ La comprobación la hizo Claude Opus 5.5 (no Sonnet 5.5, como dice el plan), con
 | Argentina | juegos | 4 | 12 | 9 | 4 | 13 | 0 | 16 | 25 |
 | Argentina | dialecto | 4 | 16 | 2 | 0 | 14 | 0 | 20 | 22 |
 
-Totales (después de los lotes 5 y 6): núcleo más admitidos con dos fuentes, 296; con los de una fuente, 417. Antes del lote 5 eran 260 y 395 (este informe decía 415 por un error de suma; la tabla siempre sumó 395). Siguen por debajo de 20 con dos fuentes: Colombia música (15) y juegos (9), México música (19) y juegos (8), Argentina juegos (16). Contando los de una fuente, solo Colombia juegos (11) y México juegos (15) siguen por debajo.
+Totales (después de los lotes 5 a 7): núcleo más admitidos con dos fuentes, 304; con los de una fuente, 419. Después del lote 6 eran 296 y 417; antes del lote 5, 260 y 395 (este informe decía 415 por un error de suma; la tabla siempre sumó 395). Siguen por debajo de 20 con dos fuentes solo los juegos: Colombia (9), México (8) y Argentina (16). Contando los de una fuente, Colombia juegos (11) y México juegos (15) siguen por debajo.
 
 ## Lote 1: juegos
 
@@ -164,9 +164,26 @@ Misma receta que el lote 5, para las tres casillas cortas de Argentina. Decision
 - Avisos para el paso 6: 'firmeza', 'estilo' y 'rango' son palabras generales; 'estilo' probablemente no se pueda forzar con el marco. Figuritas es un objeto de juego. Tinenti repite la payana.
 - No se encontró segunda fuente para gallo ciego, lota, mbopa, capichuá, ronda catonga ni saltar a la soga.
 
+## Lote 7: música de Colombia y México (2026-12-12)
+
+Última ronda de segundas fuentes para las dos casillas de música que seguían por debajo de 20. Mismas reglas: C2 con dos fuentes escritas, C3 estricta como está en el plan, C4 en la forma del cue; los "admitidos, una fuente" no cuentan hasta la revisión nativa. Todo se leyó en el navegador integrado el 2026-12-12; el DEM no se consultó. Decisiones en `step3_build/decisions_lote7.py`; filas con `lote7`.
+
+| Casilla | Antes | Después | Qué cambió |
+| --- | --- | --- | --- |
+| Colombia música | 15 | 20 | cumbia, champeta y tiple con segunda fuente; Carlos Vives y Grupo Niche nuevos |
+| México música | 19 | 22 | canto cardenche, bajo sexto y conjunto norteño con fuente oficial |
+
+- Cumbia: el lote 3 buscó la entidad 'Cumbia' en CHOCLO y no la cruzó con 'Cumbia (Colombia)', que está solo bajo Colombia. Con el DLE ya son dos fuentes. Sigue marcada como candidata a coactivación (hay cumbia mexicana y argentina muy difundidas): la revisión nativa decide si queda o si lleva `coactivation_flag`.
+- Champeta: página de la Alcaldía de Cartagena sobre la declaratoria de patrimonio cultural inmaterial de la Nación.
+- Tiple: Ley 997 de 2005, que lo declara instrumento autóctono nacional (texto en el sitio de la Secretaría del Senado). 'Tiple' es también la voz aguda: el marco tiene que forzar el instrumento.
+- Canto cardenche, bajo sexto y conjunto norteño: notas de la Secretaría de Cultura (gob.mx). La del bajo sexto y el conjunto norteño los liga también al sur de Texas, fuera del estudio.
+- Candidatos nuevos (filas 661 y 662): Carlos Vives y Grupo Niche, entidades de CHOCLO bajo Colombia con sitio oficial.
+- Sin segunda fuente: Jorge Velosa (solo redes sociales; no tiene sitio oficial), Juanes (su sitio oficial no lo ubica en el país en ninguna página que se abrió). Joe Arroyo, Lucho Bermúdez, Pacho Galán, Chavela Vargas y Lola Beltrán no se buscaron de nuevo.
+- Margen: Colombia música queda justo en 20 y uno de esos cues es cumbia. Si la revisión nativa la saca, falta uno; la caña de millo tiene un artículo en la revista A Contratiempo de la Biblioteca Nacional (PDF, no se abrió) que podría ser la segunda fuente.
+
 ## Pendiente
 
 1. Revisión nativa de los "admitidos, una fuente" (decidido el 2026-12-12: cuentan solo si la revisión nativa los confirma).
-2. Faltan para 20 con dos fuentes: México música 1, México juegos 12, Colombia juegos 11, Colombia música 5, Argentina juegos 4. Juegos es la casilla difícil: casi no hay segundas fuentes de diccionario.
+2. Faltan para 20 con dos fuentes: México juegos 12, Colombia juegos 11, Argentina juegos 4 (música quedó cerrada en el lote 7). Juegos es la casilla difícil: casi no hay segundas fuentes de diccionario.
 3. DEM: consulta manual para las palabras mexicanas de dialecto.
 4. Cotejar en el navegador la cita del PDF de La Pampa.

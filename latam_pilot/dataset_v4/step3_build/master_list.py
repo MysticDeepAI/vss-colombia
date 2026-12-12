@@ -29,6 +29,9 @@ EXTRA6 = [("AR/juegos", "tinenti", "dictionary"), ("AR/juegos", "figurita", "dic
           ("AR/platos", "achura", "dictionary"), ("AR/platos", "chinchulín", "dictionary"),
           ("AR/platos", "matambre", "dictionary")]
 
+# Lote 7 (2026-12-12): música de Colombia. Entidades de CHOCLO bajo Colombia con sitio oficial.
+EXTRA7 = [("CO/música", "Carlos Vives", "choclo"), ("CO/música", "Grupo Niche", "choclo")]
+
 def main():
     rows = []
     seen = {}
@@ -56,7 +59,7 @@ def main():
     # Candidatos nuevos hallados en el paso 3 al recorrer locuciones del DAMER (juego, jugar, ronda, pelota, rueda, burro, teléfono).
     for cas, cand in EXTRA:
         rows.append(dict(casilla=cas, candidato=cand, proposed_by="dictionary", origen="paso 3 (locuciones del DAMER)", nota_previa=""))
-    for lote, extra in (("5", EXTRA5), ("6", EXTRA6)):
+    for lote, extra in (("5", EXTRA5), ("6", EXTRA6), ("7", EXTRA7)):
         for cas, cand, pb in extra:
             rows.append(dict(casilla=cas, candidato=cand, proposed_by=pb,
                              origen=f"paso 3, lote {lote} (" + ("CHOCLO" if pb == "choclo" else "DAMER") + ")", nota_previa=""))

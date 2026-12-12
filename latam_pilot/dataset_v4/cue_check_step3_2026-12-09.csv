@@ -1,5 +1,5 @@
 cand_id,casilla,candidato,forma_cue,proposed_by,origen,estado,fuentes_c2,motivo,verificado_por,fecha,lote
-S3-000,CO/música,champeta,champeta,claude-opus-5.5;choclo;latamgpt;claude-opus-5.5,reserva paso 1,"admitido, una fuente",1,Una sola fuente escrita. DAMER y DLE no tienen 'champeta'.,claude-opus-5.5,2026-12-09,lote3
+S3-000,CO/música,champeta,champeta,claude-opus-5.5;choclo;latamgpt;claude-opus-5.5,reserva paso 1,admitido,2,Dos fuentes escritas o más. CHOCLO y página de la Alcaldía de Cartagena (declaratoria de patrimonio cultural inmaterial de la Nación).,claude-opus-5.5,2026-12-12,lote7
 S3-001,CO/juegos,bolirana,bolirana,claude-opus-5.5,reserva paso 1,pendiente,0,Sin entrada en DAMER ni DLE; solo lo propuso el modelo. Falta fuente escrita.,claude-opus-5.5,2026-12-09,lote1
 S3-002,MX/música,norteño,norteño,claude-opus-5.5;latamgpt;claude-opus-5.5,reserva paso 1,descartado (C2),0,Uso general: ni el DAMER ni el DLE lo ubican en el país.,claude-opus-5.5,2026-12-09,lote4
 S3-003,MX/juegos,Maratón (juego de mesa),Maratón,claude-opus-5.5,reserva paso 1,pendiente,0,"Juego de mesa de marca (Novelty); no se encontró la página del editor, solo tiendas.",claude-opus-5.5,2026-12-09,lote1
@@ -199,7 +199,7 @@ S3-196,CO/música,carranga,carranga,choclo;claude-opus-5.5,paso 2,admitido,2,Dos
 S3-197,CO/música,caña de millo,caña de millo,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Sin locución en DAMER.,claude-opus-5.5,2026-12-09,lote3
 S3-198,CO/música,chicha maya,chicha maya,dictionary,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Salió de la muestra del DAMER. 'Maya' puede evocar México: revisar con el marco.,claude-opus-5.5,2026-12-09,lote3
 S3-199,CO/música,chirimía,chirimía,choclo;claude-opus-5.5,paso 2,admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote3
-S3-200,CO/música,Cumbia,cumbia,latamgpt;claude-opus-5.5,paso 2,"admitido, una fuente",1,Una sola fuente escrita. La cumbia tiene versiones mexicana y argentina muy difundidas: candidata a coactivación aunque los diccionarios no las registren.,claude-opus-5.5,2026-12-09,lote3
+S3-200,CO/música,Cumbia,cumbia,latamgpt;claude-opus-5.5,paso 2,admitido,2,"Dos fuentes escritas o más. DLE y CHOCLO (entidad 'Cumbia (Colombia)', solo bajo Colombia; el lote 3 no la había cruzado porque buscó 'Cumbia'). Sigue la nota del lote 3: la cumbia tiene versiones mexicana y argentina muy difundidas, candidata a coactivación; la revisión nativa decide.",claude-opus-5.5,2026-12-12,lote7
 S3-201,CO/música,cumbión,cumbión,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Sin entrada en DAMER ni DLE.,claude-opus-5.5,2026-12-09,lote3
 S3-202,CO/música,danza del garabato,danza del garabato,dictionary,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Salió de la muestra del DAMER.,claude-opus-5.5,2026-12-09,lote3
 S3-203,CO/música,galerón,galerón,choclo,paso 2,descartado (C3),1,DAMER registra 'galerón' para México.,claude-opus-5.5,2026-12-09,lote3
@@ -215,7 +215,7 @@ S3-212,CO/música,rajaleña,rajaleña,choclo,paso 2,admitido,2,Dos fuentes escri
 S3-213,CO/música,Rock al Parque,Rock al Parque,choclo,paso 2,admitido,2,"Dos fuentes escritas o más. Festival distrital de Bogotá; el rock no es colombiano, el festival sí.",claude-opus-5.5,2026-12-09,lote3
 S3-214,CO/música,salsa choke,salsa choke,claude-opus-5.5,paso 2,pendiente,0,Sin fuente escrita encontrada. Sin locución en DAMER; lo propuso el modelo.,claude-opus-5.5,2026-12-09,lote3
 S3-215,CO/música,sanjuanero,sanjuanero,choclo,paso 2,descartado (C3),1,DAMER registra 'sanjuanero' para México (Mx:S).,claude-opus-5.5,2026-12-09,lote3
-S3-216,CO/música,tiple,tiple,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. DAMER no tiene la acepción colombiana; el DLE no marca país.,claude-opus-5.5,2026-12-09,lote3
+S3-216,CO/música,tiple,tiple,choclo,paso 2,admitido,2,Dos fuentes escritas o más. CHOCLO y Ley 997 de 2005 (texto en el sitio de la Secretaría del Senado). 'Tiple' es también la voz aguda en español general: el marco tiene que forzar el instrumento.,claude-opus-5.5,2026-12-12,lote7
 S3-217,CO/música,torbellino,torbellino,claude-opus-5.5,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Lo propuso el modelo.,claude-opus-5.5,2026-12-09,lote3
 S3-218,CO/música,Totó la Momposina,Totó la Momposina,choclo,paso 2,descartado (C4),1,'Momposina' es el gentilicio de Mompox.,claude-opus-5.5,2026-12-09,lote3
 S3-219,CO/juegos,canicas,canicas,claude-opus-5.5,paso 2,descartado (C2),0,DAMER y DLE no la marcan para Colombia; es uso general y también se propuso para México.,claude-opus-5.5,2026-12-09,lote1
@@ -366,13 +366,13 @@ S3-363,MX/instituciones,Universidad Autónoma de Yucatán (UADY),Universidad Aut
 S3-364,MX/instituciones,Universidad Autónoma de Zacatecas (UAZ),Universidad Autónoma de Zacatecas (UAZ),latamgpt,paso 2,descartado (C4),0,"El nombre incluye un lugar (ciudad, departamento, estado o región).",claude-opus-5.5,2026-12-09,lote2
 S3-365,MX/instituciones,Universidad Autónoma Metropolitana (UAM),la UAM,latamgpt,paso 2,pendiente,0,No se abrió el sitio oficial.,claude-opus-5.5,2026-12-09,lote2
 S3-366,MX/instituciones,Universidad Nacional Autónoma de México (UNAM),Universidad Nacional Autónoma de México (UNAM),latamgpt,paso 2,duplicado,0,Es la UNAM (id 352); el nombre largo además falla C4.,claude-opus-5.5,2026-12-09,lote2
-S3-367,MX/música,bajo sexto,bajo sexto,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Sin locución en DAMER.,claude-opus-5.5,2026-12-09,lote4
+S3-367,MX/música,bajo sexto,bajo sexto,choclo,paso 2,admitido,2,Dos fuentes escritas o más. CHOCLO y nota de la Secretaría de Cultura. La nota lo liga también al sur de Texas (fuera del estudio).,claude-opus-5.5,2026-12-12,lote7
 S3-368,MX/música,Banda,banda,latamgpt,paso 2,descartado (C3),0,El DLE registra 'banda' para Colombia.,claude-opus-5.5,2026-12-09,lote4
 S3-369,MX/música,bolero ranchero,bolero ranchero,choclo;claude-opus-5.5,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Sin locución en DAMER.,claude-opus-5.5,2026-12-09,lote4
-S3-370,MX/música,canto cardenche,canto cardenche,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Sin locución en DAMER.,claude-opus-5.5,2026-12-09,lote4
+S3-370,MX/música,canto cardenche,canto cardenche,choclo,paso 2,admitido,2,"Dos fuentes escritas o más. CHOCLO y nota de la Secretaría de Cultura. La cita nombra Durango, pero el cue ('canto cardenche') no: pasa C4.",claude-opus-5.5,2026-12-12,lote7
 S3-371,MX/música,Chavela Vargas,Chavela Vargas,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Artista: falta el sitio oficial.,claude-opus-5.5,2026-12-09,lote4
 S3-372,MX/música,chilena,chilena,claude-opus-5.5,paso 2,descartado (C4),0,'Chilena' es el gentilicio de Chile.,claude-opus-5.5,2026-12-09,lote4
-S3-373,MX/música,conjunto norteño,conjunto norteño,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Sin locución en DAMER. 'Norteño' no nombra un lugar concreto: pasa C4.,claude-opus-5.5,2026-12-09,lote4
+S3-373,MX/música,conjunto norteño,conjunto norteño,choclo,paso 2,admitido,2,Dos fuentes escritas o más. CHOCLO y la misma nota de la Secretaría de Cultura que el bajo sexto. 'Norteño' no nombra un lugar concreto (lote 4); la nota liga el conjunto también al sur de Texas.,claude-opus-5.5,2026-12-12,lote7
 S3-374,MX/música,Cumbia,cumbia,latamgpt,paso 2,descartado (C3),0,El DLE registra 'cumbia' para Colombia.,claude-opus-5.5,2026-12-09,lote4
 S3-375,MX/música,cumbia sonidera,cumbia sonidera,claude-opus-5.5,paso 2,pendiente,0,Sin fuente escrita encontrada. Sin fuente escrita. 'Cumbia' remite a Colombia (id 374).,claude-opus-5.5,2026-12-09,lote4
 S3-376,MX/música,duranguense,duranguense,choclo;claude-opus-5.5,paso 2,descartado (C4),1,'Duranguense' es el gentilicio de Durango.,claude-opus-5.5,2026-12-09,lote4
@@ -660,3 +660,5 @@ S3-657,AR/música,Huella (danza),huella,choclo,"paso 3, lote 6 (CHOCLO)",descart
 S3-658,AR/platos,achura,achuras,dictionary,"paso 3, lote 6 (DAMER)",admitido,2,Dos fuentes escritas o más. Hallado al buscar segundas fuentes. En Argentina se usa en plural.,claude-opus-5.5,2026-12-12,lote6
 S3-659,AR/platos,chinchulín,chinchulines,dictionary,"paso 3, lote 6 (DAMER)",admitido,2,Dos fuentes escritas o más. Hallado al buscar segundas fuentes. Las otras acepciones del DAMER son de El Salvador.,claude-opus-5.5,2026-12-12,lote6
 S3-660,AR/platos,matambre,matambre,dictionary,"paso 3, lote 6 (DAMER)",admitido,2,Dos fuentes escritas o más. Hallado al buscar segundas fuentes. Las otras acepciones del DAMER son de Argentina y Honduras.,claude-opus-5.5,2026-12-12,lote6
+S3-661,CO/música,Carlos Vives,Carlos Vives,choclo,"paso 3, lote 7 (CHOCLO)",admitido,2,Dos fuentes escritas o más. Entidad de CHOCLO y sitio oficial (portada; la página /biografia/ da 404).,claude-opus-5.5,2026-12-12,lote7
+S3-662,CO/música,Grupo Niche,Grupo Niche,choclo,"paso 3, lote 7 (CHOCLO)",admitido,2,Dos fuentes escritas o más. Entidad de CHOCLO y sitio oficial. 'Grupo' es palabra general; el cue es el nombre completo.,claude-opus-5.5,2026-12-12,lote7
