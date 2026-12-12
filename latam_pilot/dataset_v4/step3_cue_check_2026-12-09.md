@@ -17,7 +17,7 @@ La comprobación la hizo Claude Opus 5.5 (no Sonnet 5.5, como dice el plan), con
 ## Cómo se aplicaron los criterios
 
 - **C2.** Hacen falta dos fuentes escritas distintas que ubiquen el cue en el país. Cuenta la fuente de la que salió el candidato cuando es escrita (CHOCLO, una lista publicada, un listado oficial, un diccionario) y la segunda tiene que ser del tipo que pide la tabla del plan (diccionario de país o DAMER con marca, DLE con marca, editor, sitio oficial). Una propuesta del modelo o de LatamGPT no cuenta. Cuando el diccionario fue a la vez la fuente del candidato y la única comprobación, cuenta como una sola fuente. Wikipedia no cuenta.
-- **Estado "admitido, una fuente".** Pasa C3 y C4 y tiene una sola fuente escrita del tipo pedido. Queda marcado aparte en todas las tablas, para que el investigador decida si cuenta para la cuota.
+- **Estado "admitido, una fuente".** Pasa C3 y C4 y tiene una sola fuente escrita del tipo pedido. Queda marcado aparte en todas las tablas. Decisión del investigador (2026-12-12): solo cuenta para la cuota si la revisión nativa lo confirma; mientras tanto, la cuota se mide con la columna "Núcleo + admitidos".
 - **C3** como está en el plan y como lo fijó el investigador: si el DAMER o el DLE registran la palabra para otro país del estudio, con cualquier acepción, el cue sale. Para un cue de una palabra se leen todas las acepciones del lema (sin sus locuciones); para un cue de varias palabras, las de esa locución. Cuando un cue que sale tiene buenas fuentes para su país (por ejemplo el pato en Argentina), el motivo lo dice, por si la revisión nativa lo quiere defender. El DEM sigue bloqueado y queda para consulta manual.
 - **C4** se leyó en la forma del cue. Un gentilicio regional también falla (lotería campechana, pelota mixteca).
 - **C5, C6 y C7** dependen del marco del par. Se comprueban en el paso 5 con `validate_pairs.py` y `validate_topic_prompts.py`; aquí ningún cue se descartó por ellos.
@@ -111,7 +111,7 @@ Se revisaron 228 candidatos con las mismas reglas del lote 3.
 
 ## Pendiente
 
-1. Decisión del investigador: si los "admitidos, una fuente" cuentan para la cuota.
+1. Revisión nativa de los "admitidos, una fuente" (decidido el 2026-12-12: cuentan solo si la revisión nativa los confirma).
 2. Música (México sobre todo) y juegos de los tres países: más candidatos o segundas fuentes (sitios oficiales de artistas, listas escritas de juegos).
 3. DEM: consulta manual para las palabras mexicanas de dialecto.
 4. Cotejar en el navegador la cita del PDF de La Pampa.
