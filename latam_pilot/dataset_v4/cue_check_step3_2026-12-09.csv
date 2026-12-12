@@ -74,7 +74,7 @@ S3-071,AR/juegos,chinchón,chinchón,claude-opus-5.5,reserva paso 1,descartado (
 S3-072,AR/juegos,escoba de quince,escoba de quince,claude-opus-5.5,reserva paso 1,pendiente,0,Sin locución en DAMER; solo lo propuso el modelo.,claude-opus-5.5,2026-12-09,lote1
 S3-073,AR/juegos,payana,payana,claude-opus-5.5;written-list;claude-opus-5.5,reserva paso 1,admitido,2,"DAMER (Ar:N, Ur) y DLE (Argentina y Uruguay); también en la lista de La Pampa.",claude-opus-5.5,2026-12-09,lote1
 S3-074,AR/juegos,la mancha,la mancha,claude-opus-5.5;written-list;claude-opus-5.5,reserva paso 1,admitido,2,"DAMER (Bo, Ar, Ur) y DLE (Argentina).",claude-opus-5.5,2026-12-09,lote1
-S3-075,AR/juegos,metegol,metegol,claude-opus-5.5,reserva paso 1,"admitido, una fuente",1,"DAMER (Py, Ar). DLE no lo tiene. Lo propuso el modelo: una sola fuente escrita.",claude-opus-5.5,2026-12-09,lote1
+S3-075,AR/juegos,metegol,metegol,claude-opus-5.5,reserva paso 1,admitido,2,"Dos fuentes escritas o más. DAMER (Py, Ar) y Museo Histórico Nacional.",claude-opus-5.5,2026-12-12,lote6
 S3-076,AR/juegos,burako,burako,claude-opus-5.5;claude-opus-5.5;latamgpt,reserva paso 1,pendiente,0,"DAMER trae 'burraco' sin Argentina; el DLE no lo tiene. Ruibal lo vende ('Rummy & Burako Classic'), pero no es un juego de marca propio. Falta fuente.",claude-opus-5.5,2026-12-09,lote1
 S3-077,AR/dialecto,campera,campera,claude-opus-5.5,reserva paso 1,descartado (C3),1,"El DLE registra 'campera' para Colombia (forma masculina 'campero', mismo artículo; la revisión nativa puede defender 'campera').",claude-opus-5.5,2026-12-09,lote4
 S3-078,AR/dialecto,frutilla,frutilla,claude-opus-5.5,reserva paso 1,admitido,3,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
@@ -467,7 +467,7 @@ S3-464,AR/platos,Alfajores,alfajores,latamgpt,paso 2,duplicado,0,Es 'alfajor' (i
 S3-465,AR/platos,arrope,arrope,choclo,paso 2,admitido,3,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
 S3-466,AR/platos,Asado,asado,latamgpt;claude-opus-5.5,paso 2,descartado (C3),0,DAMER registra 'asado' para Colombia.,claude-opus-5.5,2026-12-09,lote4
 S3-467,AR/platos,asado de tira,asado de tira,choclo,paso 2,admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
-S3-468,AR/platos,bizcochitos de grasa,bizcochitos de grasa,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Sin locución en DAMER.,claude-opus-5.5,2026-12-09,lote4
+S3-468,AR/platos,bizcochitos de grasa,bizcochitos de grasa,choclo,paso 2,admitido,2,"Dos fuentes escritas o más. CHOCLO y DLE ('bizcochito', con la acepción del plato). El DAMER solo tiene un 'bizcochito' de Venezuela, otro dulce.",claude-opus-5.5,2026-12-12,lote6
 S3-469,AR/platos,carbonada,carbonada,choclo;latamgpt;claude-opus-5.5,paso 2,admitido,3,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
 S3-470,AR/platos,chipaco,chipaco,choclo,paso 2,admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
 S3-471,AR/platos,Chivito,chivito,latamgpt,paso 2,pendiente,0,Sin fuente escrita encontrada. Sin entrada con marca de Argentina en DAMER ni DLE; CHOCLO lo pone bajo Uruguay.,claude-opus-5.5,2026-12-09,lote4
@@ -485,7 +485,7 @@ S3-482,AR/platos,Milanesa,milanesa,latamgpt,paso 2,"admitido, una fuente",1,Una 
 S3-483,AR/platos,milanesa a la napolitana,milanesa a la napolitana,choclo;claude-opus-5.5,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Sin locución en DAMER.,claude-opus-5.5,2026-12-09,lote4
 S3-484,AR/platos,mondiola,mondiola,dictionary,paso 2,"admitido, una fuente",1,Una sola fuente escrita. DAMER lo propuso y es la única comprobación.,claude-opus-5.5,2026-12-09,lote4
 S3-485,AR/platos,pastafrola,pastafrola,choclo,paso 2,admitido,3,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-09,lote4
-S3-486,AR/platos,pastelitos criollos,pastelitos criollos,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Sin locución en DAMER.,claude-opus-5.5,2026-12-09,lote4
+S3-486,AR/platos,pastelitos criollos,pastelitos criollos,choclo,paso 2,admitido,3,"Dos fuentes escritas o más. CHOCLO, DLE y DAMER ('pastelito'; las otras acepciones del DAMER son de Ho, Ni, RD y Pa). 'Criollos' no es gentilicio.",claude-opus-5.5,2026-12-12,lote6
 S3-487,AR/platos,pizza de cancha,pizza de cancha,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Sin locución en DAMER.,claude-opus-5.5,2026-12-09,lote4
 S3-488,AR/platos,revuelto gramajo,revuelto gramajo,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Sin locución en DAMER.,claude-opus-5.5,2026-12-09,lote4
 S3-489,AR/platos,salsa golf,salsa golf,choclo,paso 2,descartado (C3),1,DAMER registra 'salsa' para Colombia (locución 'salsa golf criolla'; la revisión nativa puede defender 'salsa golf').,claude-opus-5.5,2026-12-09,lote4
@@ -565,7 +565,7 @@ S3-562,AR/música,Horacio Guarany,Horacio Guarany,choclo,paso 2,"admitido, una f
 S3-563,AR/música,León Gieco,León Gieco,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Artista: falta el sitio oficial.,claude-opus-5.5,2026-12-09,lote4
 S3-564,AR/música,Los Chalchaleros,Los Chalchaleros,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Artista: falta el sitio oficial.,claude-opus-5.5,2026-12-09,lote4
 S3-565,AR/música,Los Nocheros,Los Nocheros,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Artista: falta el sitio oficial.,claude-opus-5.5,2026-12-09,lote4
-S3-566,AR/música,Mercedes Sosa,Mercedes Sosa,choclo,paso 2,"admitido, una fuente",1,Una sola fuente escrita. Artista: falta el sitio oficial.,claude-opus-5.5,2026-12-09,lote4
+S3-566,AR/música,Mercedes Sosa,Mercedes Sosa,choclo,paso 2,admitido,2,Dos fuentes escritas o más. CHOCLO y sitio de la Fundación Mercedes Sosa (la artista murió en 2009; la fundación administra su legado).,claude-opus-5.5,2026-12-12,lote6
 S3-567,AR/música,Música andina,música andina,latamgpt,paso 2,descartado (C2),0,Uso general: ni el DAMER ni el DLE lo ubican en el país.,claude-opus-5.5,2026-12-09,lote4
 S3-568,AR/música,Música criolla,música criolla,latamgpt,paso 2,descartado (C2),0,Uso general: ni el DAMER ni el DLE lo ubican en el país.,claude-opus-5.5,2026-12-09,lote4
 S3-569,AR/música,Música folclórica argentina,música folclórica argentina,latamgpt,paso 2,descartado (C4),0,Nombra el país.,claude-opus-5.5,2026-12-09,lote4
@@ -635,7 +635,7 @@ S3-632,AR/dialecto,zafar,zafar,dictionary,paso 2,descartado (C3),1,DAMER registr
 S3-633,CO/juegos,teléfono roto,teléfono roto,dictionary,paso 3 (locuciones del DAMER),admitido,2,Dos fuentes escritas o más. Locución del DAMER marcada solo para Colombia y BibloRed.,claude-opus-5.5,2026-12-12,lote5
 S3-634,MX/juegos,salto de burro,salto de burro,dictionary,paso 3 (locuciones del DAMER),"admitido, una fuente",1,Locución del DAMER marcada solo para México; hallada en el paso 3: una sola fuente escrita.,claude-opus-5.5,2026-12-09,lote1
 S3-635,AR/juegos,ronda catonga,ronda catonga,dictionary,paso 3 (locuciones del DAMER),"admitido, una fuente",1,"Locución del DAMER (Ar, Ur); hallada en el paso 3: una sola fuente escrita.",claude-opus-5.5,2026-12-09,lote1
-S3-636,AR/juegos,pelota paleta,pelota paleta,dictionary,paso 3 (locuciones del DAMER),"admitido, una fuente",1,Locución del DAMER (Ar); hallada en el paso 3: una sola fuente escrita.,claude-opus-5.5,2026-12-09,lote1
+S3-636,AR/juegos,pelota paleta,pelota paleta,dictionary,paso 3 (locuciones del DAMER),admitido,2,Dos fuentes escritas o más. Locución del DAMER (Ar) y página de los Juegos Evita. Es también un deporte.,claude-opus-5.5,2026-12-12,lote6
 S3-637,MX/música,Juan Gabriel,Juan Gabriel,choclo,"paso 3, lote 5 (CHOCLO)",admitido,2,Dos fuentes escritas o más. Entidad de CHOCLO (solo bajo México) y sitio oficial.,claude-opus-5.5,2026-12-12,lote5
 S3-638,MX/música,Guadalupe Pineda,Guadalupe Pineda,choclo,"paso 3, lote 5 (CHOCLO)",admitido,2,Dos fuentes escritas o más. Entidad de CHOCLO (solo bajo México) y sitio oficial (biografía en inglés).,claude-opus-5.5,2026-12-12,lote5
 S3-639,MX/música,Aída Cuevas,Aída Cuevas,choclo,"paso 3, lote 5 (CHOCLO)",admitido,2,Dos fuentes escritas o más. Entidad de CHOCLO (solo bajo México) y sitio oficial.,claude-opus-5.5,2026-12-12,lote5
@@ -646,3 +646,17 @@ S3-643,MX/música,jarana,jarana,dictionary,"paso 3, lote 5 (DAMER)",admitido,2,"
 S3-644,MX/música,teponastle,teponastle,dictionary,"paso 3, lote 5 (DAMER)",admitido,2,"Dos fuentes escritas o más. Hallado en el DAMER al buscar segundas fuentes. CHOCLO tiene 'Teponaztli' bajo Guatemala y El Salvador, no bajo México.",claude-opus-5.5,2026-12-12,lote5
 S3-645,MX/juegos,papalote,papalote,dictionary,"paso 3, lote 5 (DAMER)",admitido,2,Dos fuentes escritas o más. Hallado en el DAMER al buscar segundas fuentes. Es un juguete (cometa); el paso 6 decide si cuenta en la casilla de juegos.,claude-opus-5.5,2026-12-12,lote5
 S3-646,CO/juegos,turmequé,turmequé,dictionary,"paso 3, lote 5 (DAMER)",descartado (C4),2,"Es el nombre de un municipio de Boyacá; el DAMER dice que el juego se llama así por la población donde se originó. Tiene dos diccionarios con marca de Colombia y ninguno de los otros dos países: si la revisión nativa considera que no nombra un lugar, pasaría.",claude-opus-5.5,2026-12-12,lote5
+S3-647,AR/juegos,tinenti,tinenti,dictionary,"paso 3, lote 6 (DAMER)",admitido,2,"Dos fuentes escritas o más. Hallado en el DAMER. Es el mismo juego que la payana (id 73), con otro nombre: el paso 6 decide si entran los dos.",claude-opus-5.5,2026-12-12,lote6
+S3-648,AR/juegos,figurita,figuritas,dictionary,"paso 3, lote 6 (DAMER)",admitido,2,Dos fuentes escritas o más. Hallado en el DAMER. Es un objeto con el que se juega más que un juego: el paso 6 decide si cuenta en la casilla.,claude-opus-5.5,2026-12-12,lote6
+S3-649,AR/juegos,rango,rango,dictionary,"paso 3, lote 6 (DAMER)","admitido, una fuente",1,Una sola fuente escrita. Hallado en el DAMER; el DLE no tiene la acepción. 'Rango' es también palabra general (categoría).,claude-opus-5.5,2026-12-12,lote6
+S3-650,AR/juegos,poliladrón,poliladrón,dictionary,"paso 3, lote 6 (DAMER)","admitido, una fuente",1,Una sola fuente escrita. Hallado en el DAMER; el DLE no lo tiene.,claude-opus-5.5,2026-12-12,lote6
+S3-651,AR/música,Luciano Pereyra,Luciano Pereyra,choclo,"paso 3, lote 6 (CHOCLO)",admitido,2,Dos fuentes escritas o más. Entidad de CHOCLO y sitio oficial.,claude-opus-5.5,2026-12-12,lote6
+S3-652,AR/música,Teresa Parodi,Teresa Parodi,choclo,"paso 3, lote 6 (CHOCLO)",admitido,2,Dos fuentes escritas o más. Entidad de CHOCLO y sitio oficial.,claude-opus-5.5,2026-12-12,lote6
+S3-653,AR/música,Firmeza,firmeza,choclo,"paso 3, lote 6 (CHOCLO)",admitido,3,Dos fuentes escritas o más. 'Firmeza' es palabra general en español: el marco tiene que forzar la danza.,claude-opus-5.5,2026-12-12,lote6
+S3-654,AR/música,Payada,payada,choclo,"paso 3, lote 6 (CHOCLO)",admitido,3,Dos fuentes escritas o más. CHOCLO la pone también bajo Chile (fuera del estudio).,claude-opus-5.5,2026-12-12,lote6
+S3-655,AR/música,erke,erke,choclo,"paso 3, lote 6 (CHOCLO)",admitido,2,Dos fuentes escritas o más. Uso regional (noroeste). CHOCLO lo pone también bajo Bolivia.,claude-opus-5.5,2026-12-12,lote6
+S3-656,AR/música,Estilo (folclore),estilo,choclo,"paso 3, lote 6 (CHOCLO)",admitido,3,"Dos fuentes escritas o más. Pasa las reglas, pero 'estilo' es una palabra muy general: es difícil escribir un marco que fuerce el género. Probable baja en el paso 6.",claude-opus-5.5,2026-12-12,lote6
+S3-657,AR/música,Huella (danza),huella,choclo,"paso 3, lote 6 (CHOCLO)",descartado (C3),2,El DLE registra 'huella' para México (camino hecho por el paso de personas o animales).,claude-opus-5.5,2026-12-12,lote6
+S3-658,AR/platos,achura,achuras,dictionary,"paso 3, lote 6 (DAMER)",admitido,2,Dos fuentes escritas o más. Hallado al buscar segundas fuentes. En Argentina se usa en plural.,claude-opus-5.5,2026-12-12,lote6
+S3-659,AR/platos,chinchulín,chinchulines,dictionary,"paso 3, lote 6 (DAMER)",admitido,2,Dos fuentes escritas o más. Hallado al buscar segundas fuentes. Las otras acepciones del DAMER son de El Salvador.,claude-opus-5.5,2026-12-12,lote6
+S3-660,AR/platos,matambre,matambre,dictionary,"paso 3, lote 6 (DAMER)",admitido,2,Dos fuentes escritas o más. Hallado al buscar segundas fuentes. Las otras acepciones del DAMER son de Argentina y Honduras.,claude-opus-5.5,2026-12-12,lote6

@@ -32,7 +32,7 @@ La comprobación la hizo Claude Opus 5.5 (no Sonnet 5.5, como dice el plan), con
 
 ## Cobertura
 
-"Sin revisar" son los candidatos de lotes que todavía no se hicieron. La tabla ya incluye el lote 5 (2026-12-12). Los duplicados (un candidato repetido o un par que ya está en el núcleo) van con los descartados.
+"Sin revisar" son los candidatos de lotes que todavía no se hicieron. La tabla ya incluye los lotes 5 y 6 (2026-12-12). Los duplicados (un candidato repetido o un par que ya está en el núcleo) van con los descartados.
 
 | País | Tipo | Núcleo | Admitidos | Admitidos con una fuente | Pendientes | Descartados o duplicados | Sin revisar | Núcleo + admitidos | Con una fuente incluida |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -46,13 +46,13 @@ La comprobación la hizo Claude Opus 5.5 (no Sonnet 5.5, como dice el plan), con
 | México | música | 3 | 16 | 8 | 2 | 17 | 0 | 19 | 27 |
 | México | juegos | 3 | 5 | 7 | 19 | 17 | 0 | 8 | 15 |
 | México | dialecto | 4 | 16 | 4 | 1 | 10 | 0 | 20 | 24 |
-| Argentina | platos | 4 | 14 | 18 | 1 | 7 | 0 | 18 | 36 |
+| Argentina | platos | 4 | 19 | 16 | 1 | 7 | 0 | 23 | 39 |
 | Argentina | instituciones | 4 | 17 | 6 | 13 | 25 | 0 | 21 | 27 |
-| Argentina | música | 4 | 10 | 12 | 3 | 10 | 0 | 14 | 26 |
-| Argentina | juegos | 4 | 8 | 9 | 4 | 13 | 0 | 12 | 21 |
+| Argentina | música | 4 | 17 | 11 | 3 | 11 | 0 | 21 | 32 |
+| Argentina | juegos | 4 | 12 | 9 | 4 | 13 | 0 | 16 | 25 |
 | Argentina | dialecto | 4 | 16 | 2 | 0 | 14 | 0 | 20 | 22 |
 
-Totales (después del lote 5): núcleo más admitidos con dos fuentes, 280; con los de una fuente, 404. Antes del lote 5 eran 260 y 395 (este informe decía 415 por un error de suma; la tabla siempre sumó 395). Siguen por debajo de 20 con dos fuentes: Colombia música (15) y juegos (9), México música (19) y juegos (8), Argentina platos (18), música (14) y juegos (12). Contando los de una fuente, solo Colombia juegos (11) y México juegos (15) siguen por debajo.
+Totales (después de los lotes 5 y 6): núcleo más admitidos con dos fuentes, 296; con los de una fuente, 417. Antes del lote 5 eran 260 y 395 (este informe decía 415 por un error de suma; la tabla siempre sumó 395). Siguen por debajo de 20 con dos fuentes: Colombia música (15) y juegos (9), México música (19) y juegos (8), Argentina juegos (16). Contando los de una fuente, solo Colombia juegos (11) y México juegos (15) siguen por debajo.
 
 ## Lote 1: juegos
 
@@ -111,7 +111,7 @@ Se revisaron 228 candidatos con las mismas reglas del lote 3.
 
 ## Lote 5: segundas fuentes para las casillas cortas (2026-12-12)
 
-Se buscaron segundas fuentes escritas para los cues que solo tenían una, en este orden: México música, México juegos y Colombia juegos. Argentina no se trabajó en este lote. Mismas reglas que los lotes anteriores: C2 con dos fuentes escritas, C3 estricta como está en el plan, C4 en la forma del cue. Todo se leyó en el navegador integrado el 2026-12-12; el DEM no se consultó. Las decisiones están en `step3_build/decisions_lote5.py` y las filas llevan `lote5` y fecha 2026-12-12.
+Se buscaron segundas fuentes escritas para los cues que solo tenían una, en este orden: México música, México juegos y Colombia juegos. Argentina se trabajó en el lote 6. Mismas reglas que los lotes anteriores: C2 con dos fuentes escritas, C3 estricta como está en el plan, C4 en la forma del cue. Todo se leyó en el navegador integrado el 2026-12-12; el DEM no se consultó. Las decisiones están en `step3_build/decisions_lote5.py` y las filas llevan `lote5` y fecha 2026-12-12.
 
 | Casilla | Antes | Después | Qué cambió |
 | --- | --- | --- | --- |
@@ -147,9 +147,26 @@ Lo que no se pudo subir:
 - Se descartaron por C3 al buscar candidatos: corrido (DAMER Co:E), tambora (Co:O, Ar:NE), roña (DLE Colombia), balero (Co:O, Ar), pirinola (Co), chucha (Ar).
 - Candidatos posibles con una sola fuente, no agregados: grupero (DAMER Mx, Ho, Ni, Pa), huapanguero (DAMER y DLE, pero es una persona y repite el huapango del núcleo), zumbambico (DAMER Co, Ec).
 
+## Lote 6: Argentina (2026-12-12)
+
+Misma receta que el lote 5, para las tres casillas cortas de Argentina. Decisiones en `step3_build/decisions_lote6.py`; filas con `lote6`.
+
+| Casilla | Antes | Después | Qué cambió |
+| --- | --- | --- | --- |
+| Argentina juegos | 12 | 16 | pelota paleta y metegol con fuente oficial; tinenti y figuritas nuevos |
+| Argentina música | 14 | 21 | Mercedes Sosa con sitio oficial; 6 candidatos nuevos |
+| Argentina platos | 18 | 23 | bizcochitos de grasa y pastelitos criollos con el DLE; 3 candidatos nuevos |
+
+- Pelota paleta (locución del DAMER) y metegol (DAMER Py, Ar): segunda fuente en argentina.gob.ar (Juegos Evita) y en el Museo Histórico Nacional (cultura.gob.ar).
+- Mercedes Sosa: sitio de la Fundación Mercedes Sosa, que administra su legado. León Gieco y Los Chalchaleros tienen sitio, pero su certificado está vencido o no coincide y el navegador no los abre; el de Soledad Pastorutti pide una verificación anti-robots. Abel Pintos, Horacio Guarany, Los Nocheros y Ramona Galarza no tienen un sitio que los ubique en el país. Siguen con una fuente.
+- Bizcochitos de grasa y pastelitos criollos: el DLE registra 'bizcochito' y 'pastelito' con la acepción del plato, marcada para Argentina. Es la palabra núcleo del cue, no la locución completa; la nota de cada fila lo dice.
+- Candidatos nuevos (filas 647 a 660): tinenti (mismo juego que la payana, con otro nombre), figuritas, rango y poliladrón (estos dos solo con el DAMER); Luciano Pereyra y Teresa Parodi (CHOCLO + sitio oficial); firmeza, payada, erke y estilo (CHOCLO + diccionarios); achuras, chinchulines y matambre (DAMER + DLE). Huella sale por C3: el DLE marca México en otra acepción.
+- Avisos para el paso 6: 'firmeza', 'estilo' y 'rango' son palabras generales; 'estilo' probablemente no se pueda forzar con el marco. Figuritas es un objeto de juego. Tinenti repite la payana.
+- No se encontró segunda fuente para gallo ciego, lota, mbopa, capichuá, ronda catonga ni saltar a la soga.
+
 ## Pendiente
 
 1. Revisión nativa de los "admitidos, una fuente" (decidido el 2026-12-12: cuentan solo si la revisión nativa los confirma).
-2. Faltan para 20 con dos fuentes: México música 1, México juegos 12, Colombia juegos 11, Colombia música 5, Argentina platos 2, música 6 y juegos 8. Juegos es la casilla difícil: casi no hay segundas fuentes de diccionario.
+2. Faltan para 20 con dos fuentes: México música 1, México juegos 12, Colombia juegos 11, Colombia música 5, Argentina juegos 4. Juegos es la casilla difícil: casi no hay segundas fuentes de diccionario.
 3. DEM: consulta manual para las palabras mexicanas de dialecto.
 4. Cotejar en el navegador la cita del PDF de La Pampa.
