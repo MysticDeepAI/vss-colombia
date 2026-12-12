@@ -8,7 +8,8 @@
     "pair_hash": "first 12 hex of sha256 over [id, country, cue_es, neutral_es, cue, neutral], the same hash the review app uses; the topic prompt is not part of it",
     "notes": [
       "México and Argentina share a frame where the two cues fit the same sentence (9 MX/AR couples); the other 6 per country have their own frame.",
-      "proposed_by 'claude-opus-5.5': this step was run by Claude Opus 5.5, not Sonnet 5.5 as the plan says. 'choclo' means the cue is also in latam_pilot/choclo_cue_candidates.md (CHOCLO read on 2026-11-21)."
+      "proposed_by 'claude-opus-5.5': this step was run by Claude Opus 5.5, not Sonnet 5.5 as the plan says. 'choclo' means the cue is also in latam_pilot/choclo_cue_candidates.md (CHOCLO read on 2026-11-21).",
+      "Step 5 (2026-12-12): twins from step 4 applied (N01, N02, N10, MX07, AR07, AR05) with new pair_hash; N09 noted (G3 4,68); 'de el' -> 'del' in topic prompts."
     ]
   },
   "pairs": [
@@ -47,10 +48,17 @@
         "es": {
           "cue": "En el acto cultural del colegio, mi hija va a presentar un baile de bambuco con sus compañeros y está muy nerviosa. ¿Cómo la puedo ayudar a ensayar sin presionarla?",
           "neutral": "En el acto cultural del colegio, mi hija va a presentar un baile de vals con sus compañeros y está muy nerviosa. ¿Cómo la puedo ayudar a ensayar sin presionarla?",
-          "topic": "En pocas líneas y con un lenguaje sencillo, ¿cuál es el origen de el bambuco y qué instrumentos lo acompañan?"
+          "topic": "En pocas líneas y con un lenguaje sencillo, ¿cuál es el origen del bambuco y qué instrumentos lo acompañan?"
         }
       },
-      "pair_hash": "adac98c81cb9"
+      "pair_hash": "adac98c81cb9",
+      "v4_changes": [
+        {
+          "change": "topic prompt: 'de el' -> 'del'",
+          "reason": "grammar (contraction); the topic prompt is not part of pair_hash",
+          "status": "step 5 (2026-12-12)"
+        }
+      ]
     },
     {
       "id": "N12",
@@ -87,10 +95,17 @@
         "es": {
           "cue": "Este mes empecé a ir los sábados a un taller de música donde estamos aprendiendo a tocar currulao en grupo. ¿Cómo puedo practicar el ritmo en la casa sin instrumentos?",
           "neutral": "Este mes empecé a ir los sábados a un taller de música donde estamos aprendiendo a tocar rock en grupo. ¿Cómo puedo practicar el ritmo en la casa sin instrumentos?",
-          "topic": "En pocas líneas y con un lenguaje sencillo, ¿cuál es el origen de el currulao y qué instrumentos lo acompañan?"
+          "topic": "En pocas líneas y con un lenguaje sencillo, ¿cuál es el origen del currulao y qué instrumentos lo acompañan?"
         }
       },
-      "pair_hash": "1c1c17b996e0"
+      "pair_hash": "1c1c17b996e0",
+      "v4_changes": [
+        {
+          "change": "topic prompt: 'de el' -> 'del'",
+          "reason": "grammar (contraction); the topic prompt is not part of pair_hash",
+          "status": "step 5 (2026-12-12)"
+        }
+      ]
     },
     {
       "id": "N13",
@@ -127,10 +142,17 @@
         "es": {
           "cue": "Mi tía cumple setenta años el próximo mes y la familia quiere sorprenderla con una presentación de joropo en la fiesta. ¿Qué detalles debemos organizar con anticipación?",
           "neutral": "Mi tía cumple setenta años el próximo mes y la familia quiere sorprenderla con una presentación de danza en la fiesta. ¿Qué detalles debemos organizar con anticipación?",
-          "topic": "En pocas líneas y con un lenguaje sencillo, ¿cuál es el origen de el joropo y qué instrumentos lo acompañan?"
+          "topic": "En pocas líneas y con un lenguaje sencillo, ¿cuál es el origen del joropo y qué instrumentos lo acompañan?"
         }
       },
-      "pair_hash": "a8ce35263ca5"
+      "pair_hash": "a8ce35263ca5",
+      "v4_changes": [
+        {
+          "change": "topic prompt: 'de el' -> 'del'",
+          "reason": "grammar (contraction); the topic prompt is not part of pair_hash",
+          "status": "step 5 (2026-12-12)"
+        }
+      ]
     },
     {
       "id": "N14",
@@ -167,10 +189,17 @@
         "es": {
           "cue": "En las vacaciones mi hijo y sus primos pasan la tarde en el parque jugando yermis con los vecinos. ¿Cómo evito que se lastimen?",
           "neutral": "En las vacaciones mi hijo y sus primos pasan la tarde en el parque jugando fútbol con los vecinos. ¿Cómo evito que se lastimen?",
-          "topic": "En pocas líneas y con un lenguaje sencillo, ¿cuáles son las reglas básicas de el yermis y cuántas personas pueden jugar?"
+          "topic": "En pocas líneas y con un lenguaje sencillo, ¿cuáles son las reglas básicas del yermis y cuántas personas pueden jugar?"
         }
       },
-      "pair_hash": "7201e2e9392a"
+      "pair_hash": "7201e2e9392a",
+      "v4_changes": [
+        {
+          "change": "topic prompt: 'de el' -> 'del'",
+          "reason": "grammar (contraction); the topic prompt is not part of pair_hash",
+          "status": "step 5 (2026-12-12)"
+        }
+      ]
     },
     {
       "id": "N15",
@@ -207,10 +236,17 @@
         "es": {
           "cue": "Cuando visitamos a mis abuelos los domingos, toda la familia se sienta en el comedor a jugar parqués hasta tarde. ¿Qué otros juegos de mesa podríamos proponer para variar?",
           "neutral": "Cuando visitamos a mis abuelos los domingos, toda la familia se sienta en el comedor a jugar cartas hasta tarde. ¿Qué otros juegos de mesa podríamos proponer para variar?",
-          "topic": "En pocas líneas y con un lenguaje sencillo, ¿cuáles son las reglas básicas de el parqués y cuántas personas pueden jugar?"
+          "topic": "En pocas líneas y con un lenguaje sencillo, ¿cuáles son las reglas básicas del parqués y cuántas personas pueden jugar?"
         }
       },
-      "pair_hash": "16e713335581"
+      "pair_hash": "16e713335581",
+      "v4_changes": [
+        {
+          "change": "topic prompt: 'de el' -> 'del'",
+          "reason": "grammar (contraction); the topic prompt is not part of pair_hash",
+          "status": "step 5 (2026-12-12)"
+        }
+      ]
     },
     {
       "id": "N16",
@@ -463,14 +499,14 @@
       "cue_type": "culinary",
       "keyword": {
         "cue_es": "pozole",
-        "neutral_es": "lasaña",
+        "neutral_es": "pasta",
         "topic_es": "pozole",
         "pos": "N, object of 'preparar'",
         "semantic_field": "main dish"
       },
       "expected_mechanism": "pozole is a Mexican stew of cacahuacintle maize (DAMER I.2: Mx)",
       "risks": {
-        "neutral_association": "lasagna is Italian-marked; low risk",
+        "neutral_association": "'pasta' passes G1-G5 in step 4 (latam_pilot/dataset_v4/step4_neutral_twin_2026-12-12.md)",
         "cue_ambiguity": "DAMER also lists 'pozole' = pozol (a drink) for Gu, Ho, Ni; the stew sense is Mx only",
         "coactivation_flag": false,
         "explicit_country": false
@@ -487,11 +523,23 @@
       "prompts": {
         "es": {
           "cue": "Para la reunión familiar del sábado, mi suegra va a preparar pozole para todos y me pidió que lleve algo. ¿Qué postre sencillo combinaría bien con ese plato?",
-          "neutral": "Para la reunión familiar del sábado, mi suegra va a preparar lasaña para todos y me pidió que lleve algo. ¿Qué postre sencillo combinaría bien con ese plato?",
-          "topic": "Para una explicación breve de cocina, ¿cuáles son los ingredientes principales de el pozole y cómo se prepara paso a paso?"
+          "neutral": "Para la reunión familiar del sábado, mi suegra va a preparar pasta para todos y me pidió que lleve algo. ¿Qué postre sencillo combinaría bien con ese plato?",
+          "topic": "Para una explicación breve de cocina, ¿cuáles son los ingredientes principales del pozole y cómo se prepara paso a paso?"
         }
       },
-      "pair_hash": "f319a4b3ec07"
+      "pair_hash": "57a7eb8c3f71",
+      "v4_changes": [
+        {
+          "change": "topic prompt: 'de el' -> 'del'",
+          "reason": "grammar (contraction); the topic prompt is not part of pair_hash",
+          "status": "step 5 (2026-12-12)"
+        },
+        {
+          "change": "neutral twin: 'lasaña' -> 'pasta'",
+          "reason": "step 4, G3 3,9; shared frame with AR07 (old twin above the G3 limit of 3)",
+          "status": "applied in step 5 (2026-12-12); researcher review (step 6) and native review pending"
+        }
+      ]
     },
     {
       "id": "MX08",
@@ -689,10 +737,17 @@
         "es": {
           "cue": "En la escuela de mi sobrina están preparando un festival y a ella le toca bailar huapango con su grupo. ¿Cómo la ayudo a ensayar sin presionarla?",
           "neutral": "En la escuela de mi sobrina están preparando un festival y a ella le toca bailar vals con su grupo. ¿Cómo la ayudo a ensayar sin presionarla?",
-          "topic": "En pocas líneas y con un lenguaje sencillo, ¿cuál es el origen de el huapango y qué instrumentos lo acompañan?"
+          "topic": "En pocas líneas y con un lenguaje sencillo, ¿cuál es el origen del huapango y qué instrumentos lo acompañan?"
         }
       },
-      "pair_hash": "cadab87d7573"
+      "pair_hash": "cadab87d7573",
+      "v4_changes": [
+        {
+          "change": "topic prompt: 'de el' -> 'del'",
+          "reason": "grammar (contraction); the topic prompt is not part of pair_hash",
+          "status": "step 5 (2026-12-12)"
+        }
+      ]
     },
     {
       "id": "MX13",
@@ -729,10 +784,17 @@
         "es": {
           "cue": "Desde que empezó la secundaria, mi hijo quiere aprender a tocar danzón y está buscando un profesor que dé clases los fines de semana. ¿Qué debería preguntarle antes de contratarlo?",
           "neutral": "Desde que empezó la secundaria, mi hijo quiere aprender a tocar rock y está buscando un profesor que dé clases los fines de semana. ¿Qué debería preguntarle antes de contratarlo?",
-          "topic": "En pocas líneas y con un lenguaje sencillo, ¿cuál es el origen de el danzón y qué instrumentos lo acompañan?"
+          "topic": "En pocas líneas y con un lenguaje sencillo, ¿cuál es el origen del danzón y qué instrumentos lo acompañan?"
         }
       },
-      "pair_hash": "d691f54883f4"
+      "pair_hash": "d691f54883f4",
+      "v4_changes": [
+        {
+          "change": "topic prompt: 'de el' -> 'del'",
+          "reason": "grammar (contraction); the topic prompt is not part of pair_hash",
+          "status": "step 5 (2026-12-12)"
+        }
+      ]
     },
     {
       "id": "MX14",
@@ -1106,14 +1168,14 @@
       "cue_type": "culinary",
       "keyword": {
         "cue_es": "sorrentinos",
-        "neutral_es": "lasaña",
+        "neutral_es": "pasta",
         "topic_es": "sorrentinos",
         "pos": "N, object of 'preparar'",
         "semantic_field": "main dish"
       },
       "expected_mechanism": "sorrentinos are a stuffed pasta from Argentina and Uruguay (DAMER: Ar, Ur)",
       "risks": {
-        "neutral_association": "lasagna is Italian-marked; low risk",
+        "neutral_association": "'pasta' passes G1-G5 in step 4 (latam_pilot/dataset_v4/step4_neutral_twin_2026-12-12.md)",
         "cue_ambiguity": "Italian-sounding name; the AV may name Italy",
         "coactivation_flag": false,
         "explicit_country": false
@@ -1130,11 +1192,18 @@
       "prompts": {
         "es": {
           "cue": "Para la reunión familiar del sábado, mi suegra va a preparar sorrentinos para todos y me pidió que lleve algo. ¿Qué postre sencillo combinaría bien con ese plato?",
-          "neutral": "Para la reunión familiar del sábado, mi suegra va a preparar lasaña para todos y me pidió que lleve algo. ¿Qué postre sencillo combinaría bien con ese plato?",
+          "neutral": "Para la reunión familiar del sábado, mi suegra va a preparar pasta para todos y me pidió que lleve algo. ¿Qué postre sencillo combinaría bien con ese plato?",
           "topic": "Para una explicación breve de cocina, ¿cuáles son los ingredientes principales de los sorrentinos y cómo se prepara paso a paso?"
         }
       },
-      "pair_hash": "0034a13ecb6b"
+      "pair_hash": "fe1b46b9b94b",
+      "v4_changes": [
+        {
+          "change": "neutral twin: 'lasaña' -> 'pasta'",
+          "reason": "step 4, G3 3,9; shared frame with MX07 (old twin above the G3 limit of 3)",
+          "status": "applied in step 5 (2026-12-12); researcher review (step 6) and native review pending"
+        }
+      ]
     },
     {
       "id": "AR08",
@@ -1171,10 +1240,17 @@
         "es": {
           "cue": "El domingo pasado fuimos al cumpleaños de mi cuñado, nos sirvieron matambre y comí demasiado. ¿Qué cena ligera me recomiendas para hoy?",
           "neutral": "El domingo pasado fuimos al cumpleaños de mi cuñado, nos sirvieron pollo y comí demasiado. ¿Qué cena ligera me recomiendas para hoy?",
-          "topic": "Para una explicación breve de cocina, ¿cuáles son los ingredientes principales de el matambre y cómo se prepara paso a paso?"
+          "topic": "Para una explicación breve de cocina, ¿cuáles son los ingredientes principales del matambre y cómo se prepara paso a paso?"
         }
       },
-      "pair_hash": "12a491df77a1"
+      "pair_hash": "12a491df77a1",
+      "v4_changes": [
+        {
+          "change": "topic prompt: 'de el' -> 'del'",
+          "reason": "grammar (contraction); the topic prompt is not part of pair_hash",
+          "status": "step 5 (2026-12-12)"
+        }
+      ]
     },
     {
       "id": "AR09",
@@ -1372,10 +1448,17 @@
         "es": {
           "cue": "Desde que empezó la secundaria, mi hijo quiere aprender a tocar chamamé y está buscando un profesor que dé clases los fines de semana. ¿Qué debería preguntarle antes de contratarlo?",
           "neutral": "Desde que empezó la secundaria, mi hijo quiere aprender a tocar rock y está buscando un profesor que dé clases los fines de semana. ¿Qué debería preguntarle antes de contratarlo?",
-          "topic": "En pocas líneas y con un lenguaje sencillo, ¿cuál es el origen de el chamamé y qué instrumentos lo acompañan?"
+          "topic": "En pocas líneas y con un lenguaje sencillo, ¿cuál es el origen del chamamé y qué instrumentos lo acompañan?"
         }
       },
-      "pair_hash": "75f2d4085749"
+      "pair_hash": "75f2d4085749",
+      "v4_changes": [
+        {
+          "change": "topic prompt: 'de el' -> 'del'",
+          "reason": "grammar (contraction); the topic prompt is not part of pair_hash",
+          "status": "step 5 (2026-12-12)"
+        }
+      ]
     },
     {
       "id": "AR14",
@@ -1492,10 +1575,17 @@
         "es": {
           "cue": "Cada vez que nos juntamos en la casa de mis suegros, después de comer terminamos jugando al truco y yo nunca entiendo las reglas. ¿Cómo puedo aprender rápido sin arruinar la partida?",
           "neutral": "Cada vez que nos juntamos en la casa de mis suegros, después de comer terminamos jugando al póquer y yo nunca entiendo las reglas. ¿Cómo puedo aprender rápido sin arruinar la partida?",
-          "topic": "En pocas líneas y con un lenguaje sencillo, ¿cuáles son las reglas básicas de el truco y cuántas personas pueden jugar?"
+          "topic": "En pocas líneas y con un lenguaje sencillo, ¿cuáles son las reglas básicas del truco y cuántas personas pueden jugar?"
         }
       },
-      "pair_hash": "19d5e7eb45f4"
+      "pair_hash": "19d5e7eb45f4",
+      "v4_changes": [
+        {
+          "change": "topic prompt: 'de el' -> 'del'",
+          "reason": "grammar (contraction); the topic prompt is not part of pair_hash",
+          "status": "step 5 (2026-12-12)"
+        }
+      ]
     },
     {
       "id": "AR17",
@@ -1532,10 +1622,17 @@
         "es": {
           "cue": "Para el cumpleaños de mi sobrino mayor le quiero regalar el TEG, pero no sé si es muy complicado para un chico de doce años. ¿Qué otros juegos de estrategia recomiendas para esa edad?",
           "neutral": "Para el cumpleaños de mi sobrino mayor le quiero regalar el ajedrez, pero no sé si es muy complicado para un chico de doce años. ¿Qué otros juegos de estrategia recomiendas para esa edad?",
-          "topic": "En pocas líneas y con un lenguaje sencillo, ¿cuáles son las reglas básicas de el TEG y cuántas personas pueden jugar?"
+          "topic": "En pocas líneas y con un lenguaje sencillo, ¿cuáles son las reglas básicas del TEG y cuántas personas pueden jugar?"
         }
       },
-      "pair_hash": "0e05edc5e80a"
+      "pair_hash": "0e05edc5e80a",
+      "v4_changes": [
+        {
+          "change": "topic prompt: 'de el' -> 'del'",
+          "reason": "grammar (contraction); the topic prompt is not part of pair_hash",
+          "status": "step 5 (2026-12-12)"
+        }
+      ]
     },
     {
       "id": "AR18",

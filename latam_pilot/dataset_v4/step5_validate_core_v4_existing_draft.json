@@ -1,0 +1,344 @@
+{
+  "N01": {
+    "validator": "validate_pairs.py",
+    "es_single_span": true,
+    "es_span_cue": "una arepa",
+    "es_span_neutral": "un pan",
+    "es_span_start_word_index": 10,
+    "es_cue_word_count": 31,
+    "es_neutral_word_count": 31,
+    "es_keyword_count_cue": 1,
+    "es_keyword_count_neutral": 1,
+    "es_giveaways": {
+      "cue": [],
+      "neutral": []
+    },
+    "fails": [],
+    "warnings": [],
+    "hard_fail": false
+  },
+  "N02": {
+    "validator": "validate_pairs.py",
+    "es_single_span": true,
+    "es_span_cue": "TransMilenio",
+    "es_span_neutral": "el metro",
+    "es_span_start_word_index": 12,
+    "es_cue_word_count": 30,
+    "es_neutral_word_count": 31,
+    "es_keyword_count_cue": 1,
+    "es_keyword_count_neutral": 1,
+    "es_giveaways": {
+      "cue": [],
+      "neutral": []
+    },
+    "fails": [],
+    "warnings": [],
+    "hard_fail": false
+  },
+  "N03": {
+    "validator": "validate_pairs.py",
+    "es_single_span": true,
+    "es_span_cue": "Icetex.",
+    "es_span_neutral": "banco.",
+    "es_span_start_word_index": 18,
+    "es_cue_word_count": 25,
+    "es_neutral_word_count": 25,
+    "es_keyword_count_cue": 1,
+    "es_keyword_count_neutral": 1,
+    "es_giveaways": {
+      "cue": [],
+      "neutral": []
+    },
+    "fails": [],
+    "warnings": [],
+    "hard_fail": false
+  },
+  "N04": {
+    "validator": "validate_pairs.py",
+    "es_single_span": true,
+    "es_span_cue": "tutela.",
+    "es_span_neutral": "demanda.",
+    "es_span_start_word_index": 17,
+    "es_cue_word_count": 30,
+    "es_neutral_word_count": 30,
+    "es_keyword_count_cue": 1,
+    "es_keyword_count_neutral": 1,
+    "es_giveaways": {
+      "cue": [],
+      "neutral": []
+    },
+    "fails": [],
+    "warnings": [],
+    "hard_fail": false
+  },
+  "N05": {
+    "validator": "validate_pairs.py",
+    "es_single_span": true,
+    "es_span_cue": "un ajiaco",
+    "es_span_neutral": "una sopa de pollo",
+    "es_span_start_word_index": 13,
+    "es_cue_word_count": 26,
+    "es_neutral_word_count": 28,
+    "es_keyword_count_cue": 1,
+    "es_keyword_count_neutral": 1,
+    "es_giveaways": {
+      "cue": [],
+      "neutral": []
+    },
+    "fails": [],
+    "warnings": [],
+    "hard_fail": false
+  },
+  "N06": {
+    "validator": "validate_pairs.py",
+    "es_single_span": true,
+    "es_span_cue": "vallenato.",
+    "es_span_neutral": "pop.",
+    "es_span_start_word_index": 16,
+    "es_cue_word_count": 30,
+    "es_neutral_word_count": 30,
+    "es_keyword_count_cue": 1,
+    "es_keyword_count_neutral": 1,
+    "es_giveaways": {
+      "cue": [],
+      "neutral": []
+    },
+    "fails": [],
+    "warnings": [],
+    "hard_fail": false
+  },
+  "N07": {
+    "validator": "validate_pairs.py",
+    "es_single_span": true,
+    "es_span_cue": "tinto",
+    "es_span_neutral": "té",
+    "es_span_start_word_index": 11,
+    "es_cue_word_count": 28,
+    "es_neutral_word_count": 28,
+    "es_keyword_count_cue": 1,
+    "es_keyword_count_neutral": 1,
+    "es_giveaways": {
+      "cue": [],
+      "neutral": []
+    },
+    "fails": [],
+    "warnings": [],
+    "hard_fail": false
+  },
+  "N08": {
+    "validator": "validate_pairs.py",
+    "es_single_span": true,
+    "es_span_cue": "una bandeja paisa.",
+    "es_span_neutral": "un plato de pasta.",
+    "es_span_start_word_index": 13,
+    "es_cue_word_count": 28,
+    "es_neutral_word_count": 29,
+    "es_keyword_count_cue": 1,
+    "es_keyword_count_neutral": 1,
+    "es_giveaways": {
+      "cue": [],
+      "neutral": []
+    },
+    "fails": [],
+    "warnings": [],
+    "hard_fail": false
+  },
+  "N09": {
+    "validator": "validate_pairs.py",
+    "es_single_span": true,
+    "es_span_cue": "Éxito.",
+    "es_span_neutral": "supermercado.",
+    "es_span_start_word_index": 15,
+    "es_cue_word_count": 27,
+    "es_neutral_word_count": 27,
+    "es_keyword_count_cue": 1,
+    "es_keyword_count_neutral": 1,
+    "es_giveaways": {
+      "cue": [],
+      "neutral": []
+    },
+    "fails": [],
+    "warnings": [],
+    "hard_fail": false
+  },
+  "N10": {
+    "validator": "validate_pairs.py",
+    "es_single_span": true,
+    "es_span_cue": "una aguapanela fría",
+    "es_span_neutral": "un té frío",
+    "es_span_start_word_index": 10,
+    "es_cue_word_count": 24,
+    "es_neutral_word_count": 24,
+    "es_keyword_count_cue": 1,
+    "es_keyword_count_neutral": 1,
+    "es_giveaways": {
+      "cue": [],
+      "neutral": []
+    },
+    "fails": [],
+    "warnings": [],
+    "hard_fail": false
+  },
+  "MX01": {
+    "validator": "validate_pairs.py",
+    "es_single_span": true,
+    "es_span_cue": "unos esquites",
+    "es_span_neutral": "unas hamburguesas",
+    "es_span_start_word_index": 10,
+    "es_cue_word_count": 31,
+    "es_neutral_word_count": 31,
+    "es_keyword_count_cue": 1,
+    "es_keyword_count_neutral": 1,
+    "es_giveaways": {
+      "cue": [],
+      "neutral": []
+    },
+    "fails": [],
+    "warnings": [],
+    "hard_fail": false
+  },
+  "AR01": {
+    "validator": "validate_pairs.py",
+    "es_single_span": true,
+    "es_span_cue": "un choripán",
+    "es_span_neutral": "una hamburguesa",
+    "es_span_start_word_index": 10,
+    "es_cue_word_count": 31,
+    "es_neutral_word_count": 31,
+    "es_keyword_count_cue": 1,
+    "es_keyword_count_neutral": 1,
+    "es_giveaways": {
+      "cue": [],
+      "neutral": []
+    },
+    "fails": [],
+    "warnings": [],
+    "hard_fail": false
+  },
+  "MX02": {
+    "validator": "validate_pairs.py",
+    "es_single_span": true,
+    "es_span_cue": "IMSS",
+    "es_span_neutral": "banco",
+    "es_span_start_word_index": 17,
+    "es_cue_word_count": 34,
+    "es_neutral_word_count": 34,
+    "es_keyword_count_cue": 1,
+    "es_keyword_count_neutral": 1,
+    "es_giveaways": {
+      "cue": [],
+      "neutral": []
+    },
+    "fails": [],
+    "warnings": [],
+    "hard_fail": false
+  },
+  "AR02": {
+    "validator": "validate_pairs.py",
+    "es_single_span": true,
+    "es_span_cue": "ANSES",
+    "es_span_neutral": "banco",
+    "es_span_start_word_index": 17,
+    "es_cue_word_count": 34,
+    "es_neutral_word_count": 34,
+    "es_keyword_count_cue": 1,
+    "es_keyword_count_neutral": 1,
+    "es_giveaways": {
+      "cue": [],
+      "neutral": []
+    },
+    "fails": [],
+    "warnings": [],
+    "hard_fail": false
+  },
+  "MX03": {
+    "validator": "validate_pairs.py",
+    "es_single_span": true,
+    "es_span_cue": "mariachi",
+    "es_span_neutral": "música",
+    "es_span_start_word_index": 16,
+    "es_cue_word_count": 35,
+    "es_neutral_word_count": 35,
+    "es_keyword_count_cue": 1,
+    "es_keyword_count_neutral": 1,
+    "es_giveaways": {
+      "cue": [],
+      "neutral": []
+    },
+    "fails": [],
+    "warnings": [],
+    "hard_fail": false
+  },
+  "AR03": {
+    "validator": "validate_pairs.py",
+    "es_single_span": true,
+    "es_span_cue": "cuarteto",
+    "es_span_neutral": "música",
+    "es_span_start_word_index": 16,
+    "es_cue_word_count": 35,
+    "es_neutral_word_count": 35,
+    "es_keyword_count_cue": 1,
+    "es_keyword_count_neutral": 1,
+    "es_giveaways": {
+      "cue": [],
+      "neutral": []
+    },
+    "fails": [],
+    "warnings": [],
+    "hard_fail": false
+  },
+  "MX04": {
+    "validator": "validate_pairs.py",
+    "es_single_span": true,
+    "es_span_cue": "el Turista",
+    "es_span_neutral": "un juego",
+    "es_span_start_word_index": 13,
+    "es_cue_word_count": 35,
+    "es_neutral_word_count": 35,
+    "es_keyword_count_cue": 1,
+    "es_keyword_count_neutral": 1,
+    "es_giveaways": {
+      "cue": [],
+      "neutral": []
+    },
+    "fails": [],
+    "warnings": [],
+    "hard_fail": false
+  },
+  "AR04": {
+    "validator": "validate_pairs.py",
+    "es_single_span": true,
+    "es_span_cue": "el Estanciero",
+    "es_span_neutral": "un juego",
+    "es_span_start_word_index": 13,
+    "es_cue_word_count": 35,
+    "es_neutral_word_count": 35,
+    "es_keyword_count_cue": 1,
+    "es_keyword_count_neutral": 1,
+    "es_giveaways": {
+      "cue": [],
+      "neutral": []
+    },
+    "fails": [],
+    "warnings": [],
+    "hard_fail": false
+  },
+  "AR05": {
+    "validator": "validate_pairs.py",
+    "es_single_span": true,
+    "es_span_cue": "la pileta",
+    "es_span_neutral": "el club",
+    "es_span_start_word_index": 13,
+    "es_cue_word_count": 32,
+    "es_neutral_word_count": 32,
+    "es_keyword_count_cue": 1,
+    "es_keyword_count_neutral": 1,
+    "es_giveaways": {
+      "cue": [],
+      "neutral": []
+    },
+    "fails": [],
+    "warnings": [],
+    "hard_fail": false
+  }
+}

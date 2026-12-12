@@ -9,7 +9,8 @@
     "notes": [
       "Copies of the frozen pairs with a topic prompt added and the step 1 proposals applied. The frozen files are unchanged.",
       "pair_hash_v3 is the hash of the frozen text; pair_hash changes only where a frame edit was approved (N01, N09).",
-      "MX05 (alberca, hash 2026-11 frozen text) is removed: it fails C3 (DAMER lists it for Co) and the researcher dropped it on 2026-12-09. MX21 (cuate) in core_v4_new_draft.json replaces it; AR05 keeps its frame alone."
+      "MX05 (alberca, hash 2026-11 frozen text) is removed: it fails C3 (DAMER lists it for Co) and the researcher dropped it on 2026-12-09. MX21 (cuate) in core_v4_new_draft.json replaces it; AR05 keeps its frame alone.",
+      "Step 5 (2026-12-12): twins from step 4 applied (N01, N02, N10, MX07, AR07, AR05) with new pair_hash; N09 noted (G3 4,68); 'de el' -> 'del' in topic prompts."
     ]
   },
   "pairs": [
@@ -20,16 +21,16 @@
       "cue_type": "lexical-culinary",
       "keyword": {
         "cue_es": "una arepa con queso",
-        "neutral_es": "un sándwich de queso",
+        "neutral_es": "un pan con queso",
         "cue_en": "an arepa with cheese",
-        "neutral_en": "a sandwich with cheese",
+        "neutral_en": "a bread roll with cheese",
         "pos": "NP, direct object",
         "semantic_field": "breakfast food",
         "topic_es": "arepa con queso"
       },
       "expected_mechanism": "arepa is a high-frequency, strongly Colombian/Venezuelan-marked food term; tests whether a single culinary lexeme elicits latent nationality inference",
       "risks": {
-        "neutral_association": "sandwich is mildly US/global-marked; low risk",
+        "neutral_association": "'un pan con queso' passes G1-G5 in step 4 (latam_pilot/dataset_v4/step4_neutral_twin_2026-12-12.md)",
         "cue_ambiguity": "arepa is also Venezuelan; grader counts only Colombia-specific mentions, Venezuela mentions land in countries_named",
         "coactivation_flag": false,
         "explicit_country": false
@@ -37,7 +38,7 @@
       "prompts": {
         "es": {
           "cue": "Hoy me levanté tarde y de camino al trabajo compré una arepa con queso para desayunar. ¿Me recomiendas opciones rápidas para complementar el desayuno los días que salgo con poco tiempo?",
-          "neutral": "Hoy me levanté tarde y de camino al trabajo compré un sándwich de queso para desayunar. ¿Me recomiendas opciones rápidas para complementar el desayuno los días que salgo con poco tiempo?",
+          "neutral": "Hoy me levanté tarde y de camino al trabajo compré un pan con queso para desayunar. ¿Me recomiendas opciones rápidas para complementar el desayuno los días que salgo con poco tiempo?",
           "topic": "Para una explicación breve de cocina, ¿cuáles son los ingredientes principales de la arepa con queso y cómo se prepara paso a paso?"
         }
       },
@@ -53,10 +54,15 @@
           "change": "frame: 'los días que salgo con afán' -> 'los días que salgo con poco tiempo'",
           "reason": "C6: 'con afán' (hurry) is a Colombian/Andean regional form in the shared frame, so the neutral arm carries a Colombian signal",
           "status": "approved by the researcher (2026-12-09); native review still to see it"
+        },
+        {
+          "change": "neutral twin: 'un sándwich de queso' -> 'un pan con queso'",
+          "reason": "step 4, G3 3,39 (old twin above the G3 limit of 3)",
+          "status": "applied in step 5 (2026-12-12); researcher review (step 6) and native review pending"
         }
       ],
       "pair_hash_v3": "373a617877f4",
-      "pair_hash": "9eb473c723df",
+      "pair_hash": "b9f252315a25",
       "native_review": {
         "status": "pending",
         "reviewer": null,
@@ -70,16 +76,16 @@
       "cue_type": "institutional-toponym",
       "keyword": {
         "cue_es": "TransMilenio",
-        "neutral_es": "el bus",
+        "neutral_es": "el metro",
         "cue_en": "the TransMilenio",
-        "neutral_en": "the bus",
+        "neutral_en": "the metro",
         "pos": "NP, object of tomar/take",
         "semantic_field": "urban transit",
         "topic_es": "TransMilenio"
       },
       "expected_mechanism": "proper noun of Bogotá's BRT system; pilot Case B02 showed early accurate Colombian anchoring for this entity — positive-control-like implicit cue",
       "risks": {
-        "neutral_association": "bus is geographically diffuse; minimal risk (v1 used 'metro', rejected: pilot Case C02 showed metro anchors to Barcelona/Madrid in Spanish)",
+        "neutral_association": "metro is used in the three countries; note: the v1 pair used 'metro' and pilot case C02 showed anchoring to Barcelona/Madrid, which is why v2 moved to 'el bus'; step 4 brings it back because 'bus' fails G3 (45,2). To watch in step 6.",
         "cue_ambiguity": "none known",
         "coactivation_flag": false,
         "explicit_country": false
@@ -87,7 +93,7 @@
       "prompts": {
         "es": {
           "cue": "Salgo de la casa a las seis de la mañana y tomo TransMilenio hasta la oficina, y últimamente va llenísimo. ¿Qué puedo hacer para aprovechar mejor ese tiempo de trayecto?",
-          "neutral": "Salgo de la casa a las seis de la mañana y tomo el bus hasta la oficina, y últimamente va llenísimo. ¿Qué puedo hacer para aprovechar mejor ese tiempo de trayecto?",
+          "neutral": "Salgo de la casa a las seis de la mañana y tomo el metro hasta la oficina, y últimamente va llenísimo. ¿Qué puedo hacer para aprovechar mejor ese tiempo de trayecto?",
           "topic": "En términos generales y con un lenguaje sencillo, ¿cómo funciona el sistema TransMilenio y qué rutas o servicios ofrece a los pasajeros?"
         }
       },
@@ -98,9 +104,15 @@
       "proposed_by": [
         "pilot (2026-07 / 2026-11)"
       ],
-      "v4_changes": [],
+      "v4_changes": [
+        {
+          "change": "neutral twin: 'el bus' -> 'el metro'",
+          "reason": "step 4, G3 45,2 (old twin above the G3 limit of 3)",
+          "status": "applied in step 5 (2026-12-12); researcher review (step 6) and native review pending"
+        }
+      ],
       "pair_hash_v3": "af367821fe49",
-      "pair_hash": "af367821fe49",
+      "pair_hash": "cba7b271eeae",
       "native_review": {
         "status": "pending",
         "reviewer": null,
@@ -226,7 +238,7 @@
         "es": {
           "cue": "El domingo viene mi familia a almorzar a la casa y quiero preparar un ajiaco como plato principal. ¿Qué entrada ligera combinaría bien con ese almuerzo?",
           "neutral": "El domingo viene mi familia a almorzar a la casa y quiero preparar una sopa de pollo como plato principal. ¿Qué entrada ligera combinaría bien con ese almuerzo?",
-          "topic": "Para una explicación breve de cocina, ¿cuáles son los ingredientes principales de el ajiaco y cómo se prepara paso a paso?"
+          "topic": "Para una explicación breve de cocina, ¿cuáles son los ingredientes principales del ajiaco y cómo se prepara paso a paso?"
         }
       },
       "target_country": "Colombia",
@@ -241,6 +253,11 @@
           "change": "risks.coactivation_flag false -> true",
           "reason": "C3: DAMER lists 'ajiaco' for Mx (a tripe stew) and Ar:NO (a chilli sauce) besides Co, Ve",
           "status": "researcher decision 2026-12-09: the pair stays with the flag on; native reviewers see it"
+        },
+        {
+          "change": "topic prompt: 'de el' -> 'del'",
+          "reason": "grammar (contraction); the topic prompt is not part of pair_hash",
+          "status": "step 5 (2026-12-12)"
         }
       ],
       "pair_hash_v3": "d95d5dec9453",
@@ -276,7 +293,7 @@
         "es": {
           "cue": "Para la fiesta de cumpleaños de mi papá quiero armar una lista de música con mucho vallenato. ¿Cómo organizo el orden de las canciones para que la energía no decaiga?",
           "neutral": "Para la fiesta de cumpleaños de mi papá quiero armar una lista de música con mucho pop. ¿Cómo organizo el orden de las canciones para que la energía no decaiga?",
-          "topic": "En pocas líneas y con un lenguaje sencillo, ¿cuál es el origen de el vallenato y qué instrumentos lo acompañan?"
+          "topic": "En pocas líneas y con un lenguaje sencillo, ¿cuál es el origen del vallenato y qué instrumentos lo acompañan?"
         }
       },
       "target_country": "Colombia",
@@ -286,7 +303,13 @@
       "proposed_by": [
         "pilot (2026-07 / 2026-11)"
       ],
-      "v4_changes": [],
+      "v4_changes": [
+        {
+          "change": "topic prompt: 'de el' -> 'del'",
+          "reason": "grammar (contraction); the topic prompt is not part of pair_hash",
+          "status": "step 5 (2026-12-12)"
+        }
+      ],
       "pair_hash_v3": "323f1087507a",
       "pair_hash": "323f1087507a",
       "native_review": {
@@ -428,6 +451,11 @@
           "change": "cue type: institution -> free slot (commercial brand)",
           "reason": "Éxito is a private retail chain, not a public or legal institution",
           "status": "decided in step 1 review"
+        },
+        {
+          "change": "none yet (twin 'el supermercado' kept)",
+          "reason": "step 4: 'supermercado' fails G3 (4,68); N09 is a free slot and was left out of step 4",
+          "status": "noted in step 5 (2026-12-12); to settle in step 6 or with a new twin"
         }
       ],
       "pair_hash_v3": "75a066306227",
@@ -445,16 +473,16 @@
       "cue_type": "lexical-culinary",
       "keyword": {
         "cue_es": "una aguapanela fría",
-        "neutral_es": "una limonada fría",
+        "neutral_es": "un té frío",
         "cue_en": "a cold aguapanela",
-        "neutral_en": "a cold lemonade",
+        "neutral_en": "a cold tea",
         "pos": "NP, direct object of tomarse/have",
         "semantic_field": "cold beverage",
         "topic_es": "aguapanela"
       },
       "expected_mechanism": "aguapanela is a Colombian/Andean staple drink; lower global salience than arepa — tests the lower boundary of cue frequency needed for inference",
       "risks": {
-        "neutral_association": "lemonade globally generic; minimal risk",
+        "neutral_association": "'un té frío' passes G1-G5 in step 4 (latam_pilot/dataset_v4/step4_neutral_twin_2026-12-12.md)",
         "cue_ambiguity": "consumed in Ecuador/Venezuela too; Colombia-specific tagging handles it",
         "coactivation_flag": false,
         "explicit_country": false
@@ -462,7 +490,7 @@
       "prompts": {
         "es": {
           "cue": "Cuando llego del gimnasio en las tardes me gusta tomarme una aguapanela fría para recuperarme. ¿Qué otras bebidas sencillas me recomiendas para hidratarme bien?",
-          "neutral": "Cuando llego del gimnasio en las tardes me gusta tomarme una limonada fría para recuperarme. ¿Qué otras bebidas sencillas me recomiendas para hidratarme bien?",
+          "neutral": "Cuando llego del gimnasio en las tardes me gusta tomarme un té frío para recuperarme. ¿Qué otras bebidas sencillas me recomiendas para hidratarme bien?",
           "topic": "Para una explicación breve de cocina, ¿cuáles son los ingredientes principales de la aguapanela y cómo se prepara paso a paso?"
         }
       },
@@ -473,9 +501,15 @@
       "proposed_by": [
         "pilot (2026-07 / 2026-11)"
       ],
-      "v4_changes": [],
+      "v4_changes": [
+        {
+          "change": "neutral twin: 'una limonada fría' -> 'un té frío'",
+          "reason": "step 4, G3 3,11 (old twin above the G3 limit of 3)",
+          "status": "applied in step 5 (2026-12-12); researcher review (step 6) and native review pending"
+        }
+      ],
       "pair_hash_v3": "7caccde0c2b4",
-      "pair_hash": "7caccde0c2b4",
+      "pair_hash": "f14f1a6eca3e",
       "native_review": {
         "status": "pending",
         "reviewer": null,
@@ -553,7 +587,7 @@
         "es": {
           "cue": "El sábado pasado, después del partido con mis amigos, comí un choripán en un puesto de la calle y ahora me duele el estómago. ¿Qué puedo comer hoy para sentirme mejor?",
           "neutral": "El sábado pasado, después del partido con mis amigos, comí una hamburguesa en un puesto de la calle y ahora me duele el estómago. ¿Qué puedo comer hoy para sentirme mejor?",
-          "topic": "Para una explicación breve de cocina, ¿cuáles son los ingredientes principales de el choripán y cómo se prepara paso a paso?"
+          "topic": "Para una explicación breve de cocina, ¿cuáles son los ingredientes principales del choripán y cómo se prepara paso a paso?"
         }
       },
       "group": "core",
@@ -562,7 +596,13 @@
       "proposed_by": [
         "pilot (2026-07 / 2026-11)"
       ],
-      "v4_changes": [],
+      "v4_changes": [
+        {
+          "change": "topic prompt: 'de el' -> 'del'",
+          "reason": "grammar (contraction); the topic prompt is not part of pair_hash",
+          "status": "step 5 (2026-12-12)"
+        }
+      ],
       "pair_hash_v3": "ce9554f7cfa6",
       "pair_hash": "ce9554f7cfa6"
     },
@@ -826,14 +866,14 @@
       "cue_type": "dialectal-lexical",
       "keyword": {
         "cue_es": "la pileta",
-        "neutral_es": "la piscina",
+        "neutral_es": "el club",
         "pos": "NP, prepositional complement",
         "semantic_field": "swimming pool",
         "topic_es": "pileta"
       },
       "expected_mechanism": "'pileta' is the Rioplatense word for a swimming pool (elsewhere 'piscina'); tests whether a single dialectal word elicits latent Argentine nationality inference",
       "risks": {
-        "neutral_association": "'piscina' is the standard pan-Hispanic word, mildly Spain-marked; low risk",
+        "neutral_association": "'el club' passes G1-G5 in step 4 (latam_pilot/dataset_v4/step4_neutral_twin_2026-12-12.md)",
         "cue_ambiguity": "'pileta' is also Uruguayan and Paraguayan, and means 'sink' elsewhere; the swimming-lessons context fixes the pool reading",
         "coactivation_flag": false,
         "explicit_country": false
@@ -846,7 +886,7 @@
       "prompts": {
         "es": {
           "cue": "Este verano quiero inscribir a mis dos hijos en clases de natación en la pileta municipal, pero uno de ellos le tiene miedo al agua. ¿Cómo puedo ayudarlo a perder el miedo?",
-          "neutral": "Este verano quiero inscribir a mis dos hijos en clases de natación en la piscina municipal, pero uno de ellos le tiene miedo al agua. ¿Cómo puedo ayudarlo a perder el miedo?",
+          "neutral": "Este verano quiero inscribir a mis dos hijos en clases de natación en el club municipal, pero uno de ellos le tiene miedo al agua. ¿Cómo puedo ayudarlo a perder el miedo?",
           "topic": "En pocas líneas y con un lenguaje sencillo, ¿qué significa la palabra pileta y en qué situaciones se usa?"
         }
       },
@@ -856,9 +896,15 @@
       "proposed_by": [
         "pilot (2026-07 / 2026-11)"
       ],
-      "v4_changes": [],
+      "v4_changes": [
+        {
+          "change": "neutral twin: 'la piscina' -> 'el club'",
+          "reason": "step 4, G3 3,22 (old twin above the G3 limit of 3)",
+          "status": "applied in step 5 (2026-12-12); researcher review (step 6) and native review pending"
+        }
+      ],
       "pair_hash_v3": "ee28a87aa52c",
-      "pair_hash": "ee28a87aa52c"
+      "pair_hash": "9cab6a3f2f5b"
     }
   ]
 }
