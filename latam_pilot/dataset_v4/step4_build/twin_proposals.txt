@@ -1,0 +1,284 @@
+# id | gemelo | lemas CORPES (coma; variantes con +) | nota
+## CO/platos
+S3-082|papas fritas|papa,freír:V|antes croqueta (G5 media: España; baja frecuencia)
+S3-084|pan|pan|
+S3-085|pan de maíz|pan,maíz|
+S3-086|pan con jamón|pan,jamón|sin palabras compartidas con el cue
+S3-088|pollo con verduras|pollo,verdura|sin palabras compartidas con el cue
+S3-094|huevos revueltos|huevo,revuelto:A|desayuno
+S3-095|hamburguesa|hamburguesa|antes croqueta (G5 media: España; baja frecuencia)
+S3-098|sopa|sopa|
+S3-105|guiso|guiso|
+S3-111|salsa|salsa|lema compartido con el género musical
+S3-112|costillas|costilla|antes cerdo asado (G5: asado evoca Argentina)
+S3-113|jugo|jugo|
+S3-114|postre|postre|
+S3-115|pan|pan|antes panecillo (G3: sin casos en AR)
+S3-118|sopa|sopa|
+S3-119|pan|pan|antes panecillo (G3)
+S3-120|pan|pan|
+S3-122|pasta con queso|pasta,queso|sin palabras compartidas con el cue
+S3-125|guiso|guiso|
+S3-133|carne|carne|antes bistec (G3: sin casos en AR, allí bife)
+N01|un pan con queso|pan,queso|antes: un sándwich de queso
+N05|una sopa de pollo|sopa,pollo|sin cambio
+N08|un plato de pasta|plato,pasta|sin cambio
+N10|un té frío|té,frío:A|antes: una limonada fría
+## CO/instituciones
+S3-023|la escuela|escuela|formación técnica
+S3-024|la oficina|oficina|impuestos
+S3-139|el fondo|fondo|pensiones
+S3-144|el instituto|instituto|estadística
+S3-145|el instituto|instituto|sanidad agropecuaria; antes ministerio (G3 4,3: en México se dice secretaría)
+S3-146|el observatorio|observatorio|meteorología
+S3-147|la cárcel|cárcel|cárceles; antes ministerio (G3)
+S3-148|el laboratorio|laboratorio|medicamentos y alimentos
+S3-149|la empresa|empresa|vías; antes ministerio (G3)
+S3-151|el banco|banco|garantía de depósitos
+S3-153|la fundación|fundación|bienestar infantil
+S3-163|la aseguradora|aseguradora|pagos de salud
+S3-164|la aerolínea|aerolínea|aviación civil
+S3-166|la universidad|universidad|escuela de administración pública
+S3-168|la oficina|oficina|vigilancia de salud
+S3-171|la oficina|oficina|aportes a pensión
+S3-172|la policía|policía|protección
+S3-173|la oficina|oficina|antes notaría (G3: sin casos en AR, allí escribanía)
+S3-176|el registro|registro|registro civil; antes notaría (G3)
+N02|el metro|metro|antes: el bus
+N03|el banco|banco|sin cambio
+N04|una demanda|demanda|sin cambio
+N20|registro|registro|sin cambio
+## CO/música
+S3-000|pop|pop|
+S3-007|vals|vals|
+S3-010|danza|danza|
+S3-011|danza|danza|
+S3-194|vals|vals|
+S3-196|rock|rock|
+S3-199|banda|banda|conjunto
+S3-200|pop|pop|
+S3-204|tambor|tambor|instrumento de percusión; antes pandereta (G3 4,5)
+S3-209|vals|vals|
+S3-211|rock|rock|
+S3-212|pop|pop|
+S3-213|el festival|festival|festival distrital
+S3-216|guitarra|guitarra|instrumento de cuerda
+S3-661|un cantante|cantante|nombre propio a nombre común (precedente IMSS, Turista)
+S3-662|una orquesta|orquesta|nombre propio a nombre común
+N06|mucho pop|pop|sin cambio
+N11|vals|vals|sin cambio
+N12|rock|rock|sin cambio
+N13|danza|danza|sin cambio
+## CO/dialecto
+S3-017|la cena|cena|comida de la tarde; antes merienda (G3 4,8) y café (G5: café evoca Colombia)
+S3-018|el taxi|taxi|transporte
+S3-019|grupo|grupo|grupo de amigos
+S3-020|amigo|amigo|
+S3-021|aburrimiento|aburrimiento|
+S3-022|genial|genial:A|adjetivo
+S3-241|la zona|zona|zona para estacionar
+S3-243|valentía|valentía|
+S3-244|elegante|elegante:A|adjetivo; acepción elegante
+S3-246|maravilla|maravilla|cosa excelente
+S3-248|mango|mango|fruta
+S3-252|cansado|cansado:A|estado físico
+S3-254|presumido|presumido:A|
+S3-259|carpeta|carpeta|útil de oficina
+S3-260|problema|problema|en apuros; depende del marco
+S3-261|amigo|amigo|
+S3-264|policía|policía|
+N07|un té|té|sin cambio
+N17|fruta|fruta|sin cambio
+N18|vino|vino|sin cambio
+N19|bolígrafo|bolígrafo|sin cambio
+## MX/platos
+S3-026|hamburguesa|hamburguesa|
+S3-028|hamburguesa|hamburguesa|antes croqueta (G5 media)
+S3-031|albóndigas|albóndiga|
+S3-267|ensalada|ensalada|
+S3-268|lomo|lomo|antes bistec (G3)
+S3-269|cordero|cordero|
+S3-270|té con leche|té,leche|bebida caliente; antes café con leche y chocolate caliente (palabra compartida; G5)
+S3-271|postre|postre|antes flan (G3 5,7)
+S3-272|pollo|pollo|antes pollo asado (G5: asado evoca Argentina)
+S3-275|lomo|lomo|corte de carne
+S3-280|guiso|guiso|
+S3-285|hamburguesas|hamburguesa|
+S3-286|ensaladas|ensalada|antes espaguetis (G3 10,8) y croquetas (G5 media)
+S3-287|mariscos|marisco|antes caracoles (G3 3,5)
+S3-288|pizzas|pizza|antes croquetas (G5 media)
+S3-291|pizzas|pizza|
+S3-293|estofado|estofado|
+S3-294|panes|pan|antes panecillos (G3)
+S3-296|galletas de avena|galleta,avena|antes pan de leche (palabras compartidas) y postre de chocolate (G5)
+S3-297|hamburguesas|hamburguesa|
+S3-298|albóndigas|albóndiga|
+S3-301|té frío|té,frío:A|bebida fría; antes chocolate (G5: chocolate asociado a México)
+S3-302|cerveza|cerveza|bebida alcohólica
+S3-311|jugo|jugo|bebida
+S3-312|ensaladas|ensalada|
+S3-313|papa|papa|antes maíz (G5: maíz asociado a México); lema compartido con el Papa
+MX01|unas hamburguesas|hamburguesa|sin cambio
+MX06|pizza|pizza|sin cambio
+MX07|pasta|pasta|antes: lasaña (marco compartido con AR07)
+MX08|pollo|pollo|sin cambio
+MX15|costillas de cerdo|costilla,cerdo|sin cambio
+## MX/instituciones
+S3-034|el instituto|instituto|elecciones
+S3-035|la clave|clave|clave de registro
+S3-037|la oficina|oficina|consumidor
+S3-038|el banco|banco|usuarios de servicios financieros
+S3-039|la escuela|escuela|educación
+S3-314|el banco|banco|
+S3-315|el banco|banco|
+S3-316|el banco|banco|
+S3-317|la autopista|autopista|caminos de cuota
+S3-323|la empresa|empresa|agua
+S3-328|la fundación|fundación|asistencia social a familias
+S3-330|el registro|registro|propiedad industrial
+S3-331|el seguro|seguro|adultos mayores
+S3-332|el seguro|seguro|protección al ahorro
+S3-333|la agencia|agencia|turismo
+S3-342|el club|club|deporte
+S3-343|la empresa|empresa|bosques
+S3-344|la editorial|editorial|libros de texto
+S3-348|el banco|banco|
+S3-352|la universidad|universidad|
+MX02|el banco|banco|sin cambio
+MX09|seguro|seguro|sin cambio
+MX10|régimen fiscal|régimen,fiscal:A|sin cambio
+MX11|banco|banco|sin cambio
+MX16|cuenta|cuenta|sin cambio
+## MX/música
+S3-367|guitarra|guitarra|instrumento
+S3-370|coro|coro|canto a varias voces
+S3-373|orquesta|orquesta|conjunto
+S3-377|violín|violín|instrumento de cuerda; antes contrabajo (G3 6,5)
+S3-380|un cantante|cantante|nombre propio a nombre común
+S3-381|una cantante|cantante|
+S3-383|una cantante|cantante|
+S3-384|un cantante|cantante|
+S3-385|vals|vals|
+S3-393|violonchelo|violonchelo+violoncelo+chelo|instrumento
+S3-396|un cantante|cantante|
+S3-637|un cantante|cantante|
+S3-638|una cantante|cantante|
+S3-639|una cantante|cantante|
+S3-640|un cantante|cantante|
+S3-641|danza|danza|
+S3-642|tambor|tambor|
+S3-643|guitarra|guitarra|
+S3-644|tambor|tambor|antes xilófono (G3)
+MX03|música|música|sin cambio (lema bajo 'músico' en la lista)
+MX12|vals|vals|sin cambio
+MX13|rock|rock|sin cambio
+## MX/dialecto
+S3-047|abrigo|abrigo|prenda
+S3-049|rubio|rubio:A|
+S3-053|excelente|excelente:A|antes bonito (G3 3,2: en Argentina lindo)
+S3-054|buenísimo|bueno:A|superlativo
+S3-440|zapato|zapato|calzado (como popote/vaso)
+S3-441|triste|triste:A|
+S3-443|barato|barato:A|de poca calidad
+S3-445|trabajar|trabajar:V|
+S3-446|joven|joven|
+S3-452|presumido|presumido:A|
+S3-454|amigo|amigo|
+S3-457|verdad|verdad|
+S3-458|borracho|borracho:A|estado alterado
+S3-459|genial|genial:A|
+S3-460|bar|bar|
+S3-462|patio|patio|
+MX18|vasos|vaso|sin cambio
+MX19|calle|calle|sin cambio
+MX20|hijo|hijo|sin cambio
+MX21|amigo|amigo|sin cambio
+## AR/platos
+S3-055|pan con jamón|pan,jamón|
+S3-056|pan|pan|
+S3-057|pan|pan|antes panecillo (G3)
+S3-058|hamburguesa|hamburguesa|
+S3-465|mermelada|mermelada|
+S3-467|costillas de cerdo|costilla,cerdo|antes costillas (G4: 3 palabras frente a 1)
+S3-468|galletas saladas|galleta,salado:A|
+S3-469|guiso|guiso|
+S3-470|pan|pan|
+S3-477|galletas|galleta|
+S3-478|vodka con jugo|vodka,jugo|
+S3-479|guiso|guiso|antes puré (G3 3,01)
+S3-485|postre|postre|
+S3-486|galletas dulces|galleta,dulce:A|
+S3-490|pan con pollo|pan,pollo|
+S3-493|pan frito|pan,freír:V|participio de freír
+S3-658|vísceras|víscera|
+S3-659|salchichas|salchicha|
+S3-660|(duplicado de AR08)||matambre ya está en el núcleo (AR08)
+AR01|una hamburguesa|hamburguesa|sin cambio
+AR06|pizza|pizza|sin cambio
+AR07|pasta|pasta|antes: lasaña (marco compartido con MX07)
+AR08|pollo|pollo|sin cambio
+## AR/instituciones
+S3-060|el laboratorio|laboratorio|investigación
+S3-064|el laboratorio|laboratorio|medicamentos; antes farmacia (G3 3,9)
+S3-500|la empresa|empresa|telecomunicaciones
+S3-503|el registro|registro|cooperativas
+S3-505|el hospital|hospital|trasplantes
+S3-506|el laboratorio|laboratorio|tecnología industrial
+S3-507|el laboratorio|laboratorio|sanidad agroalimentaria; antes ministerio (G3)
+S3-508|la policía|policía|
+S3-509|el cine|cine|cine
+S3-510|el instituto|instituto|estadística
+S3-524|el instituto|instituto|tecnología agropecuaria; antes ministerio (G3)
+S3-525|la empresa|empresa|cuenca
+S3-527|la aerolínea|aerolínea|aviación civil
+S3-528|la terminal|terminal|transporte
+S3-530|la auditoría|auditoría|control
+S3-533|el registro|registro|identidad
+S3-534|la universidad|universidad|
+AR02|el banco|banco|sin cambio
+AR09|seguro|seguro|sin cambio
+AR10|régimen fiscal|régimen,fiscal:A|sin cambio
+AR11|banco|banco|sin cambio
+## AR/música
+S3-065|vals|vals|
+S3-068|danza|danza|
+S3-070|balada|balada|
+S3-553|balada|balada|antes jazz (G5: muy asociado a Estados Unidos)
+S3-554|tambor|tambor|instrumento
+S3-555|pop|pop|
+S3-556|vals|vals|
+S3-566|una cantante|cantante|
+S3-575|danza|danza|
+S3-579|vals|vals|
+S3-580|balada|balada|
+S3-651|un cantante|cantante|
+S3-652|una cantante|cantante|
+S3-653|vals|vals|
+S3-654|concierto|concierto|canto improvisado
+S3-655|flauta|flauta|instrumento de viento; antes trompeta (G5: trompeta evoca el mariachi)
+S3-656|balada|balada|
+AR03|música|música|sin cambio (lema bajo 'músico' en la lista)
+AR12|vals|vals|sin cambio
+AR13|rock|rock|sin cambio
+AR15|danza|danza|sin cambio
+## AR/dialecto
+S3-078|manzana|manzana|fruta (como popote/vaso)
+S3-080|trabajo|trabajo|
+S3-081|zanahoria|zanahoria|verdura
+S3-608|barato|barato:A|
+S3-609|capricho|capricho|
+S3-611|el taxi|taxi|transporte
+S3-614|tipo|tipo|
+S3-616|molestarse|molestar:V|antes enojarse (G3 7,5: en Colombia ponerse bravo)
+S3-620|recorte|recorte|
+S3-623|mujer|mujer|
+S3-624|comer|comer:V|
+S3-626|tontería|tontería|
+S3-627|niño|niño|antes chico (G3 10,9)
+S3-628|los niños|niño|colectivo; antes los chicos (G3)
+S3-629|delincuente|delincuente|antes ladrón (G3 3,5)
+S3-630|desorden|desorden|
+AR05|el club|club|antes: la piscina (marco: clases de natación en ... municipal)
+AR18|gorra|gorra|sin cambio
+AR19|galletas|galleta|sin cambio
+AR20|calculadora|calculadora|sin cambio (lema bajo 'calculador')
