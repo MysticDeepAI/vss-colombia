@@ -1,6 +1,6 @@
-# Texto para LatamGPT (paso 4): BORRADOR, NO ENVIADO
+# Texto para LatamGPT (paso 4)
 
-Estado: listo para el OK del investigador. No se envió nada a Copuchat.
+Estado: enviado el 2026-12-12 con el OK del investigador (gen-2026-12-12-06).
 
 Una consulta por casilla (12 en total), en sesión limpia cada vez, como en el paso 2
 (borrar la cookie copuchat-session y el localStorage, recargar; registrar sessionId e ids de mensaje).

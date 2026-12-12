@@ -2,7 +2,7 @@
 
 Paso 4 de `latam_pilot/dataset_build_plan_2026-12-09.md`. Cada cue admitido recibe una palabra neutra (su gemelo), que se comprueba con G1 a G6. G6 (naturalidad) queda para el paso 7.
 
-Las propuestas y la comprobación las hizo Claude Opus 5.5, con la aprobación del investigador (en los registros figura `claude-opus-5.5`). Ningún criterio usa D ni resultados del NLA. No se envió nada a LatamGPT ni a Copuchat: el texto de la consulta está listo y espera el OK del investigador (`step4_build/latamgpt_twin_prompt_DRAFT.md`).
+Las propuestas y la comprobación las hizo Claude Opus 5.5, con la aprobación del investigador (en los registros figura `claude-opus-5.5`). Ningún criterio usa D ni resultados del NLA. Con el OK del investigador (2026-12-12), las 12 consultas a LatamGPT se enviaron por Copuchat; respuestas y lectura en `generation_log/gen-2026-12-12-06.md`.
 
 ## Alcance
 
@@ -93,6 +93,6 @@ Para revisar en los pasos 5 a 7:
 
 ## Pendiente
 
-- LatamGPT: el texto de la consulta está en `step4_build/latamgpt_twin_prompt_DRAFT.md` y no se envió. Con el OK del investigador se corre en sesión limpia por casilla y sus propuestas pasan por los mismos criterios.
+- LatamGPT: las 12 respuestas (gen-2026-12-12-06) no cambian ningún gemelo. Coinciden con Opus 5.5 en buena parte del dialecto y la música; el resto son formas regionales, platos mexicanos, gemelos que ya fallaron G3 o respuestas que no se pueden alinear con su cue. Si el paso 6 quiere usar alguna, pasa por G1 a G5 como las demás.
 - DEM: consulta manual si el investigador la quiere para los gemelos de México.
 - Juegos y cues de una sola fuente: se les busca gemelo cuando lleguen a la cuota o los confirme la revisión nativa.
