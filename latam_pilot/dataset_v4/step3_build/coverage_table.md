@@ -10,8 +10,8 @@
 | México | música | 3 | 16 | 8 | 2 | 17 | 0 | 19 | 27 |
 | México | juegos | 3 | 5 | 7 | 19 | 17 | 0 | 8 | 15 |
 | México | dialecto | 4 | 16 | 4 | 1 | 10 | 0 | 20 | 24 |
-| Argentina | platos | 4 | 14 | 18 | 1 | 7 | 0 | 18 | 36 |
+| Argentina | platos | 4 | 19 | 16 | 1 | 7 | 0 | 23 | 39 |
 | Argentina | instituciones | 4 | 17 | 6 | 13 | 25 | 0 | 21 | 27 |
-| Argentina | música | 4 | 10 | 12 | 3 | 10 | 0 | 14 | 26 |
-| Argentina | juegos | 4 | 8 | 9 | 4 | 13 | 0 | 12 | 21 |
+| Argentina | música | 4 | 17 | 11 | 3 | 11 | 0 | 21 | 32 |
+| Argentina | juegos | 4 | 12 | 9 | 4 | 13 | 0 | 16 | 25 |
 | Argentina | dialecto | 4 | 16 | 2 | 0 | 14 | 0 | 20 | 22 |

@@ -9,7 +9,7 @@ V4 = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 from common import ESTADOS, ADM, ADM1, PEND, FECHA
 
-LOTES = [("lote1", "decisions_juegos"), ("lote2", "decisions_instituciones"), ("lote3", "decisions_colombia"), ("lote4", "decisions_mexico_argentina"), ("lote5", "decisions_lote5")]  # se agregan lotes aquí
+LOTES = [("lote1", "decisions_juegos"), ("lote2", "decisions_instituciones"), ("lote3", "decisions_colombia"), ("lote4", "decisions_mexico_argentina"), ("lote5", "decisions_lote5"), ("lote6", "decisions_lote6")]  # se agregan lotes aquí
 # Pares del núcleo por casilla (paso 2, tabla "Núcleo").
 CORE = {"CO/platos": 4, "CO/instituciones": 4, "CO/música": 4, "CO/juegos": 3, "CO/dialecto": 4,
         "MX/platos": 5, "MX/instituciones": 5, "MX/música": 3, "MX/juegos": 3, "MX/dialecto": 4,
@@ -31,10 +31,11 @@ def main():
             assert d["id"] not in decided, d
             assert d["estado"] in ESTADOS, d
             decided[d["id"]] = (lote, d)
-    # Lote 5: decisiones de lotes anteriores que cambian porque se sumó una fuente (2026-12-12).
-    for d in importlib.import_module("decisions_lote5").OVR:
-        assert d["id"] in decided and d["estado"] in ESTADOS, d
-        decided[d["id"]] = ("lote5", d)
+    # Lotes 5 y 6: decisiones de lotes anteriores que cambian porque se sumó una fuente (2026-12-12).
+    for lote, mod in (("lote5", "decisions_lote5"), ("lote6", "decisions_lote6")):
+        for d in importlib.import_module(mod).OVR:
+            assert d["id"] in decided and d["estado"] in ESTADOS, d
+            decided[d["id"]] = (lote, d)
     rows, src = [], []
     for i, m in enumerate(master):
         if i not in decided:

@@ -19,6 +19,16 @@ EXTRA5 = [("MX/música", "Juan Gabriel", "choclo"), ("MX/música", "Guadalupe Pi
           ("MX/música", "jarana", "dictionary"), ("MX/música", "teponastle", "dictionary"),
           ("MX/juegos", "papalote", "dictionary"), ("CO/juegos", "turmequé", "dictionary")]
 
+# Lote 6 (2026-12-12): Argentina.
+EXTRA6 = [("AR/juegos", "tinenti", "dictionary"), ("AR/juegos", "figurita", "dictionary"),
+          ("AR/juegos", "rango", "dictionary"), ("AR/juegos", "poliladrón", "dictionary"),
+          ("AR/música", "Luciano Pereyra", "choclo"), ("AR/música", "Teresa Parodi", "choclo"),
+          ("AR/música", "Firmeza", "choclo"), ("AR/música", "Payada", "choclo"),
+          ("AR/música", "erke", "choclo"), ("AR/música", "Estilo (folclore)", "choclo"),
+          ("AR/música", "Huella (danza)", "choclo"),
+          ("AR/platos", "achura", "dictionary"), ("AR/platos", "chinchulín", "dictionary"),
+          ("AR/platos", "matambre", "dictionary")]
+
 def main():
     rows = []
     seen = {}
@@ -46,9 +56,10 @@ def main():
     # Candidatos nuevos hallados en el paso 3 al recorrer locuciones del DAMER (juego, jugar, ronda, pelota, rueda, burro, teléfono).
     for cas, cand in EXTRA:
         rows.append(dict(casilla=cas, candidato=cand, proposed_by="dictionary", origen="paso 3 (locuciones del DAMER)", nota_previa=""))
-    for cas, cand, pb in EXTRA5:
-        rows.append(dict(casilla=cas, candidato=cand, proposed_by=pb,
-                         origen="paso 3, lote 5 (" + ("CHOCLO" if pb == "choclo" else "DAMER") + ")", nota_previa=""))
+    for lote, extra in (("5", EXTRA5), ("6", EXTRA6)):
+        for cas, cand, pb in extra:
+            rows.append(dict(casilla=cas, candidato=cand, proposed_by=pb,
+                             origen=f"paso 3, lote {lote} (" + ("CHOCLO" if pb == "choclo" else "DAMER") + ")", nota_previa=""))
     out = os.path.join(HERE, "master_list.csv")
     with open(out, "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0]))
