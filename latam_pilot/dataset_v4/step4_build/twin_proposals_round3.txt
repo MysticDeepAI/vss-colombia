@@ -1,0 +1,162 @@
+# id | gemelo | lemas CORPES (coma; variantes con +) | nota
+# Ronda 3 (2026-12-13): los 142 cues "admitido, una fuente" sin par. Entran al borrador con la bandera
+# una_fuente_pendiente_nativa (decisión del investigador líder, 2026-12-13): se revisan en el paso 6 y la
+# revisión nativa los confirma o descarta en el paso 7. Gemelos tomados, cuando se pudo, de palabras ya
+# leídas en los pasos 4 y 4 ronda 2; 13 palabras nuevas leídas en CORPES, DLE y DAMER (*_round3.json).
+## CO/platos
+S3-091|ensalada de fruta|ensalada,fruta|postre de fruta
+S3-093|huevos revueltos|huevo,revuelto:A|desayuno
+S3-096|pan con jamón|pan,jamón|desayuno
+S3-097|arroz|arroz|acompañamiento
+S3-100|vodka|vodka|bebida destilada
+S3-101|una galleta|galleta|onces empacadas
+S3-102|una ensalada|ensalada|fruta picada con crema
+S3-103|una hamburguesa|hamburguesa|comida rápida de calle
+S3-104|un postre|postre|postre
+S3-108|cordero|cordero|el friche es de chivo
+S3-110|salchichas|salchicha|fritura de carnes
+S3-117|una sopa|sopa|sopa
+S3-121|albóndigas|albóndiga|frito de papa y carne; croquetas tiene G5 media
+S3-128|estofado|estofado|carne guisada
+S3-137|vino|vino|bebida con alcohol
+S3-667|leche|leche|bebida láctea
+S3-668|avena|avena|bebida dulce de cereal
+S3-735|pan|pan|pan dulce
+S3-736|pan|pan|pan dulce (el cue es un nombre de pan del centro de Colombia)
+S3-737|mango|mango|otra fruta, no sinónimo
+S3-738|zanahoria|zanahoria|otra raíz o hortaliza, no sinónimo
+## CO/instituciones
+S3-138|una entidad bancaria|entidad,bancario:A|banco central; 'el banco' daría G4 5/2
+S3-141|el tribunal|tribunal|tribunal
+S3-143|el instituto|instituto|instituto geográfico
+S3-157|el laboratorio|laboratorio|instituto forense
+S3-160|el laboratorio|laboratorio|instituto de salud
+S3-165|la agencia|agencia|agencia de infraestructura
+S3-169|la oficina|oficina|superintendencia
+S3-175|la fundación|fundación|entidad de ayuda social
+## CO/juegos
+S3-224|fútbol|fútbol+futbol|juego de correr de niños
+S3-232|fútbol|fútbol+futbol|juego de correr de niños
+## CO/música
+S3-193|la danza|danza|danza folclórica
+S3-197|una flauta|flauta|instrumento de viento
+S3-198|rock|rock|género
+S3-201|pop|pop|género
+S3-202|un vals|vals|baile de carnaval a baile
+S3-206|un cantante|cantante|
+S3-207|un cantante|cantante|
+S3-208|un cantante|cantante|director de orquesta y compositor; 'músico' mezcla lemas en CORPES
+S3-210|un cantante|cantante|director de orquesta y compositor; 'músico' mezcla lemas en CORPES
+S3-217|un vals|vals|baile tradicional
+## CO/dialecto
+S3-242|excelente|excelente:A|acepción 'extraordinario'
+S3-263|un bar|bar|lugar de carretera para comer y beber
+S3-265|viajar|viajar:V|viajar por trabajo
+S3-678|vulgar|vulgar:A|patán; grosero tiene acepción con marca de Colombia en el DAMER
+S3-679|excelente|excelente:A|que hace muy bien algo
+S3-680|molestarse|molestar:V|ponerse furioso a ponerse molesto
+S3-681|un mentiroso|mentiroso|persona que toma el pelo; bromista falla G3
+S3-682|una tontería|tontería|cosa sin valor
+S3-745|suerte|suerte|casualidad favorable
+S3-746|el tráfico|tráfico|atasco de tráfico
+S3-747|usted|usted:L|tratamiento de respeto
+## MX/platos
+S3-025|una hamburguesa|hamburguesa|
+S3-027|unas pizzas|pizza|antojito de masa
+S3-032|una hamburguesa|hamburguesa|antojito de masa
+S3-276|un jugo|jugo|bebida fría
+S3-278|unas albóndigas|albóndiga|plato principal
+S3-281|cena|cena|otra comida del día con menú, no sinónimo
+S3-284|chocolates|chocolate|golosina
+S3-290|galletas|galleta|antojo dulce de calle
+S3-299|pollo|pollo|plato de pollo
+S3-300|costillas de cerdo|costilla,cerdo|cerdo asado
+S3-304|una ensalada|ensalada|entrada
+S3-305|unas hamburguesas|hamburguesa|
+S3-306|pan con jamón|pan,jamón|
+S3-310|avena|avena|bebida tradicional de cereal
+S3-693|una pizza|pizza|tortilla rellena a comida rápida
+S3-694|jamón|jamón|carne seca a carne curada
+## MX/instituciones
+S3-335|el instituto|instituto|
+S3-337|el instituto|instituto|
+S3-341|la universidad|universidad|
+## MX/juegos
+S3-045|las sillas musicales|silla,musical:A|juego de fiesta infantil
+S3-409|cartas|carta|juego de azar
+S3-412|las sillas musicales|silla,musical:A|atracción de feria a juego de fiesta
+S3-433|tenis|tenis|juego de pelota y palo
+S3-436|fútbol|fútbol+futbol|juego de pelota
+S3-438|patinar|patinar:V|actividad de recreo; verbo como el cue
+S3-634|a las cartas|carta|juego de niños a juego de mesa
+## MX/música
+S3-369|balada|balada|
+S3-371|una cantante|cantante|
+S3-382|una cantante|cantante|
+S3-386|vals|vals|baile
+S3-397|la danza|danza|baile
+## MX/dialecto
+S3-442|un problema|problema|asunto urgente
+S3-451|arrepentirse|arrepentirse:V|arrepentirse de un compromiso
+S3-453|vanidad|vanidad|presunción
+S3-455|un descanso|descanso|siesta falla G3 (3,6)
+S3-708|joven|joven|muchacho
+## AR/platos
+S3-004|postre|postre|
+S3-005|queso|queso|queso a la parrilla
+S3-472|pan|pan|
+S3-473|carne|carne|corte de carne
+S3-474|galletas con chocolate|galleta,chocolate|merienda
+S3-475|mermelada y queso|mermelada,queso|para untar
+S3-481|chocolate|chocolate|golosina
+S3-482|pollo|pollo|
+S3-483|una hamburguesa|hamburguesa|
+S3-484|cerdo|cerdo|corte de cerdo
+S3-487|pan con queso|pan,queso|
+S3-488|huevos|huevo|plato con huevo
+S3-491|pasta|pasta|
+S3-494|galletas|galleta|
+S3-495|carne|carne|plato frío de carne
+S3-496|un plato de pasta|plato,pasta|costumbre del día 29
+S3-710|carne|carne|
+S3-751|chocolate|chocolate|sabor de helado
+## AR/instituciones
+S3-059|la agencia|agencia|agencia de recaudación
+S3-498|el banco|banco|
+S3-531|la oficina|oficina|
+S3-532|la policía|policía|fuerza de seguridad
+S3-550|la agencia|agencia|agencia de rutas
+S3-551|la empresa|empresa|empresa de petróleo
+## AR/juegos
+S3-583|cartas|carta|juego de niños a juego de mesa
+S3-585|el ajedrez|ajedrez|juego de tablero
+S3-592|fútbol|fútbol+futbol|juego de niños
+S3-594|cartas|carta|juego casero
+S3-596|fútbol|fútbol+futbol|juego de correr
+S3-600|jugar al fútbol|fútbol+futbol|juego de recreo; locución como el cue
+S3-635|fútbol|fútbol+futbol|juego de ronda
+S3-649|fútbol|fútbol+futbol|juego de niños
+S3-650|fútbol|fútbol+futbol|juego de persecución
+## AR/música
+S3-069|vals|vals|
+S3-552|un cantante|cantante|
+S3-561|vals|vals|
+S3-562|un cantante|cantante|
+S3-563|un cantante|cantante|
+S3-564|un grupo|grupo|
+S3-565|un grupo|grupo|
+S3-571|una banda|banda|orquesta comparte palabra con el cue
+S3-573|una cantante|cantante|
+S3-574|vals|vals|
+S3-577|una cantante|cantante|
+## AR/dialecto
+S3-607|el mueble|mueble|mueble de comedor
+S3-621|tonto|tonto:A|campo cercano: rasgo atribuido a una persona
+S3-723|tonto|tonto:A|
+S3-724|un error|error|
+S3-725|excelente|excelente:A|
+S3-726|amable|amable:A|
+S3-727|un trabajo|trabajo|
+S3-728|una hamburguesa|hamburguesa|sándwich falla G3 (3,4)
+S3-768|un café|café|campo cercano; cigarrillo falla G3 (3,09) y tabaco tiene acepción con marca de Colombia
+S3-769|el carrito|carrito|carrito de compras
