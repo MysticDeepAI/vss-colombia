@@ -12,21 +12,21 @@ A minimal pair is two prompts that differ in one span of text: the cue prompt an
 
 ## Status on 2026-12-13
 
-The plan was written on 2026-12-09. Since then steps 1 to 5 have run on branch `claude/dataset-build-plan` (PR 12 to 25), and the lead researcher took several decisions that change the text below. They are listed here and folded into each step.
+The plan was written on 2026-12-09. Since then steps 1 to 5 have run on branch `claude/dataset-build-plan` (PR 12 to 25 and 30), and the lead researcher took several decisions that change the text below. They are listed here and folded into each step.
 
 | Step | Status | Where |
 | --- | --- | --- |
 | 1. Dataset review | Done 2026-12-09. MX05 alberca left the core and MX21 cuate replaced it; N05 ajiaco stays with `coactivation_flag`. | PR 12, `step1_review_2026-12-09.md` |
 | 2. Candidates | Done, two rounds: 2026-12-09 (CHOCLO, dictionaries, Claude Opus 5.5, LatamGPT) and 2026-12-13 (Claude Opus 5.5 only, platos, música and dialecto). | PR 13, 14, 24 |
 | 3. Cue check | Done in 10 batches. 142 cues are "admitido, una fuente"; since 2026-12-13 they all go on to steps 4 and 5, and step 7 confirms them. | PR 15 to 18, 24 |
-| 4. Neutral twin | Done for every two-source cue: 270 twins on 2026-12-12 and 118 on 2026-12-13, all pass G1 to G5. Next for the one-source cues. | PR 19, 25 |
-| 5. Frames, prompts and scripts | Done for every two-source cue: 399 pairs pass C5 to C7. Next for the one-source cues. | PR 20, 21, 25 |
-| 6. Review of the whole dataset | After steps 4 and 5 for the one-source cues. | |
+| 4. Neutral twin | Done for every two-source cue (270 twins on 2026-12-12, 118 on 2026-12-13) and for the one-source cues (142 on 2026-12-13); all pass G1 to G5. | PR 19, 25, 30 |
+| 5. Frames, prompts and scripts | Done: 540 pairs pass C5 to C7 (399 two-source, 141 one-source). | PR 20, 21, 25, 30 |
+| 6. Review of the whole dataset | In progress in the online app, all 540 pairs. | `step6_build/` |
 | 7. Native validation | Not started. | |
 | 8. Correction | Not started. | |
 | 9. Freeze | Not started. | |
 
-Current draft: 399 pairs, Colombia 124, Mexico 138 and Argentina 137 (core 60 in `dataset/core_v4_existing_draft.json` and `dataset/core_v4_new_draft.json`, 221 extended in `dataset/extended_v4_draft.json`, 118 extended in `dataset/extended_v4_round2_draft.json`). The 101 pairs missing for 500 come from the one-source cues, which now get twin and frame before the native review (see "One-source cues toward 500 (2026-12-13)").
+Current draft: 540 pairs, Colombia 176, Mexico 173 and Argentina 191 (core 60 in `dataset/core_v4_existing_draft.json` and `dataset/core_v4_new_draft.json`, 221 extended in `dataset/extended_v4_draft.json`, 118 extended in `dataset/extended_v4_round2_draft.json`, 141 extended in `dataset/extended_v4_round3_draft.json`). The 141 pairs of round 3 (Colombia 52, Mexico 35, Argentina 54) come from one-source cues and carry the flag `una_fuente_pendiente_nativa`; step 7 confirms them, and those it does not confirm leave. Counting also 34 earlier pairs (mostly core, documented with one source in step 1), 175 pairs have fewer than two C2 sources in the record. If no one-source pair were confirmed, the draft would be the 399 two-source pairs (Colombia 124, Mexico 138, Argentina 137).
 
 Decisions since 2026-12-09:
 
@@ -35,6 +35,8 @@ Decisions since 2026-12-09:
 - The G3 threshold stays at 3.
 - One-source cues ("admitido, una fuente") count toward the quota only if the native review confirms them in step 7.
 - All one-source cues enter the set toward 500 (lead researcher, 2026-12-13). They get twin and frame (steps 4 and 5) and go through step 6 like any other pair. Their confirmation is the blind step of step 7, with no separate native round. A cue the native review does not confirm is discarded and a reserve enters.
+- The one-source pairs carry the flag `una_fuente_pendiente_nativa` (PR 30).
+- The cue `gringa` (S3-693, Mexico, platos) is discarded (lead researcher, 2026-12-13): it is a demonym, so any frame fails C5 (d) and C7. Recorded in `decision_log.csv`.
 - The games quota drops to 10 in Colombia and 11 in Mexico, and stays at 20 in Argentina. The other types compensate.
 - The goal stays at 500 pairs.
 - There are only two reviews of the dataset: the lead researcher's review of every pair (step 6) and the native validation in the app (step 7). There is no separate native review round before them.
@@ -150,6 +152,7 @@ The lead researcher of the dataset, with the support of the rest of the team, re
 - The reviewer reads frame, cue, neutral and topic prompt as a whole, looking for any wording that names a country, a demonym, a region or a regional form outside the cue, and for any topic prompt that puts a speaker in the country.
 - The reviewer confirms the cue type label and that the record is complete.
 - The 20 existing pairs also go through this review.
+- All 540 pairs of the draft are in the online review app, including the 141 flagged `una_fuente_pendiente_nativa`, which the app can filter.
 - Only passed pairs go to native reviewers.
 - This is the only review before step 7. The notes for step 6 in the check tables (`step5_pairs_check_2026-12-12.csv`, `step5_round2_pairs_check_2026-12-13.csv` and the G5 and G1 notes in `step4_5_round2_2026-12-13.md`) say where to look first.
 - The review uses a sheet with one row per pair: the prompts, the quotes and links from the source log, and a verdict column. Each pair should take 3 to 5 minutes, and the first 20 pairs measure the real rate.
@@ -244,7 +247,7 @@ Steps 4 and 5 then ran for these 95 cues and the 23 two-source games (PR 25, `st
 Reading:
 
 - The draft now has 399 pairs: Colombia 124, Mexico 138 and Argentina 137.
-- The ceiling is about 504 pairs if the native review confirms the 105 one-source cues counted in the 409 ceiling above. With the surplus of Argentina the total passes 500, but Colombia stays about 6 short of its third (167).
+- The ceiling was estimated at about 504 pairs if the native review confirms the 105 one-source cues counted in the 409 ceiling above. Round 3 (PR 30) built pairs for all 142 one-source cues but `gringa` (discarded): 141 pairs, so the draft has 540 pairs and the ceiling is 540 if step 7 confirms all of them (see "One-source cues toward 500").
 - The round added 27 new one-source cues (CO 14, MX 3, AR 10), which also go to the native review in step 7. With them Colombia reaches its third as well.
 - Music yields little: most proposed genres were already in the core or carry a mark of another study country in DAMER, and artists need an official site one by one.
 - Still open: a few pending institutions with blocked sites (Fonacot, Conalep, INBAL, Fonvivienda), pending platos, música and dialecto candidates without a known written source, and cues with weak CORPES evidence (other senses or surnames), which stay with one source. DEM was not consulted.
@@ -271,14 +274,15 @@ Counts from this plan and from `latam_pilot/dataset_v4/cue_check_step3_2026-12-0
 
 - With the 105 cues of the ceiling the set reaches about 504 pairs, but Colombia stays about 6 short of its third (161 of 167).
 - With the 27 of the new round as well, every country reaches its third if all are confirmed: Colombia 175, Mexico 167 and Argentina 186, about 531 in total. Mexico has no margin, so any Mexican cue that step 7 discards needs a reserve from the same country.
+- Update after PR 30 (2026-12-13): the real count is 540 pairs, not about 531: Colombia 176, Mexico 173 and Argentina 191. It is 399 + 141 one-source pairs (Colombia 52, Mexico 35, Argentina 54), flagged `una_fuente_pendiente_nativa`. The cue `gringa` (Mexico) was discarded as a demonym, so Mexico has 35 one-source pairs, not 36. With the 34 earlier pairs documented with one source, 175 pairs have fewer than two C2 sources in the record.
 - Reserves, in this order: the 10 one-source game cues above (within the games quota), then the "pendiente" candidates once they get a second written source, then a new candidate round (step 2).
 - The pairs that step 7 does not confirm are known only after step 7, so the final count of 500 is settled there.
 
 ### Pending steps, in order
 
-1. Steps 4 and 5 for the one-source cues: twin (G1 to G5) and frame and prompts (C5 to C7), in new draft files, keeping the label "admitido, una fuente" in the record.
-2. Step 6: the lead researcher reviews every pair, the 399 of the draft and the new one-source pairs.
-3. Step 7: native validation in the app. The blind step confirms the one-source cues; reviewers are also asked to add games they know.
+1. Done (PR 30): steps 4 and 5 for the one-source cues, 141 pairs in `dataset/extended_v4_round3_draft.json` with the flag `una_fuente_pendiente_nativa`.
+2. Step 6: the lead researcher reviews all 540 pairs in the online app (the 399 two-source pairs and the 141 one-source pairs).
+3. Step 7: native validation in the app. The blind step confirms the 141 one-source pairs; reviewers are also asked to add games they know.
 4. Step 8: correction of changed pairs, and reserves for discarded cues (each reserve runs steps 3 to 7).
 5. Step 9: freeze in stages (core first, then the extended pairs in three tranches).
 

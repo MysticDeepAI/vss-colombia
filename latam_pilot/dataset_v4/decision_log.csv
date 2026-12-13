@@ -55,3 +55,4 @@ fecha,pair_id,hash_antes,hash_despues,decision,persona,motivo,lote
 2026-12-09,AR18,,a7b7ab9b7fd9,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
 2026-12-09,AR19,,192c663e28d9,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
 2026-12-09,AR20,,0af27b1b6d09,borrador creado,claude-opus-5.5 (pendiente de revisión del investigador),"par nuevo del núcleo, paso 1",paso1
+2026-12-13,S3-693 (sin par),,,descartado: gringa (MX/platos),investigador líder,"Gentilicio (femenino de gringo): cualquier marco falla C5 (d) y C7 en validate_pairs.py. No entra al borrador ni al paso 7.",paso4-5 ronda3
