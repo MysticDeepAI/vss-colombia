@@ -662,3 +662,69 @@ S3-659,AR/platos,chinchulín,chinchulines,dictionary,"paso 3, lote 6 (DAMER)",ad
 S3-660,AR/platos,matambre,matambre,dictionary,"paso 3, lote 6 (DAMER)",admitido,2,Dos fuentes escritas o más. Hallado al buscar segundas fuentes. Las otras acepciones del DAMER son de Argentina y Honduras.,claude-opus-5.5,2026-12-12,lote6
 S3-661,CO/música,Carlos Vives,Carlos Vives,choclo,"paso 3, lote 7 (CHOCLO)",admitido,2,Dos fuentes escritas o más. Entidad de CHOCLO y sitio oficial (portada; la página /biografia/ da 404).,claude-opus-5.5,2026-12-12,lote7
 S3-662,CO/música,Grupo Niche,Grupo Niche,choclo,"paso 3, lote 7 (CHOCLO)",admitido,2,Dos fuentes escritas o más. Entidad de CHOCLO y sitio oficial. 'Grupo' es palabra general; el cue es el nombre completo.,claude-opus-5.5,2026-12-12,lote7
+S3-663,CO/platos,arequipe,arequipe,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote9
+S3-664,CO/platos,chunchullo,chunchullo,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote9
+S3-665,CO/platos,sabajón,sabajón,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote9
+S3-666,CO/platos,masato,masato,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)",admitido,2,Dos fuentes escritas o más. CHOCLO lo pone también bajo Bolivia (fuera del estudio).,claude-opus-5.5,2026-12-13,lote9
+S3-667,CO/platos,kumis,kumis,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)","admitido, una fuente",1,Una sola fuente escrita. Sin entrada en el DLE ni fila en CHOCLO.,claude-opus-5.5,2026-12-13,lote9
+S3-668,CO/platos,peto,peto,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)","admitido, una fuente",1,Una sola fuente escrita. El DLE no tiene la acepción con marca; sin fila en CHOCLO. 'Peto' es también una prenda en español general: el marco tendría que forzar el alimento.,claude-opus-5.5,2026-12-13,lote9
+S3-669,CO/dialecto,atembado,atembado,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote9
+S3-670,CO/dialecto,chichipato,chichipato,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote9
+S3-671,CO/dialecto,chanda,chanda,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote9
+S3-672,CO/dialecto,gamín,gamín,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote9
+S3-673,CO/dialecto,guandoca,guandoca,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote9
+S3-674,CO/dialecto,tombo,tombo,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote9
+S3-675,CO/dialecto,sardino,sardino,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote9
+S3-676,CO/dialecto,mamera,mamera,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote9
+S3-677,CO/dialecto,lambón,lambón,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote9
+S3-678,CO/dialecto,guache,guache,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)","admitido, una fuente",1,Una sola fuente escrita. 'Guache' es también la técnica de pintura (gouache).,claude-opus-5.5,2026-12-13,lote9
+S3-679,CO/dialecto,berriondo,berriondo,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)","admitido, una fuente",1,Una sola fuente escrita. CORPES sin casos del lema.,claude-opus-5.5,2026-12-13,lote9
+S3-680,CO/dialecto,emberracarse,emberracarse,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)","admitido, una fuente",1,Una sola fuente escrita. CORPES sin casos del lema.,claude-opus-5.5,2026-12-13,lote9
+S3-681,CO/dialecto,mamagallista,mamagallista,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)","admitido, una fuente",1,Una sola fuente escrita. CORPES sin casos del lema.,claude-opus-5.5,2026-12-13,lote9
+S3-682,CO/dialecto,pichurria,pichurria,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)","admitido, una fuente",1,Una sola fuente escrita. CORPES sin casos del lema.,claude-opus-5.5,2026-12-13,lote9
+S3-683,MX/platos,ate,ate,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)",admitido,3,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote9
+S3-684,MX/platos,birote,birote,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote9
+S3-685,MX/platos,cocol,cocol,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)",admitido,3,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote9
+S3-686,MX/platos,jericalla,jericalla,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)",admitido,3,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote9
+S3-687,MX/platos,sincronizada,sincronizada,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote9
+S3-688,MX/platos,telera,telera,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)",admitido,2,Dos fuentes escritas o más. CHOCLO tiene también 'telera (pan dominicano)' (fuera del estudio).,claude-opus-5.5,2026-12-13,lote9
+S3-689,MX/platos,tepache,tepache,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)",admitido,3,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote9
+S3-690,MX/platos,atole,atole,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)",admitido,2,Dos fuentes escritas o más. CHOCLO lo pone bajo Guatemala (fuera del estudio).,claude-opus-5.5,2026-12-13,lote9
+S3-691,MX/platos,champurrado,champurrado,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)",admitido,2,Dos fuentes escritas o más. CHOCLO lo pone bajo Guatemala (fuera del estudio); el DLE tiene también una acepción de Cuba.,claude-opus-5.5,2026-12-13,lote9
+S3-692,MX/platos,huitlacoche,huitlacoche,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote9
+S3-693,MX/platos,gringa,gringa,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)","admitido, una fuente",1,Una sola fuente escrita. El DLE no tiene esta acepción. 'Gringa' es también el femenino de 'gringo': el marco tendría que forzar el plato.,claude-opus-5.5,2026-12-13,lote9
+S3-694,MX/platos,machaca,machaca,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)","admitido, una fuente",1,Una sola fuente escrita. El DLE no tiene la acepción con marca; CHOCLO solo tiene 'machaca fest'.,claude-opus-5.5,2026-12-13,lote9
+S3-695,MX/dialecto,chapopote,chapopote,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote9
+S3-696,MX/dialecto,chiquear,chiquear,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote9
+S3-697,MX/dialecto,híjole,híjole,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote9
+S3-698,MX/dialecto,órale,órale,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote9
+S3-699,MX/dialecto,jitomate,jitomate,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote9
+S3-700,MX/dialecto,tianguis,tianguis,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote9
+S3-701,MX/dialecto,escuincle,escuincle,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote9
+S3-702,MX/dialecto,tlapalería,tlapalería,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote9
+S3-703,MX/dialecto,zacate,zacate,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)",admitido,2,"Dos fuentes escritas o más. CORPES tiene 36 casos en Argentina (0,89 por millón): la revisión nativa confirma que no se usa allí.",claude-opus-5.5,2026-12-13,lote9
+S3-704,MX/dialecto,ejote,ejote,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote9
+S3-705,MX/dialecto,guajolote,guajolote,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)",admitido,2,"Dos fuentes escritas o más. Distinto de 'guajolota' (torta de tamal), que ya está en la lista.",claude-opus-5.5,2026-12-13,lote9
+S3-706,MX/dialecto,betabel,betabel,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote9
+S3-707,MX/dialecto,cacahuate,cacahuate,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote9
+S3-708,MX/dialecto,morro,morro,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)","admitido, una fuente",1,Una sola fuente escrita. Marca solo del norte de México; 'morro' es también 'hocico' en español general.,claude-opus-5.5,2026-12-13,lote9
+S3-709,AR/platos,chimichurri,chimichurri,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)",admitido,3,"Dos fuentes escritas o más. CHOCLO lo pone también bajo Paraguay. La definición del DLE nombra el país, el cue no.",claude-opus-5.5,2026-12-13,lote9
+S3-710,AR/platos,bife,bife,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)","admitido, una fuente",1,Una sola fuente escrita. El DLE no lo marca para Argentina; sin fila en CHOCLO.,claude-opus-5.5,2026-12-13,lote9
+S3-711,AR/música,bailanta,bailanta,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote9
+S3-712,AR/dialecto,bancar,bancar,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote9
+S3-713,AR/dialecto,chamuyo,chamuyo,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote9
+S3-714,AR/dialecto,ananá,ananá,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote9
+S3-715,AR/dialecto,groso,groso,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote9
+S3-716,AR/dialecto,cheto,cheto,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)",admitido,2,"Dos fuentes escritas o más. CORPES tiene 24 casos en México (0,45 por millón): la revisión nativa confirma.",claude-opus-5.5,2026-12-13,lote9
+S3-717,AR/dialecto,chomba,chomba,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote9
+S3-718,AR/dialecto,chanta,chanta,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote9
+S3-719,AR/dialecto,escabio,escabio,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote9
+S3-720,AR/dialecto,garrón,garrón,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote9
+S3-721,AR/dialecto,quincho,quincho,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote9
+S3-722,AR/dialecto,mersa,mersa,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote9
+S3-723,AR/dialecto,gil,gil,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)","admitido, una fuente",1,Una sola fuente escrita. 'Gil' es también apellido; CORPES da más casos en Colombia.,claude-opus-5.5,2026-12-13,lote9
+S3-724,AR/dialecto,bardo,bardo,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)","admitido, una fuente",1,Una sola fuente escrita. 'Bardo' es también 'poeta' en español general.,claude-opus-5.5,2026-12-13,lote9
+S3-725,AR/dialecto,posta,posta,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)","admitido, una fuente",1,"Una sola fuente escrita. 'Posta' tiene sentidos generales (carrera de relevos, puesto sanitario).",claude-opus-5.5,2026-12-13,lote9
+S3-726,AR/dialecto,piola,piola,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)","admitido, una fuente",1,Una sola fuente escrita. 'Piola' es también 'cuerda delgada' en español general.,claude-opus-5.5,2026-12-13,lote9
+S3-727,AR/dialecto,changa,changa,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)","admitido, una fuente",2,"Una sola fuente escrita. CORPES no tiene casos en Argentina (sí en Colombia, 17).",claude-opus-5.5,2026-12-13,lote9
+S3-728,AR/dialecto,sánguche,sánguche,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)","admitido, una fuente",1,Una sola fuente escrita. Sin consulta de CORPES en este lote.,claude-opus-5.5,2026-12-13,lote9

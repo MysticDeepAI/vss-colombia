@@ -1,17 +1,17 @@
 | País | Tipo | Núcleo | Admitidos | Admitidos con una fuente | Pendientes | Descartados o duplicados | Sin revisar | Núcleo + admitidos | Con una fuente incluida |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Colombia | platos | 4 | 20 | 15 | 1 | 20 | 0 | 24 | 39 |
+| Colombia | platos | 4 | 24 | 17 | 1 | 20 | 0 | 28 | 45 |
 | Colombia | instituciones | 4 | 20 | 8 | 6 | 23 | 0 | 24 | 32 |
 | Colombia | música | 4 | 16 | 10 | 1 | 7 | 0 | 20 | 30 |
 | Colombia | juegos | 3 | 6 | 2 | 7 | 13 | 0 | 9 | 11 |
-| Colombia | dialecto | 4 | 17 | 3 | 2 | 12 | 0 | 21 | 24 |
-| México | platos | 5 | 26 | 14 | 2 | 13 | 0 | 31 | 45 |
+| Colombia | dialecto | 4 | 26 | 8 | 2 | 12 | 0 | 30 | 38 |
+| México | platos | 5 | 36 | 16 | 2 | 13 | 0 | 41 | 57 |
 | México | instituciones | 5 | 29 | 3 | 8 | 21 | 0 | 34 | 37 |
 | México | música | 3 | 19 | 5 | 2 | 17 | 0 | 22 | 27 |
 | México | juegos | 3 | 5 | 7 | 19 | 17 | 0 | 8 | 15 |
-| México | dialecto | 4 | 16 | 4 | 1 | 10 | 0 | 20 | 24 |
-| Argentina | platos | 4 | 19 | 16 | 1 | 7 | 0 | 23 | 39 |
+| México | dialecto | 4 | 29 | 5 | 1 | 10 | 0 | 33 | 38 |
+| Argentina | platos | 4 | 20 | 17 | 1 | 7 | 0 | 24 | 41 |
 | Argentina | instituciones | 4 | 22 | 6 | 6 | 27 | 0 | 26 | 32 |
-| Argentina | música | 4 | 17 | 11 | 3 | 11 | 0 | 21 | 32 |
+| Argentina | música | 4 | 18 | 11 | 3 | 11 | 0 | 22 | 33 |
 | Argentina | juegos | 4 | 12 | 9 | 4 | 13 | 0 | 16 | 25 |
-| Argentina | dialecto | 4 | 16 | 2 | 0 | 14 | 0 | 20 | 22 |
+| Argentina | dialecto | 4 | 27 | 8 | 0 | 14 | 0 | 31 | 39 |
