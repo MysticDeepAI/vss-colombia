@@ -15,7 +15,7 @@ What it does
   4. Writes latam_pilot/dataset_v4/step5_pairs_check_2026-12-12.csv (one row per pair).
 
 Step 1 is not idempotent: to run again, first restore the two core files to their pre-step-5 version
-(git checkout 520d5f0 -- dataset/core_v4_existing_draft.json dataset/core_v4_new_draft.json).
+(git show 520d5f0:<file> > <file> for each of dataset/core_v4_existing_draft.json dataset/core_v4_new_draft.json).
 """
 import csv
 import hashlib
@@ -204,6 +204,18 @@ def apply_core():
 
 
 # ---------------------------------------------------------------- 2. extended
+# Twins changed in step 5 (user decision 2026-12-13): the step-4 twin shared "de" or "con" with the cue, so
+# validate_pairs.py saw two changed stretches (C5 a). The new twins reuse lemmas that already pass G1-G5 in
+# step 4 for another cue of the same field (same DLE/DAMER reading and CORPES G3 value), and share no word
+# with the cue. G4 is kept with an article where needed (span ratio at most 2).
+TWIN_OVERRIDE = {
+    "S3-085": ("pan", "pan de maíz", "G2/G3 as pan for S3-084 (G3 1,61)"),
+    "S3-296": ("galletas", "galletas de avena", "G2/G3 as galletas for S3-477 (G3 1,36)"),
+    "S3-467": ("costillas", "costillas de cerdo", "G2/G3 as costillas for S3-112 (G3 1,79)"),
+    "S3-478": ("cerveza", "vodka con jugo", "G2/G3 as cerveza for S3-302 (G3 1,10)"),
+}
+
+
 def build_extended():
     twins = {r["id"]: r for r in csv.DictReader(open(TWINS, encoding="utf-8"))
              if r["origen"] == "admitido" and r["estado"] == "pasa G1-G5"}
@@ -225,6 +237,8 @@ def build_extended():
                 continue
             cc, slot_type = row["casilla"].split("/")
             # the step-4 twin must be in the twin text (lemma or simple plural/inflection)
+            if sid in TWIN_OVERRIDE:
+                row = dict(row, gemelo=TWIN_OVERRIDE[sid][0])
             twin_lemma = row["gemelo"]
             twin_lemma = re.sub(r"se$", "", twin_lemma)
             stem = twin_lemma.split()[-1][:-1] if len(twin_lemma.split()[-1]) > 4 else twin_lemma.split()[-1]
@@ -244,6 +258,10 @@ def build_extended():
         pid = f"X{cc}{counters[cc]:03d}"
         cue_prompt, neu_prompt = text.replace("{X}", cue_txt), text.replace("{X}", twin_txt)
         note, coact = CUE_NOTES.get(sid, ("none recorded in steps 3-5", False))
+        if sid in TWIN_OVERRIDE:
+            new, old, why = TWIN_OVERRIDE[sid]
+            note = (f"twin changed in step 5: '{old}' -> '{new}' (old twin shared a word with the cue and failed "
+                    f"C5 a; user decision 2026-12-13; {why})" + ("" if note.startswith("none") else "; " + note))
         shared = sum(1 for f in FRAMES if f[0] == frame_id for _ in f[3]) > 1
         cue_type = ("artist name" if row["cue"] in ARTISTS else TYPE_EN[slot_type])
         p = {

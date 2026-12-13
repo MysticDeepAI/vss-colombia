@@ -1,7 +1,6 @@
 XCO001 ok    es: start=14 'un aborrajado' | 'unas papas fritas'
 XCO002 ok    es: start=13 'una almojábana' | 'un pan'
-XCO003 FAIL  es: start=16 'una arepa de choclo' | 'un pan de maíz'
-         FAIL  (a) es: cue and neutral differ in more than one stretch of words
+XCO003 ok    es: start=16 'una arepa de choclo' | 'un pan'
 XCO004 ok    es: start=12 'una arepa de huevo' | 'un pan con jamón'
 XCO005 ok    es: start=15 'arroz atollado' | 'pollo con verduras'
 XCO006 ok    es: start=11 'un calentado' | 'unos huevos revueltos'
@@ -89,8 +88,7 @@ XMX015 ok    es: start=13 'chilorio' | 'guiso'
 XMX016 ok    es: start=13 'pulque' | 'cerveza'
 XMX017 ok    es: start=14 'una capirotada' | 'un postre'
 XMX018 ok    es: start=12 'carnitas' | 'pollo'
-XMX019 FAIL  es: start=15 'pan de muerto' | 'galletas de avena'
-         FAIL  (a) es: cue and neutral differ in more than one stretch of words
+XMX019 ok    es: start=15 'pan de muerto' | 'unas galletas'
 XMX020 ok    es: start=10 'molletes' | 'panes'
 XMX021 ok    es: start=14 'café de olla' | 'té con leche'
 XMX022 ok    es: start=14 'elote' | 'papa'
@@ -157,12 +155,10 @@ XAR001 ok    es: start=14 'arrope' | 'mermelada'
 XAR002 ok    es: start=13 'un morcipán' | 'una hamburguesa'
 XAR003 ok    es: start=15 'sándwich de miga' | 'pan con jamón'
 XAR004 ok    es: start=10 'humita' | 'un guiso'
-XAR005 FAIL  es: start=15 'asado de tira' | 'costillas de cerdo'
-         FAIL  (a) es: cue and neutral differ in more than one stretch of words
+XAR005 ok    es: start=15 'un asado de tira' | 'unas costillas'
 XAR006 ok    es: start=11 'achuras' | 'vísceras'
 XAR007 ok    es: start=13 'carbonada' | 'guiso'
-XAR008 FAIL  es: start=13 'fernet con coca' | 'vodka con jugo'
-         FAIL  (a) es: cue and neutral differ in more than one stretch of words
+XAR008 ok    es: start=13 'fernet con coca' | 'una cerveza'
 XAR009 ok    es: start=14 'una pastafrola' | 'un postre'
 XAR010 ok    es: start=12 'chinchulines' | 'salchichas'
 XAR011 ok    es: start=15 'pastelitos criollos' | 'galletas dulces'
@@ -224,4 +220,4 @@ XAR066 ok    es: start=12 'pibe' | 'niño'
 XAR067 ok    es: start=17 'pavada' | 'tontería'
 XAR068 ok    es: start=12 'chabón' | 'tipo'
 
-221 pairs checked, 4 with hard_fail
+221 pairs checked, 0 with hard_fail

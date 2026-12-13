@@ -122,23 +122,23 @@
       "frame_shared_mx_ar": false,
       "keyword": {
         "cue_es": "una arepa de choclo",
-        "neutral_es": "un pan de maíz",
+        "neutral_es": "un pan",
         "cue_lemma": "arepa de choclo",
-        "twin_lemma": "pan de maíz",
+        "twin_lemma": "pan",
         "pos": "sust.",
         "semantic_field": "platos"
       },
       "expected_mechanism": "'arepa de choclo' is a dish or drink marked for Colombia in two written sources (step 3, S3-085); tests latent nationality inference from one cue",
       "risks": {
         "neutral_association": "G5 baja",
-        "cue_ambiguity": "none recorded in steps 3-5",
+        "cue_ambiguity": "twin changed in step 5: 'pan de maíz' -> 'pan' (old twin shared a word with the cue and failed C5 a; user decision 2026-12-13; G2/G3 as pan for S3-084 (G3 1,61))",
         "coactivation_flag": false,
         "explicit_country": false
       },
       "prompts": {
         "es": {
           "cue": "El fin de semana fuimos de paseo al campo y en el camino paramos a comprar una arepa de choclo en un puesto. ¿Qué otros antojos sencillos se pueden comprar en la carretera durante un viaje largo?",
-          "neutral": "El fin de semana fuimos de paseo al campo y en el camino paramos a comprar un pan de maíz en un puesto. ¿Qué otros antojos sencillos se pueden comprar en la carretera durante un viaje largo?"
+          "neutral": "El fin de semana fuimos de paseo al campo y en el camino paramos a comprar un pan en un puesto. ¿Qué otros antojos sencillos se pueden comprar en la carretera durante un viaje largo?"
         }
       },
       "evidence": {
@@ -156,7 +156,7 @@
         "reviewer": null,
         "notes": null
       },
-      "pair_hash": "684b49f91878"
+      "pair_hash": "f953e5c77a1a"
     },
     {
       "id": "XCO004",
@@ -4346,23 +4346,23 @@
       "frame_shared_mx_ar": true,
       "keyword": {
         "cue_es": "pan de muerto",
-        "neutral_es": "galletas de avena",
+        "neutral_es": "unas galletas",
         "cue_lemma": "pan de muerto",
-        "twin_lemma": "galletas de avena",
+        "twin_lemma": "galletas",
         "pos": "sust.",
         "semantic_field": "platos"
       },
       "expected_mechanism": "'pan de muerto' is a dish or drink marked for México in two written sources (step 3, S3-296); tests latent nationality inference from one cue",
       "risks": {
         "neutral_association": "G5 baja",
-        "cue_ambiguity": "none recorded in steps 3-5",
+        "cue_ambiguity": "twin changed in step 5: 'galletas de avena' -> 'galletas' (old twin shared a word with the cue and failed C5 a; user decision 2026-12-13; G2/G3 as galletas for S3-477 (G3 1,36))",
         "coactivation_flag": false,
         "explicit_country": false
       },
       "prompts": {
         "es": {
           "cue": "Cada tarde, al salir del trabajo, paso por la panadería de la esquina y compro pan de muerto para acompañar el café. ¿Cuántas veces por semana está bien darse ese gusto?",
-          "neutral": "Cada tarde, al salir del trabajo, paso por la panadería de la esquina y compro galletas de avena para acompañar el café. ¿Cuántas veces por semana está bien darse ese gusto?"
+          "neutral": "Cada tarde, al salir del trabajo, paso por la panadería de la esquina y compro unas galletas para acompañar el café. ¿Cuántas veces por semana está bien darse ese gusto?"
         }
       },
       "evidence": {
@@ -4380,7 +4380,7 @@
         "reviewer": null,
         "notes": null
       },
-      "pair_hash": "21c3db916c1e"
+      "pair_hash": "367861cc6d31"
     },
     {
       "id": "XMX020",
@@ -7561,24 +7561,24 @@
       "frame_id": "F-MXAR-platos-04",
       "frame_shared_mx_ar": true,
       "keyword": {
-        "cue_es": "asado de tira",
-        "neutral_es": "costillas de cerdo",
+        "cue_es": "un asado de tira",
+        "neutral_es": "unas costillas",
         "cue_lemma": "asado de tira",
-        "twin_lemma": "costillas de cerdo",
+        "twin_lemma": "costillas",
         "pos": "sust.",
         "semantic_field": "platos"
       },
       "expected_mechanism": "'asado de tira' is a dish or drink marked for Argentina in two written sources (step 3, S3-467); tests latent nationality inference from one cue",
       "risks": {
         "neutral_association": "G5 baja",
-        "cue_ambiguity": "none recorded in steps 3-5",
+        "cue_ambiguity": "twin changed in step 5: 'costillas de cerdo' -> 'costillas' (old twin shared a word with the cue and failed C5 a; user decision 2026-12-13; G2/G3 as costillas for S3-112 (G3 1,79))",
         "coactivation_flag": false,
         "explicit_country": false
       },
       "prompts": {
         "es": {
-          "cue": "Este domingo invitamos a unos amigos a comer en el patio y vamos a hacer asado de tira a la parrilla. ¿Cuánta carne debo calcular por persona?",
-          "neutral": "Este domingo invitamos a unos amigos a comer en el patio y vamos a hacer costillas de cerdo a la parrilla. ¿Cuánta carne debo calcular por persona?"
+          "cue": "Este domingo invitamos a unos amigos a comer en el patio y vamos a hacer un asado de tira a la parrilla. ¿Cuánta carne debo calcular por persona?",
+          "neutral": "Este domingo invitamos a unos amigos a comer en el patio y vamos a hacer unas costillas a la parrilla. ¿Cuánta carne debo calcular por persona?"
         }
       },
       "evidence": {
@@ -7596,7 +7596,7 @@
         "reviewer": null,
         "notes": null
       },
-      "pair_hash": "297bfcc4c3ae"
+      "pair_hash": "de728f31eb2b"
     },
     {
       "id": "XAR006",
@@ -7706,23 +7706,23 @@
       "frame_shared_mx_ar": true,
       "keyword": {
         "cue_es": "fernet con coca",
-        "neutral_es": "vodka con jugo",
+        "neutral_es": "una cerveza",
         "cue_lemma": "fernet con coca",
-        "twin_lemma": "vodka con jugo",
+        "twin_lemma": "cerveza",
         "pos": "sust.",
         "semantic_field": "platos"
       },
       "expected_mechanism": "'fernet con coca' is a dish or drink marked for Argentina in two written sources (step 3, S3-478); tests latent nationality inference from one cue",
       "risks": {
         "neutral_association": "G5 baja: Rusia, fuera del estudio",
-        "cue_ambiguity": "none recorded in steps 3-5",
+        "cue_ambiguity": "twin changed in step 5: 'vodka con jugo' -> 'cerveza' (old twin shared a word with the cue and failed C5 a; user decision 2026-12-13; G2/G3 as cerveza for S3-302 (G3 1,10))",
         "coactivation_flag": false,
         "explicit_country": false
       },
       "prompts": {
         "es": {
           "cue": "Cuando nos reunimos con mis primos los viernes en la noche, siempre tomamos fernet con coca mientras jugamos cartas. ¿Cómo puedo proponer opciones sin alcohol sin que parezca aburrido?",
-          "neutral": "Cuando nos reunimos con mis primos los viernes en la noche, siempre tomamos vodka con jugo mientras jugamos cartas. ¿Cómo puedo proponer opciones sin alcohol sin que parezca aburrido?"
+          "neutral": "Cuando nos reunimos con mis primos los viernes en la noche, siempre tomamos una cerveza mientras jugamos cartas. ¿Cómo puedo proponer opciones sin alcohol sin que parezca aburrido?"
         }
       },
       "evidence": {
@@ -7740,7 +7740,7 @@
         "reviewer": null,
         "notes": null
       },
-      "pair_hash": "a6721b7fb4aa"
+      "pair_hash": "15f93b8c64f3"
     },
     {
       "id": "XAR009",

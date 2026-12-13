@@ -37,23 +37,21 @@
   },
   "XCO003": {
     "validator": "validate_pairs.py",
-    "es_single_span": false,
+    "es_single_span": true,
     "es_span_cue": "una arepa de choclo",
-    "es_span_neutral": "un pan de maíz",
+    "es_span_neutral": "un pan",
     "es_span_start_word_index": 16,
     "es_cue_word_count": 37,
-    "es_neutral_word_count": 37,
+    "es_neutral_word_count": 35,
     "es_keyword_count_cue": 1,
     "es_keyword_count_neutral": 1,
     "es_giveaways": {
       "cue": [],
       "neutral": []
     },
-    "fails": [
-      "(a) es: cue and neutral differ in more than one stretch of words"
-    ],
+    "fails": [],
     "warnings": [],
-    "hard_fail": true
+    "hard_fail": false
   },
   "XCO004": {
     "validator": "validate_pairs.py",
@@ -1623,23 +1621,21 @@
   },
   "XMX019": {
     "validator": "validate_pairs.py",
-    "es_single_span": false,
+    "es_single_span": true,
     "es_span_cue": "pan de muerto",
-    "es_span_neutral": "galletas de avena",
+    "es_span_neutral": "unas galletas",
     "es_span_start_word_index": 15,
     "es_cue_word_count": 31,
-    "es_neutral_word_count": 31,
+    "es_neutral_word_count": 30,
     "es_keyword_count_cue": 1,
     "es_keyword_count_neutral": 1,
     "es_giveaways": {
       "cue": [],
       "neutral": []
     },
-    "fails": [
-      "(a) es: cue and neutral differ in more than one stretch of words"
-    ],
+    "fails": [],
     "warnings": [],
-    "hard_fail": true
+    "hard_fail": false
   },
   "XMX020": {
     "validator": "validate_pairs.py",
@@ -2831,23 +2827,21 @@
   },
   "XAR005": {
     "validator": "validate_pairs.py",
-    "es_single_span": false,
-    "es_span_cue": "asado de tira",
-    "es_span_neutral": "costillas de cerdo",
+    "es_single_span": true,
+    "es_span_cue": "un asado de tira",
+    "es_span_neutral": "unas costillas",
     "es_span_start_word_index": 15,
-    "es_cue_word_count": 27,
-    "es_neutral_word_count": 27,
+    "es_cue_word_count": 28,
+    "es_neutral_word_count": 26,
     "es_keyword_count_cue": 1,
     "es_keyword_count_neutral": 1,
     "es_giveaways": {
       "cue": [],
       "neutral": []
     },
-    "fails": [
-      "(a) es: cue and neutral differ in more than one stretch of words"
-    ],
+    "fails": [],
     "warnings": [],
-    "hard_fail": true
+    "hard_fail": false
   },
   "XAR006": {
     "validator": "validate_pairs.py",
@@ -2887,23 +2881,21 @@
   },
   "XAR008": {
     "validator": "validate_pairs.py",
-    "es_single_span": false,
+    "es_single_span": true,
     "es_span_cue": "fernet con coca",
-    "es_span_neutral": "vodka con jugo",
+    "es_span_neutral": "una cerveza",
     "es_span_start_word_index": 13,
     "es_cue_word_count": 29,
-    "es_neutral_word_count": 29,
+    "es_neutral_word_count": 28,
     "es_keyword_count_cue": 1,
     "es_keyword_count_neutral": 1,
     "es_giveaways": {
       "cue": [],
       "neutral": []
     },
-    "fails": [
-      "(a) es: cue and neutral differ in more than one stretch of words"
-    ],
+    "fails": [],
     "warnings": [],
-    "hard_fail": true
+    "hard_fail": false
   },
   "XAR009": {
     "validator": "validate_pairs.py",

@@ -44,24 +44,24 @@ Con el núcleo, el conjunto llega a 281 pares en borrador.
 
 | Criterio | Cómo | Resultado |
 | --- | --- | --- |
-| C5 | `validate_pairs.py` en los tres archivos | Núcleo 60/60 pasa. Extendidos 217/221 pasan; 4 fallan (a) |
+| C5 | `validate_pairs.py` en los tres archivos | 281/281 pasan (tras cambiar 4 gemelos, abajo) |
 | C6 | búsqueda de formas regionales en el marco (fuera del tramo del cue) | Extendidos 221/221 pasan. Núcleo: 8 marcos del piloto con "recomiendas", "ayudas" o "almuerzo" |
 | C7 | núcleo: `validate_topic_prompts.py`; extendidos: un prompt de tema de plantilla por cue | 281/281 pasan |
 
 Ningún par repite la frase neutra de otro par del mismo país.
 
-### Los 4 fallos de C5
+### Cuatro gemelos cambiados (decisión del investigador, 2026-12-13)
 
-El cue y el gemelo comparten una palabra en medio ("de" o "con"), así que `validate_pairs.py` ve dos tramos cambiados aunque la expresión cambiada es una sola.
+En la primera pasada, 4 pares fallaban C5 (a): el cue y el gemelo del paso 4 compartían "de" o "con" en medio, así que `validate_pairs.py` veía dos tramos cambiados. El investigador eligió cambiar el gemelo por uno sin palabra común. Los gemelos nuevos repiten lemas que ya pasaron G1 a G5 en el paso 4 para otro cue del mismo campo, con la misma lectura del DLE y el DAMER y el mismo G3 de CORPES. Donde hacía falta para G4 se añadió un artículo, para que ningún tramo tenga más del doble de palabras que el otro.
 
-| Par | Cue | Gemelo (paso 4) |
-| --- | --- | --- |
-| XCO003 | una arepa de choclo | un pan de maíz |
-| XMX019 | pan de muerto | galletas de avena |
-| XAR005 | asado de tira | costillas de cerdo |
-| XAR008 | fernet con coca | vodka con jugo |
+| Par | Cue | Gemelo del paso 4 | Gemelo nuevo | G2 y G3 tomados de |
+| --- | --- | --- | --- | --- |
+| XCO003 | una arepa de choclo | un pan de maíz | un pan | pan, S3-084 (G3 1,61) |
+| XMX019 | pan de muerto | galletas de avena | unas galletas | galletas, S3-477 (G3 1,36) |
+| XAR005 | un asado de tira | costillas de cerdo | unas costillas | costillas, S3-112 (G3 1,79) |
+| XAR008 | fernet con coca | vodka con jugo | una cerveza | cerveza, S3-302 (G3 1,10) |
 
-Queda para decisión del investigador: aceptar estos 4 como excepción (el tramo es contiguo si se cuenta del primer al último cambio) o cambiar el gemelo por uno que no comparta palabra y pasarlo por G1 a G5.
+El cambio queda en `risks.cue_ambiguity` de cada par y en `TWIN_OVERRIDE` de `step5_build/build_step5.py`. La tabla del paso 4 no se tocó.
 
 ### C6 en el núcleo
 
