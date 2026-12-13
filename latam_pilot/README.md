@@ -107,3 +107,10 @@ CHOCLO) was removed on 2026-11-16; the old version is in tag `countries-v1`.
 3. Nicolás: blind sheet and scoring scripts are ready (tested on the Colombia pilot). After the run: build the
    sheet from the claude_api results, label the 100 rows, send the first 40 to the second person, then score.
    Annotation guide: `annotation_guide.md` (2026-11-22).
+
+## Dataset build plan (2026-12-09)
+
+- `dataset_build_plan_2026-12-09.md`: action plan to grow the dataset from the 20 existing pairs to a 500-pair benchmark
+  (60 core pairs with a topic prompt, 440 extended pairs): sources, criteria for cues and neutral twins, the review step,
+  native validation, records and freezing. Nothing in it selects cues by D or any NLA output.
+- `review_app/`: the native review app for Mexico, Argentina and Colombia (see its `README.md`).

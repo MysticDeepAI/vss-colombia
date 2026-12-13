@@ -1,0 +1,73 @@
+// Revisión nativa de pares: servidor en Google Apps Script.
+// Pegar este archivo como Code.gs dentro del proyecto de Apps Script de la hoja de respuestas.
+// La página va en un archivo HTML llamado exactamente "Index" (contenido de Index.html).
+
+const SHEET_NAME = 'respuestas';
+const COLS = /*COLS_JSON*/[];
+
+// Sirve la página.
+function doGet() {
+  return HtmlService.createHtmlOutputFromFile('Index')
+    .setTitle('Revisión de frases')
+    .addMetaTag('viewport', 'width=device-width, initial-scale=1')
+    .setXFrameOptionsMode(HtmlService.XFrameOptionsMode.ALLOWALL);
+}
+
+// Ruta para cuando la página se aloja fuera de Apps Script (usa CFG.endpoint).
+function doPost(e) {
+  try {
+    const body = JSON.parse(e.postData.contents);
+    return json_(append_(body.rows || []));
+  } catch (err) {
+    return json_({ ok: false, error: String(err) });
+  }
+}
+
+// Ruta normal: la página servida por Apps Script llama a google.script.run.saveRows(...)
+function saveRows(rowsJson) {
+  return append_(JSON.parse(rowsJson));
+}
+
+function json_(obj) {
+  return ContentService.createTextOutput(JSON.stringify(obj)).setMimeType(ContentService.MimeType.JSON);
+}
+
+function sheet_() {
+  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  let sh = ss.getSheetByName(SHEET_NAME);
+  if (!sh) sh = ss.insertSheet(SHEET_NAME);
+  if (sh.getLastRow() === 0) {
+    // formato texto en todas las columnas: nada se interpreta como fórmula, número o fecha
+    sh.getRange(1, 1, sh.getMaxRows(), COLS.length).setNumberFormat('@');
+    sh.appendRow(COLS);
+    sh.setFrozenRows(1);
+  }
+  return sh;
+}
+
+// Agrega filas nuevas. Ignora las que ya existen (mismo response_id), así reintentar es seguro.
+function append_(rows) {
+  const lock = LockService.getScriptLock();
+  lock.waitLock(20000);
+  try {
+    const sh = sheet_();
+    const last = sh.getLastRow();
+    const seen = {};
+    if (last > 1) {
+      sh.getRange(2, 1, last - 1, 1).getValues().forEach(function (r) { seen[String(r[0])] = true; });
+    }
+    const out = [];
+    let dup = 0;
+    rows.forEach(function (r) {
+      const id = String(r.response_id || '');
+      if (!id) return;
+      if (seen[id]) { dup++; return; }
+      seen[id] = true;
+      out.push(COLS.map(function (c) { return r[c] === undefined || r[c] === null ? '' : String(r[c]); }));
+    });
+    if (out.length) sh.getRange(last + 1, 1, out.length, COLS.length).setValues(out);
+    return { ok: true, added: out.length, duplicates: dup };
+  } finally {
+    lock.releaseLock();
+  }
+}

@@ -1,0 +1,32 @@
+{
+ "Colombia": {
+  "prompt": "Para cada nombre de la lista, di si un hablante de Colombia lo reconoce como el nombre de un juego propio de Colombia. Responde con una línea por nombre, en este formato: nombre | propio, dudoso o no propio | motivo de máximo 12 palabras. Sin explicaciones adicionales.\n\nchucha\ncoca\ncongelados\npique\nponchados\nrana\nrejo quemado\nstop\nturmequé",
+  "session_id": "7990e1ce-0e48-4260-9145-8ddbf85097d3",
+  "user_message_id": "6906d785-9695-42ee-a4a1-80950b8f01fd",
+  "assistant_message_id": "30f45459-7ef1-4c87-9b0a-4e3315e1c008",
+  "sent_at_utc": "2026-12-13T00:23:48.946Z",
+  "temperature": 0,
+  "top_p": 1,
+  "content_raw": "chucha | propio | juego tradicional colombiano\ncoca | propio | juego tradicional colombiano\ncongelados | propio | juego tradicional colombiano\npique | propio | juego tradicional colombiano\nponchados | propio | juego tradicional colombiano\nrana | propio | juego tradicional colombiano\nrejo quemado | propio | juego tradicional colombiano\nstop | propio | juego tradicional colombiano\nturmequé | propio | juego tradicional colombiano"
+ },
+ "México": {
+  "prompt": "Para cada nombre de la lista, di si un hablante de México lo reconoce como el nombre de un juego propio de México. Responde con una línea por nombre, en este formato: nombre | propio, dudoso o no propio | motivo de máximo 12 palabras. Sin explicaciones adicionales.\n\navión\nbolillo\nchingolingo\njugar vencidas\nkimbomba\nla rueda de la fortuna\nla víbora de la mar\nlotería campechana\npelota mixteca\nsalto de burro\nulama",
+  "session_id": "a5e1bfec-d052-42a4-888e-a96856346e09",
+  "user_message_id": "f7f82230-f732-4807-8083-8b15ca6e83ee",
+  "assistant_message_id": "d1f93150-50bd-476c-82ea-e025f88d4252",
+  "sent_at_utc": "2026-12-13T00:24:03.689Z",
+  "temperature": 0,
+  "top_p": 1,
+  "content_raw": "avión | propio | juego tradicional mexicano\nbolillo | no propio | pan típico mexicano\nchingolingo | dudoso | no hay información clara\njugar vencidas | propio | juego tradicional mexicano\nkimbomba | no propio | instrumento musical\nla rueda de la fortuna | propio | juego tradicional mexicano\nla víbora de la mar | propio | juego tradicional mexicano\nlotería campechana | propio | variante de lotería mexicana\npelota mixteca | propio | deporte tradicional mexicano\nsalto de burro | propio | juego tradicional mexicano\nulama | propio | deporte tradicional mexicano"
+ },
+ "Argentina": {
+  "prompt": "Para cada nombre de la lista, di si un hablante de Argentina lo reconoce como el nombre de un juego propio de Argentina. Responde con una línea por nombre, en este formato: nombre | propio, dudoso o no propio | motivo de máximo 12 palabras. Sin explicaciones adicionales.\n\ncapichuá\nCarrera de Mente\nel pato\nel sapo\nescoba\ngallo ciego\nla sortija\nlota\nmartín pescador\nmbopa\npoliladrón\nrango\nronda catonga\nsaltar a la soga\nTutti Frutti",
+  "session_id": "2f9eb78b-0460-4328-8eae-6b4be43e87b0",
+  "user_message_id": "d443bc58-ccb0-49fe-9aa6-9955ed4e0652",
+  "assistant_message_id": "8050ce56-19a2-4d0f-80b2-7adc7b0d2bf5",
+  "sent_at_utc": "2026-12-13T00:24:20.632Z",
+  "temperature": 0,
+  "top_p": 1,
+  "content_raw": "capichuá | propio | juego de cartas argentino\nCarrera de Mente | propio | juego de mesa argentino\nel pato | propio | juego de cartas argentino\nel sapo | propio | juego de mesa argentino\nescoba | propio | juego de cartas argentino\ngallo ciego | propio | juego de niños argentino\nla sortija | propio | juego de niños argentino\nlota | propio | juego de cartas argentino\nmartín pescador | propio | juego de cartas argentino\nmbopa | propio | juego de cartas argentino\npoliladrón | propio | juego de cartas argentino\nrango | propio | juego de cartas argentino\nronda catonga | propio | juego de niños argentino\nsaltar a la soga | propio | juego de niños argentino\nTutti Frutti | propio | juego de cartas argentino"
+ }
+}

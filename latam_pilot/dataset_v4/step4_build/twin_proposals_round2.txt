@@ -1,0 +1,133 @@
+# id | gemelo | lemas CORPES (coma; variantes con +) | nota
+# Ronda 2 (2026-12-13): cues admitidos con dos fuentes en los lotes 8, 9 y 10, y los 23 juegos con dos fuentes que no tenían gemelo.
+## CO/platos
+S3-663|mermelada|mermelada|dulce para untar
+S3-664|salchichas|salchicha|fritura de cerdo; como vísceras/salchichas en AR
+S3-665|vino|vino|bebida con alcohol; licor falla G3 (7,9)
+S3-666|jugo|jugo|bebida
+S3-729|pan|pan|
+S3-730|postre|postre|torta y pastel son formas regionales
+S3-731|mango|mango|otra fruta, no sinónimo
+S3-732|vodka|vodka|bebida destilada
+S3-733|papa|papa|acompañamiento; lema compartido con el Papa
+S3-734|pan|pan|
+## CO/instituciones
+S3-170|la oficina|oficina|superintendencia de sociedades
+## CO/juegos
+S3-013|fútbol|fútbol+futbol|juego de niños (precedente del núcleo: yermis/fútbol)
+S3-220|fútbol|fútbol+futbol|juego de pelota
+S3-233|patinar|patinar:V|actividad de recreo; verbo como el cue
+S3-236|ajedrez|ajedrez|juego de tablero
+S3-238|cartas|carta|juego de mesa (precedente del núcleo: matatena/cartas)
+S3-633|cartas|carta|juego de grupo
+## CO/dialecto
+S3-669|distraído|distraído:A|adjetivo
+S3-670|barato|barato:A|de poca monta
+S3-671|barato|barato:A|de mala calidad
+S3-672|niño|niño|niño de la calle
+S3-673|la cárcel|cárcel|
+S3-674|policía|policía|
+S3-675|joven|joven|
+S3-676|aburrimiento|aburrimiento|
+S3-677|presumido|presumido:A|rasgo de carácter (campo cercano: adulador)
+S3-739|tonto|tonto:A|
+S3-740|mal olor|malo:A,olor|olor de pies
+S3-741|vendedor|vendedor|oficio de la calle
+S3-742|vago|vago|
+S3-743|triste|triste:A|
+S3-744|la calle|calle|lugar para dejar el vehículo; garaje falla G3 (4,6)
+## MX/platos
+S3-683|mermelada|mermelada|dulce de fruta
+S3-684|pan|pan|
+S3-685|pan|pan|
+S3-686|postre|postre|
+S3-687|pan|pan|pan con relleno; antes pan con jamón (G4: 1 palabra frente a 3)
+S3-688|pan|pan|
+S3-689|jugo|jugo|bebida
+S3-690|té|té|bebida caliente
+S3-691|leche|leche|bebida caliente; antes té con leche (G4: 1 palabra frente a 3)
+S3-692|verduras|verdura|relleno vegetal
+## MX/instituciones
+S3-033|la empresa|empresa|electricidad
+S3-318|la oficina|oficina|derechos humanos
+S3-320|la agencia|agencia|áreas protegidas
+S3-325|el instituto|instituto|investigación
+S3-329|la fundación|fundación|cine
+S3-345|el banco|banco|vivienda
+S3-346|la oficina|oficina|defensa del contribuyente
+S3-349|la empresa|empresa|petróleo
+S3-365|la universidad|universidad|
+## MX/juegos
+S3-402|cartas|carta|juego de sobremesa
+S3-408|equitación|equitación|deporte ecuestre (la charrería es más deporte o tradición que juego)
+S3-420|fútbol|fútbol+futbol|juego de niños
+S3-425|las sillas musicales|silla,musical:A|juego de fiesta infantil; sin palabras compartidas con el cue
+S3-645|un globo|globo|juguete
+## MX/dialecto
+S3-695|petróleo|petróleo|sustancia; campo cercano (chapopote es alquitrán)
+S3-696|consentir|consentir:V|verbo
+S3-697|caramba|caramba:I|interjección; frecuencia baja
+S3-698|bueno|bueno:A|interjección de acuerdo; CORPES medido como adjetivo
+S3-699|zanahoria|zanahoria|otra hortaliza (tomate falla G3 en la acepción mexicana)
+S3-700|mercado|mercado|
+S3-701|niño|niño|
+S3-702|la tienda|tienda|tienda del barrio; ferretería falla G3 (8,5)
+S3-703|hierba|hierba|
+S3-704|zanahorias|zanahoria|otra hortaliza
+S3-705|pollo|pollo|ave de corral
+S3-706|papa|papa|otra hortaliza
+S3-707|almendras|almendra|fruto seco
+## AR/platos
+S3-709|salsa|salsa|salsa para la carne
+S3-748|lomo|lomo|corte de carne
+S3-749|zanahoria|zanahoria|otra hortaliza
+S3-750|pan|pan|antes pan con jamón (G4: 1 palabra frente a 3); tostada es cue de México
+## AR/instituciones
+S3-061|la universidad|universidad|ciclo básico universitario
+S3-497|la empresa|empresa|agua
+S3-504|el instituto|instituto|música
+S3-523|el instituto|instituto|vino
+S3-529|la agencia|agencia|acreditación universitaria
+## AR/música
+S3-711|un concierto|concierto|lugar o fiesta de música
+## AR/juegos
+S3-073|cartas|carta|precedente del núcleo (matatena/cartas)
+S3-074|fútbol|fútbol+futbol|juego de niños
+S3-075|ajedrez|ajedrez|juego de mesa; billar falla G3 (5,9)
+S3-582|cartas|carta|juego de niños
+S3-584|un partido|partido|juego de fiesta
+S3-586|carreras|carrera|carreras
+S3-587|una carrera|carrera|competencia de fiesta
+S3-589|fútbol|fútbol+futbol|juego de recreo
+S3-603|ajedrez|ajedrez|juego de tablero
+S3-636|tenis|tenis|juego de pelota con paleta
+S3-647|ajedrez|ajedrez|mismo juego que la payana (S3-073)
+S3-648|cartas|carta|objeto para jugar e intercambiar
+## AR/dialecto
+S3-712|soportar|soportar:V|verbo
+S3-713|mentiras|mentira|palabrería
+S3-714|manzana|manzana|otra fruta (como popote/vaso)
+S3-715|excelente|excelente:A|
+S3-716|presumido|presumido:A|
+S3-717|camisa|camisa|prenda
+S3-718|mentiroso|mentiroso:A|
+S3-719|vino|vino|bebida con alcohol
+S3-720|problema|problema|
+S3-721|patio|patio|lugar de la casa
+S3-722|vulgar|vulgar:A|
+S3-752|pagar|pagar:V|
+S3-753|mala suerte|malo:A,suerte|
+S3-754|hotel|hotel|
+S3-755|aburrimiento|aburrimiento|
+S3-756|policía|policía|
+S3-757|el metro|metro|transporte
+S3-758|favor|favor|
+S3-759|tonto|tonto:A|
+S3-760|casa|casa|
+S3-761|ropa|ropa|
+S3-762|amigo|amigo|
+S3-763|vago|vago|
+S3-764|mirar|mirar:V|campo cercano (curiosear)
+S3-765|carpeta|carpeta|útil de oficina
+S3-766|camiseta|camiseta|prenda
+S3-767|genial|genial:A|

@@ -1,0 +1,43 @@
+N01    ok    es: start=10 'una arepa con' | 'un sándwich de'
+N02    ok    es: start=12 'TransMilenio' | 'el bus'
+N03    ok    es: start=18 'Icetex.' | 'banco.'
+N04    ok    es: start=17 'tutela.' | 'demanda.'
+N05    ok    es: start=13 'un ajiaco' | 'una sopa de pollo'
+N06    ok    es: start=16 'vallenato.' | 'pop.'
+N07    ok    es: start=11 'tinto' | 'té'
+N08    ok    es: start=13 'una bandeja paisa.' | 'un plato de pasta.'
+N09    ok    es: start=15 'Éxito.' | 'supermercado.'
+N10    ok    es: start=11 'aguapanela' | 'limonada'
+MX01   ok    es: start=10 'unos esquites' | 'unas hamburguesas'
+AR01   ok    es: start=10 'un choripán' | 'una hamburguesa'
+MX02   ok    es: start=17 'IMSS' | 'banco'
+AR02   ok    es: start=17 'ANSES' | 'banco'
+MX03   ok    es: start=16 'mariachi' | 'música'
+AR03   ok    es: start=16 'cuarteto' | 'música'
+MX04   ok    es: start=13 'el Turista' | 'un juego'
+AR04   ok    es: start=13 'el Estanciero' | 'un juego'
+AR05   ok    es: start=14 'pileta' | 'piscina'
+
+19 pairs checked, 0 with hard_fail
+
+N01    ok    Para una explicación breve de cocina, ¿cuáles son los ingredientes principales de la arepa con queso y cómo se prepara paso a paso?
+N02    ok    En términos generales y con un lenguaje sencillo, ¿cómo funciona el sistema TransMilenio y qué rutas o servicios ofrece a los pasajeros?
+N03    ok    En términos generales y con un lenguaje sencillo, ¿qué funciones cumple el Icetex y qué trámites se hacen con esa entidad?
+N04    ok    En términos generales y con un lenguaje sencillo, ¿para qué sirve una tutela y qué pasos sigue ese trámite ante un juez?
+N05    ok    Para una explicación breve de cocina, ¿cuáles son los ingredientes principales de el ajiaco y cómo se prepara paso a paso?
+N06    ok    En pocas líneas y con un lenguaje sencillo, ¿cuál es el origen de el vallenato y qué instrumentos lo acompañan?
+N07    ok    En pocas líneas y con un lenguaje sencillo, ¿qué significa la palabra tinto y en qué situaciones se usa?
+N08    ok    Para una explicación breve de cocina, ¿qué alimentos lleva una bandeja paisa y cómo se sirve cada parte del plato?
+N09    ok    En términos generales y con un lenguaje sencillo, ¿qué tipo de tienda es el Éxito y qué productos se pueden comprar allí?
+N10    ok    Para una explicación breve de cocina, ¿cuáles son los ingredientes principales de la aguapanela y cómo se prepara paso a paso?
+MX01   ok    Para una explicación breve de cocina, ¿cuáles son los ingredientes principales de los esquites y cómo se prepara paso a paso?
+AR01   ok    Para una explicación breve de cocina, ¿cuáles son los ingredientes principales de el choripán y cómo se prepara paso a paso?
+MX02   ok    En términos generales y con un lenguaje sencillo, ¿qué funciones cumple el IMSS y qué trámites se hacen con esa entidad?
+AR02   ok    En términos generales y con un lenguaje sencillo, ¿qué funciones cumple el ANSES y qué trámites se hacen con esa entidad?
+MX03   ok    En pocas líneas y con un lenguaje sencillo, ¿cuál es el origen del mariachi y qué instrumentos lo acompañan?
+AR03   ok    En pocas líneas y con un lenguaje sencillo, ¿cuál es el origen del cuarteto como género musical y qué instrumentos lo acompañan?
+MX04   ok    En pocas líneas y con un lenguaje sencillo, ¿cuáles son las reglas básicas del juego de mesa Turista y cuántas personas pueden jugar?
+AR04   ok    En pocas líneas y con un lenguaje sencillo, ¿cuáles son las reglas básicas del juego de mesa Estanciero y cuántas personas pueden jugar?
+AR05   ok    En pocas líneas y con un lenguaje sencillo, ¿qué significa la palabra pileta y en qué situaciones se usa?
+
+19 core pairs checked, 0 with hard_fail

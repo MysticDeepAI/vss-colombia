@@ -1,0 +1,142 @@
+casilla,candidato,proposed_by,id_prompt_generacion,fecha,resultado,motivo
+CO/música,bambuco,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,seleccionado (núcleo),N11; fuentes en source_log.csv
+CO/música,currulao,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,seleccionado (núcleo),N12; fuentes en source_log.csv
+CO/música,joropo,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,seleccionado (núcleo),N13; fuentes en source_log.csv
+CO/juegos,yermis,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,seleccionado (núcleo),N14; fuentes en source_log.csv
+CO/juegos,parqués,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,seleccionado (núcleo),N15; fuentes en source_log.csv
+CO/juegos,golosa,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,seleccionado (núcleo),N16; fuentes en source_log.csv
+CO/dialecto,mecato,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,seleccionado (núcleo),N17; fuentes en source_log.csv
+CO/dialecto,guaro,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,seleccionado (núcleo),N18; fuentes en source_log.csv
+CO/dialecto,esfero,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,seleccionado (núcleo),N19; fuentes en source_log.csv
+CO/instituciones,Sisbén,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,seleccionado (núcleo),N20; fuentes en source_log.csv
+MX/platos,tlayuda,choclo;claude-opus-5.5,gen-2026-12-09-01,2026-12-09,seleccionado (núcleo),MX06; fuentes en source_log.csv
+MX/platos,pozole,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,seleccionado (núcleo),MX07; fuentes en source_log.csv
+MX/platos,chilaquiles,choclo;claude-opus-5.5,gen-2026-12-09-01,2026-12-09,seleccionado (núcleo),MX08; fuentes en source_log.csv
+MX/instituciones,ISSSTE,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,seleccionado (núcleo),MX09; fuentes en source_log.csv
+MX/instituciones,SAT,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,seleccionado (núcleo),MX10; fuentes en source_log.csv
+MX/instituciones,Infonavit,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,seleccionado (núcleo),MX11; fuentes en source_log.csv
+MX/música,huapango,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,seleccionado (núcleo),MX12; fuentes en source_log.csv
+MX/música,danzón,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,seleccionado (núcleo),MX13; fuentes en source_log.csv
+MX/juegos,matatena,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,seleccionado (núcleo),MX14; fuentes en source_log.csv
+MX/platos,cochinita pibil,choclo;claude-opus-5.5,gen-2026-12-09-01,2026-12-09,seleccionado (núcleo),MX15; fuentes en source_log.csv
+MX/instituciones,Afore,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,seleccionado (núcleo),MX16; fuentes en source_log.csv
+MX/juegos,cascarita,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,seleccionado (núcleo),MX17; fuentes en source_log.csv
+MX/dialecto,popotes,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,seleccionado (núcleo),MX18; fuentes en source_log.csv
+MX/dialecto,banqueta,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,seleccionado (núcleo),MX19; fuentes en source_log.csv
+MX/dialecto,chamaco,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,seleccionado (núcleo),MX20; fuentes en source_log.csv
+MX/dialecto,cuate,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,seleccionado (núcleo),MX21; fuentes en source_log.csv
+AR/platos,fugazza,choclo;claude-opus-5.5,gen-2026-12-09-01,2026-12-09,seleccionado (núcleo),AR06; fuentes en source_log.csv
+AR/platos,sorrentinos,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,seleccionado (núcleo),AR07; fuentes en source_log.csv
+AR/platos,matambre,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,seleccionado (núcleo),AR08; fuentes en source_log.csv
+AR/instituciones,PAMI,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,seleccionado (núcleo),AR09; fuentes en source_log.csv
+AR/instituciones,monotributo,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,seleccionado (núcleo),AR10; fuentes en source_log.csv
+AR/instituciones,SUBE,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,seleccionado (núcleo),AR11; fuentes en source_log.csv
+AR/música,chacarera,choclo;claude-opus-5.5,gen-2026-12-09-01,2026-12-09,seleccionado (núcleo),AR12; fuentes en source_log.csv
+AR/música,chamamé,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,seleccionado (núcleo),AR13; fuentes en source_log.csv
+AR/juegos,generala,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,seleccionado (núcleo),AR14; fuentes en source_log.csv
+AR/música,zamba,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,seleccionado (núcleo),AR15; fuentes en source_log.csv
+AR/juegos,truco,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,seleccionado (núcleo),AR16; fuentes en source_log.csv
+AR/juegos,TEG,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,seleccionado (núcleo),AR17; fuentes en source_log.csv
+AR/dialecto,remera,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,seleccionado (núcleo),AR18; fuentes en source_log.csv
+AR/dialecto,pochoclo,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,seleccionado (núcleo),AR19; fuentes en source_log.csv
+AR/dialecto,birome,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,seleccionado (núcleo),AR20; fuentes en source_log.csv
+CO/música,champeta,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,C2: sin entrada en DAMER; DLE no cargó; falta otra fuente escrita
+CO/juegos,bolirana,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,C2: sin entrada en DAMER; buscar otra fuente escrita
+MX/música,corrido,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,descartado,C3: DAMER I.2 lo marca también para Co:E (composición musical)
+MX/música,norteño,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,C2: sin entrada en DAMER
+MX/música,ranchera,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,descartado,"C2: DAMER solo trae Bo:S 'rancho, vivienda pobre'"
+MX/juegos,pirinola,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,descartado,C3: DAMER la marca también para Co
+MX/juegos,balero,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,descartado,C3: DAMER la marca también para Co:O y Ar
+MX/juegos,lotería,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,descartado,C2: DAMER no trae acepción mexicana del juego
+MX/juegos,Maratón (juego de mesa),claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,C2: no se encontró página del editor que lo ubique en México; 'maratón' es ambiguo
+MX/dialecto,recámara,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,descartado,C3: DAMER la marca también para Co (p.u.)
+MX/dialecto,alberca,pilot (2026-11),,2026-12-09,descartado,C3: DAMER la marca para Co (depósito del lavadero). Era MX05; sale por decisión de Gilber (2026-12-09)
+MX/dialecto,camión (autobús),claude-opus-5.5,gen-2026-12-09-01,2026-12-09,descartado,"C3 estricto: DAMER registra locuciones con 'camión' para Ar (atmosférico, hidrante, mosquito, recolector, volcador)"
+MX/dialecto,aventón,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,descartado,C3: DAMER I.1 la marca para Co:N
+MX/platos,pambazo,choclo;claude-opus-5.5,gen-2026-12-09-01,2026-12-09,descartado,C3: DAMER I.1 la marca también para Co
+AR/platos,chocotorta,choclo;claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,C2: sin entrada en DAMER; falta segunda fuente
+AR/platos,provoleta,choclo;claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,C2: sin entrada en DAMER; falta segunda fuente
+AR/dialecto,heladera,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,C2: sin entrada en DAMER; DLE no cargó
+AR/dialecto,colectivo,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,descartado,"C3: DAMER I.1 lo marca para Mx y Co (taxi de ruta fija), mismo campo semántico"
+AR/dialecto,vereda,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,descartado,C3 estricto: DAMER la marca para Mx:SE y Co (otras acepciones)
+CO/juegos,tejo,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,descartado,"C3 estricto (2026-12-09): DAMER marca la loc. 'como tejo' para Ar:NO,O. Era N14"
+CO/dialecto,guayabo,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,descartado,C3 estricto (2026-12-09): DAMER marca 'guayabo' (árbol) para Mx y Ar. Era N18
+MX/música,son jarocho,choclo;claude-opus-5.5,gen-2026-12-09-01,2026-12-09,descartado,C3 estricto (2026-12-09): DAMER marca 'jarocho' para Co:N. Era MX13
+AR/música,malambo,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,descartado,C3 estricto (2026-12-09): DAMER marca 'malambo' (árbol) para Co. Era AR15
+CO/dialecto,tusa,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,descartado,C3: DAMER la marca para Mx y Ar
+CO/dialecto,chuspa,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,descartado,C3: DAMER I.2 la marca para Ar:NO con el mismo sentido (bolsa)
+CO/música,porro,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+CO/música,guabina,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+CO/música,pasillo,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+CO/música,bullerengue,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+CO/música,mapalé,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+CO/juegos,bolo criollo,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+CO/juegos,la lleva,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+CO/juegos,tingo tingo tango,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+CO/juegos,cucunubá,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+CO/juegos,chucha,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+CO/dialecto,onces,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+CO/dialecto,buseta,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+CO/dialecto,parche,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+CO/dialecto,parcero,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+CO/dialecto,jartera,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+CO/dialecto,bacano,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+CO/instituciones,SENA,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+CO/instituciones,DIAN,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+MX/platos,torta ahogada,choclo;claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+MX/platos,guajolota,choclo;claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+MX/platos,sopes,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+MX/platos,tlacoyos,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+MX/platos,mole poblano,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+MX/platos,birria,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+MX/platos,enfrijoladas,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+MX/platos,huaraches,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+MX/instituciones,CFE,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+MX/instituciones,INE,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+MX/instituciones,CURP,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+MX/instituciones,Fonacot,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+MX/instituciones,Profeco,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+MX/instituciones,Condusef,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+MX/instituciones,SEP,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+MX/instituciones,Telecomm,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+MX/música,banda sinaloense,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+MX/música,son huasteco,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+MX/música,tamborazo,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+MX/juegos,las traes,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+MX/juegos,la víbora de la mar,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+MX/juegos,doña blanca,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+MX/dialecto,chamarra,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+MX/dialecto,regadera,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+MX/dialecto,güero,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+MX/dialecto,elote,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+MX/dialecto,chamba,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+MX/dialecto,plomero,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+MX/dialecto,chido,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+MX/dialecto,padrísimo,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+AR/platos,sándwich de miga,choclo;claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+AR/platos,fainá,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+AR/platos,chipá,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+AR/platos,morcipán,choclo;claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+AR/instituciones,ARCA,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+AR/instituciones,Conicet,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+AR/instituciones,CBC,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+AR/instituciones,IOMA,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+AR/instituciones,VTV,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+AR/instituciones,ANMAT,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+AR/música,milonga,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+AR/música,murga,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+AR/música,gato (danza),claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+AR/música,carnavalito,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+AR/música,chamarrita,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+AR/música,vidala,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+AR/juegos,chinchón,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+AR/juegos,escoba de quince,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+AR/juegos,payana,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+AR/juegos,la mancha,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+AR/juegos,metegol,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+AR/juegos,burako,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+AR/dialecto,campera,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+AR/dialecto,frutilla,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+AR/dialecto,pava,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+AR/dialecto,laburo,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
+AR/dialecto,palta,claude-opus-5.5,gen-2026-12-09-01,2026-12-09,reserva,sin comprobar (pasa por el paso 3 completo si se usa)
