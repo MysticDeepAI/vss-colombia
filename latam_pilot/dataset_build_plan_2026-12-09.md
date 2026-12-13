@@ -38,7 +38,7 @@ flowchart TD
 
 Review the 20 existing pairs (Colombia N01 to N10, Mexico MX01 to MX05, Argentina AR01 to AR05, frozen as dataset-v3) against the criteria of steps 3 and 4, and count what is missing for each cue type and country to reach the 60-pair core and the 500-pair benchmark. Any change to the existing pairs goes to a new file and to dataset-v4. The other 40 core pairs are new: Colombia 10, Mexico 15, Argentina 15. Each open slot gets two reserve candidates at the start.
 
-The quota per cue type and country is as follows. The core has at least 3 pairs of each of the five types per country, and the 5 remaining slots are free. Across the whole benchmark each type has at least 20 pairs per country, and the rest is free according to the candidates that pass the checks.
+The quota per cue type and country is as follows. The core has at least 3 pairs of each of the five types per country, and the 5 remaining slots are free. Across the whole benchmark each type has at least 20 pairs per country, and the rest is free according to the candidates that pass the checks. Games are the exception since 2026-12-12: see "Quota revision (2026-12-13)" below.
 
 Initial reading of the Colombian pairs by type: dishes are arepa con queso, ajiaco, bandeja paisa and aguapanela; institutions are TransMilenio, el Icetex, una tutela and el Éxito; music is vallenato; dialect is tinto. Tutela and Éxito are doubtful as institutions, and this review settles them.
 
@@ -138,6 +138,42 @@ Sonnet rewrites from the reviewers' comments. A changed pair gets a new hash and
 ### 9. Freeze
 
 Accepted pairs are frozen in stages: first the core, then the extended pairs in three tranches of about 147 pairs (about 49 per country). Each freeze happens before the first run of the pairs it contains. Pairs still without native review at a freeze are frozen and reported separately, as the proposal states. The first tranche brings the benchmark to about 207 pairs, which meets the proposal's commitment of 200. The 500 are the stretch goal.
+
+## Quota revision (2026-12-13)
+
+Decision of the lead researcher (2026-12-12): the games quota drops to 10 pairs in Colombia and 11 in Mexico, and stays at 20 in Argentina. These are the counts reached if the "revisión nativa" confirms the one-source game cues that both Claude Opus 5.5 and LatamGPT labelled as proper to the country (second opinion, PR 22). The other types compensate with more pairs. In step 7 the "revisión nativa" is also asked to add games they know; any that pass steps 3 and 4 enter.
+
+Count on 2026-12-12 state of this branch (PR 12 to 22), from `latam_pilot/dataset_v4/quota_2026-12-13/compute_quota.py`, which only reads files already in the repo. Table per country and type: `quota_table_2026-12-13.csv` in the same folder.
+
+| Source of pairs | CO | MX | AR | Total |
+| --- | --- | --- | --- | --- |
+| Pairs today (core 60 + extended 221) | 92 | 101 | 88 | 281 |
+| Games with two sources, still without twin | 6 | 5 | 12 | 23 |
+| Games with one source, both models "propio", if the revisión nativa confirms | 1 | 3 | 4 | 8 |
+| Other types with one source, if the revisión nativa confirms | 36 | 26 | 35 | 97 |
+| Ceiling with the candidates already checked | 135 | 135 | 139 | 409 |
+| Target for 500 (about 167 per country) | 167 | 167 | 166 | 500 |
+| Gap | 32 | 32 | 27 | 91 |
+
+Proposed new quota per type, if every one-source cue is confirmed:
+
+| Type | CO | MX | AR |
+| --- | --- | --- | --- |
+| platos | 39 | 45 | 38 |
+| instituciones | 31 | 28 | 27 |
+| música | 30 | 27 | 32 |
+| juegos | 10 | 11 | 20 |
+| dialecto | 24 | 24 | 22 |
+| libre (core) | 1 | 0 | 0 |
+| Total | 135 | 135 | 139 |
+
+Reading:
+
+- The 500 cannot be reached with the candidates already checked. Every non-game slot already uses all its two-source cues (221 extended pairs; `matambre` repeats AR08). The other types only have more cues if the one-source cues are confirmed, and even then the total is 409.
+- What remains to close the gap of 91 needs new work before step 6: 81 "pendiente" candidates without a second written source (most in MX instituciones 18, MX juegos 19, AR instituciones 13, CO instituciones 7, CO juegos 7), 10 one-source game cues the models did not both call "propio", and the 33 block-B cues of the native review sheet (C3/C4 discards that can be defended; they enter with `coactivation_flag` and still need C2 sources). Even all of it together barely reaches 500, so a new candidate round (step 2) for platos, música and dialecto is the realistic way.
+- The proposal's commitment (200 pairs) is already met by the 281 pairs. The first freeze tranche (about 207) does not depend on this.
+- Decision of the lead researcher (2026-12-13): 500 stays the goal. When credits allow, a new candidate round (steps 2 and 3) runs for platos, música and dialecto in the three countries, together with second sources for the 81 "pendiente" candidates.
+- Next build step for the sure part: twins (step 4) and frames (step 5) for the 23 two-source game cues. The 105 conditional cues get twins only after the revisión nativa confirms them.
 
 ## Records
 
