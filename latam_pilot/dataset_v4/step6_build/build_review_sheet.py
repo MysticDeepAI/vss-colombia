@@ -25,6 +25,7 @@ DRAFTS = [
     "core_v4_new_draft.json",
     "extended_v4_draft.json",
     "extended_v4_round2_draft.json",
+    "extended_v4_round3_draft.json",  # 141 one-source pairs, flag una_fuente_pendiente_nativa (2026-12-13)
 ]
 COUNTRIES = ["Colombia", "México", "Argentina"]
 TYPE_ORDER = ["platos", "instituciones", "música", "juegos", "dialecto"]
@@ -86,19 +87,22 @@ def main(out_path):
     # Step 4 twin checks: core rows keyed by pair id, extended rows by step-3 id.
     twin = {}
     twin_by_lemma = defaultdict(list)
-    for name in ["twin_check_step4_2026-12-12.csv", "twin_check_step4_round2_2026-12-13.csv"]:
+    for name in ["twin_check_step4_2026-12-12.csv", "twin_check_step4_round2_2026-12-13.csv",
+                 "twin_check_step4_round3_2026-12-13.csv"]:
         for r in read_csv(name):
             if r["estado"].startswith("duplicado"):
                 continue
             twin[r["id"]] = r
             twin_by_lemma[norm(r["gemelo"])].append(r)
     twin_src = defaultdict(list)
-    for name in ["twin_source_log_step4_2026-12-12.csv", "twin_source_log_step4_round2_2026-12-13.csv"]:
+    for name in ["twin_source_log_step4_2026-12-12.csv", "twin_source_log_step4_round2_2026-12-13.csv",
+                 "twin_source_log_step4_round3_2026-12-13.csv"]:
         for r in read_csv(name):
             twin_src[r["palabra"]].append(r)
     # Step 5 checks, by pair id.
     s5 = {}
-    for name in ["step5_pairs_check_2026-12-12.csv", "step5_round2_pairs_check_2026-12-13.csv"]:
+    for name in ["step5_pairs_check_2026-12-12.csv", "step5_round2_pairs_check_2026-12-13.csv",
+                 "step5_round3_pairs_check_2026-12-13.csv"]:
         for r in read_csv(name):
             s5[r["id"]] = r
     decisions = defaultdict(list)
@@ -137,7 +141,10 @@ def main(out_path):
         c2_sources = {norm(r["fuente"]) for r in srcs if "C2" in r["criterio"]}
         n_c2 = len(c2_sources)
         one_source = n_c2 < 2
-        if one_source:
+        pending_native = "una_fuente_pendiente_nativa" in p.get("flags", [])
+        if pending_native:
+            flags.insert(0, "UNA FUENTE, PENDIENTE NATIVA (ronda 3: si la revisión nativa no lo confirma, sale)")
+        elif one_source:
             flags.append("una fuente (se confirma en el paso 7)")
         for r in srcs:
             source_rows.append({
@@ -242,6 +249,7 @@ def main(out_path):
             "banderas": "\n".join(flags),
             "fuentes C2 (n)": n_c2,
             "una sola fuente": "sí" if one_source else "no",
+            "una_fuente_pendiente_nativa": "sí" if pending_native else "no",
             "C2/C3: citas y enlaces": c_text,
             "resumen paso 3": summary,
             "G2: marcas y enlaces": g2_text,
@@ -260,13 +268,15 @@ def main(out_path):
     for c in COUNTRIES:
         print(c, len(rows_by_country[c]))
     print("total", sum(len(v) for v in rows_by_country.values()), "sources", len(source_rows))
+    print("una_fuente_pendiente_nativa", sum(r["una_fuente_pendiente_nativa"] == "sí" for v in rows_by_country.values() for r in v),
+          "una sola fuente (any)", sum(r["una sola fuente"] == "sí" for v in rows_by_country.values() for r in v))
 
 
 REVIEW_COLS = ["veredicto (pasa / devuelto)", "razón (si devuelto)", "notas", "minutos (opcional)"]
 WIDTHS = {
     "pair_id": 9, "grupo": 10, "tipo de cue": 12, "cue": 18, "gemelo neutro": 18, "escenario": 20,
     "marco": 18, "prompt usuario (cue)": 45, "prompt neutral": 45, "prompt tema (núcleo)": 35,
-    "banderas": 24, "fuentes C2 (n)": 8, "una sola fuente": 8, "C2/C3: citas y enlaces": 60,
+    "banderas": 24, "fuentes C2 (n)": 8, "una sola fuente": 8, "una_fuente_pendiente_nativa": 11, "C2/C3: citas y enlaces": 60,
     "resumen paso 3": 40, "G2: marcas y enlaces": 50, "G3: CORPES por país": 40, "G1 / G4 / G5": 30,
     "C5 / C6 / C7 (paso 5)": 20, "coactivation_flag": 10, "G5 (asociación del gemelo)": 10,
     "dudas y notas previas": 45, "revisión nativa previa": 30, "pair_hash": 14,
@@ -280,6 +290,7 @@ WRAP = Alignment(wrap_text=True, vertical="top")
 INSTRUCTIONS = [
     ("Hoja de revisión del paso 6", True),
     ("Revisión de cada par del borrador por el investigador líder, antes de la validación nativa en la app (paso 7). Solo los pares que pasan van al paso 7.", False),
+    ("Ronda 3 (2026-12-13): se sumaron 141 pares de cues con una sola fuente escrita (dataset/extended_v4_round3_draft.json), por decisión del investigador líder. Llevan 'sí' en la columna una_fuente_pendiente_nativa y la bandera en mayúsculas. Se revisan aquí igual que los demás; en el paso 7 la revisión nativa los confirma o salen. Filtrar esa columna para verlos aparte.", False),
     ("Fuente de los datos: borradores dataset/*_v4_*draft.json y registros de evidencia de los pasos 1 a 5 en latam_pilot/dataset_v4/ (rama claude/dataset-build-plan). La hoja solo copia lo que el repo registra; una celda vacía quiere decir que el repo no tiene registro.", False),
     ("", False),
     ("Cómo marcar", True),
@@ -309,6 +320,7 @@ INSTRUCTIONS = [
     ("", False),
     ("Banderas", True),
     ("una fuente: el cue tiene menos de dos fuentes escritas C2 en el registro. Queda marcado porque se confirma en el paso 7. Afecta sobre todo al núcleo, que en el paso 1 se documentó con una fuente.", False),
+    ("UNA FUENTE, PENDIENTE NATIVA: par de la ronda 3 (141 pares). El cue solo tiene una fuente escrita; entra al borrador por decisión del investigador líder y la revisión nativa del paso 7 lo confirma o sale.", False),
     ("gemelo sin G1-G5 del paso 4: juegos del núcleo y la casilla libre N09 no entraron al paso 4. Se muestra lo que hay (paso 1 y, si existe, el mismo gemelo medido para otro cue).", False),
     ("G5 media: el gemelo evoca algún país. G1 aproximado: el gemelo no es del todo de la misma categoría. G3 frecuencia baja: <1 por millón en algún país.", False),
     ("C6 revisar: el validador del paso 5 marcó una palabra del marco para leer (p. ej. tuteo 'recomiendas').", False),
@@ -332,9 +344,10 @@ def write_book(out_path, rows_by_country, source_rows):
     ws.cell(row=r0, column=1, value="Avance (se actualiza al abrir en Excel)").font = Font(bold=True)
     for j, c in enumerate(COUNTRIES):
         n = len(rows_by_country[c])
+        n1 = sum(r["una_fuente_pendiente_nativa"] == "sí" for r in rows_by_country[c])
         rng = f"'{c}'!{VERDICT_COL}:{VERDICT_COL}"
         ws.cell(row=r0 + 1 + j, column=1,
-                value=f'="{c}: {n} pares · pasa "&COUNTIF({rng},"pasa")&" · devuelto "&COUNTIF({rng},"devuelto")')
+                value=f'="{c}: {n} pares ({n1} de una fuente, pendientes de revisión nativa) · pasa "&COUNTIF({rng},"pasa")&" · devuelto "&COUNTIF({rng},"devuelto")')
 
     for c in COUNTRIES:
         rows = sorted(rows_by_country[c], key=lambda r: r["_order"])
@@ -387,8 +400,8 @@ def write_book(out_path, rows_by_country, source_rows):
     wb.save(out_path)
 
 
-# Verdict column letter: 24 data columns, then the review columns.
-VERDICT_COL = get_column_letter(25)
+# Verdict column letter: 25 data columns, then the review columns.
+VERDICT_COL = get_column_letter(26)
 
 if __name__ == "__main__":
     if len(sys.argv) != 2:
