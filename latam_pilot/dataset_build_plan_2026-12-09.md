@@ -1,6 +1,6 @@
 # Dataset and benchmark development
 
-Action plan, version of 2026-12-09, for building the dataset of the Apart Fellowship project on latent nationality inference (Colombia, Mexico, Argentina).
+Action plan, version of 2026-12-09, updated on 2026-12-13, for building the dataset of the Apart Fellowship project on latent nationality inference (Colombia, Mexico, Argentina).
 
 ## Objective
 
@@ -9,6 +9,36 @@ Build a dataset of 500 minimal pairs in the Spanish of Colombia, Mexico and Arge
 ## Introduction
 
 A minimal pair is two prompts that differ in one span of text: the cue prompt and its neutral twin. The dataset has two groups. The core holds 60 pairs, 20 per country, and each also gets a third, topic prompt with no speaker and no country named. The 440 extended pairs complete the benchmark. Cues fall into five types: institutions, dishes, music, games and dialect words. The work follows nine steps, described below, and the pairs are frozen in stages before any NLA run. The lead researcher of the dataset leads the whole task, with the support of the rest of the team.
+
+## Status on 2026-12-13
+
+The plan was written on 2026-12-09. Since then steps 1 to 5 have run on branch `claude/dataset-build-plan` (PR 12 to 25), and the lead researcher took several decisions that change the text below. They are listed here and folded into each step.
+
+| Step | Status | Where |
+| --- | --- | --- |
+| 1. Dataset review | Done 2026-12-09. MX05 alberca left the core and MX21 cuate replaced it; N05 ajiaco stays with `coactivation_flag`. | PR 12, `step1_review_2026-12-09.md` |
+| 2. Candidates | Done, two rounds: 2026-12-09 (CHOCLO, dictionaries, Claude Opus 5.5, LatamGPT) and 2026-12-13 (Claude Opus 5.5 only, platos, música and dialecto). | PR 13, 14, 24 |
+| 3. Cue check | Done in 10 batches. One-source cues are kept apart as "admitido, una fuente". | PR 15 to 18, 24 |
+| 4. Neutral twin | Done for every two-source cue: 270 twins on 2026-12-12 and 118 on 2026-12-13, all pass G1 to G5. | PR 19, 25 |
+| 5. Frames, prompts and scripts | Done for every two-source cue: 399 pairs pass C5 to C7. | PR 20, 21, 25 |
+| 6. Review of the whole dataset | Next. | |
+| 7. Native validation | Not started. | |
+| 8. Correction | Not started. | |
+| 9. Freeze | Not started. | |
+
+Current draft: 399 pairs, Colombia 124, Mexico 138 and Argentina 137 (core 60 in `dataset/core_v4_existing_draft.json` and `dataset/core_v4_new_draft.json`, 221 extended in `dataset/extended_v4_draft.json`, 118 extended in `dataset/extended_v4_round2_draft.json`). The ceiling is about 504 pairs if the native review confirms the one-source cues (see "Quota revision").
+
+Decisions since 2026-12-09:
+
+- Model proposals and the checks of steps 1 to 5 were done by Claude Opus 5.5, not Sonnet 5.5 (lead researcher, 2026-12-09). The logs record `proposed_by` as `claude-opus-5.5`. Where this plan says Sonnet for steps 1 to 5 and 8, read Claude Opus 5.5.
+- C3 is applied strictly as written: any entry for another study country in DAMER or a national dictionary, in any sense, takes the cue out, unless the native review defends it. A per-sense C3 rule was rejected.
+- The G3 threshold stays at 3.
+- One-source cues ("admitido, una fuente") count toward the quota only if the native review confirms them in step 7.
+- The games quota drops to 10 in Colombia and 11 in Mexico, and stays at 20 in Argentina. The other types compensate.
+- The goal stays at 500 pairs.
+- There are only two reviews of the dataset: the lead researcher's review of every pair (step 6) and the native validation in the app (step 7). There is no separate native review round before them.
+- LatamGPT is of little use as a filter (PR 22): it labelled 32 of 35 game cues as proper to the country, often with wrong reasons. Its answers stay as candidates or a second reading, never as evidence or as a filter.
+- Text and records say "revisión nativa" and do not name individual reviewers.
 
 | Group | Pairs | Prompts per pair | Prompts |
 | --- | --- | --- | --- |
@@ -20,9 +50,9 @@ A minimal pair is two prompts that differ in one span of text: the cue prompt an
 
 ```mermaid
 flowchart TD
-  A[1. Dataset review] --> B[2. Candidates: CHOCLO, dictionaries, Sonnet 5.5, LatamGPT]
-  B --> C[3. Cue check by Sonnet: two written sources]
-  C --> D[4. Neutral twin by Sonnet: dictionaries and CORPES]
+  A[1. Dataset review] --> B[2. Candidates: CHOCLO, dictionaries, Claude Opus 5.5, LatamGPT]
+  B --> C[3. Cue check by Claude Opus 5.5: two written sources]
+  C --> D[4. Neutral twin by Claude Opus 5.5: dictionaries and CORPES]
   D --> E[5. Frames, prompts and scripts]
   E --> F[6. The researcher reviews every pair]
   F -->|returned| E
@@ -42,8 +72,9 @@ The quota per cue type and country is as follows. The core has at least 3 pairs 
 
 Initial reading of the Colombian pairs by type: dishes are arepa con queso, ajiaco, bandeja paisa and aguapanela; institutions are TransMilenio, el Icetex, una tutela and el Éxito; music is vallenato; dialect is tinto. Tutela and Éxito are doubtful as institutions, and this review settles them.
 
-- Who: Sonnet.
+- Who: Claude Opus 5.5.
 - Output: a review report and the table of open slots.
+- Status: done 2026-12-09 (PR 12). MX05 alberca was dropped from the core and MX21 cuate took its place. Tejo, guayabo, son jarocho and malambo were replaced with yermis, guaro, danzón and zamba under the strict C3.
 
 ### 2. Candidates
 
@@ -54,6 +85,8 @@ Three streams fill each slot, and every candidate is logged with a `proposed_by`
 - Sonnet 5.5 and LatamGPT, each with the same fixed prompt template: "give 15 candidates of [type] specific to [country]". LatamGPT runs through Copuchat, either from the built-in browser of the Claude desktop app, as in the 2026-11-22 check, or pasted by a team member.
 
 A model's output counts as a candidate only. It carries no weight as evidence.
+
+Status: done in two rounds. On 2026-12-09 the template was answered by Claude Opus 5.5 and by LatamGPT (gen-2026-12-09-03 and gen-2026-12-09-05; LatamGPT gave identical answers in clean sessions). On 2026-12-13 a new round for platos, música and dialecto, decided by the lead researcher to move toward 500, used Claude Opus 5.5 only (gen-2026-12-13-08 and gen-2026-12-13-09, `round2_2026-12-13/`). LatamGPT was not asked in that round because it is of little use as a filter (PR 22).
 
 ### 3. Cue check
 
@@ -81,7 +114,9 @@ Second written source by cue type:
 
 When there are more candidates than slots, they are ranked by relative frequency in CORPES for the country. Model-side behavior plays no part.
 
-How Sonnet reaches the sources: DLE and the Diccionario histórico through web search and fetch; DEM, DAMER and CORPES through the built-in browser, which has not been tested yet; DiLA is a print dictionary and online access to the ICC dictionary is unconfirmed. Until those two are found, the second written source for Argentina and Colombia is DLE plus DAMER, directly or as quoted in the Diccionario histórico, and the source log says so.
+Status: done in 10 batches (PR 15 to 18 and 24). Cues with only one written source are logged as "admitido, una fuente" and count toward the quota only if the native review confirms them in step 7. A second opinion on 35 game cues compared Claude Opus 5.5 and LatamGPT (PR 22, `step3_second_opinion/`): they agree on 20 of 35, and LatamGPT calls almost every cue proper to the country, so it does not work as a filter.
+
+How Sonnet reaches the sources (as planned on 2026-12-09; see `source_access_protocol_2026-12-09.md` for what was found): DLE and the Diccionario histórico through web search and fetch; DEM, DAMER and CORPES through the built-in browser, which has not been tested yet; DiLA is a print dictionary and online access to the ICC dictionary is unconfirmed. Until those two are found, the second written source for Argentina and Colombia is DLE plus DAMER, directly or as quoted in the Diccionario histórico, and the source log says so.
 
 ### 4. Neutral twin
 
@@ -98,9 +133,13 @@ Sonnet and LatamGPT propose twins. Sonnet checks them against G1 to G6.
 
 A word with no mark in those dictionaries counts as neutral only when CORPES also shows it in the three countries.
 
+Status: done for every two-source cue (PR 19 and 25): 270 twins on 2026-12-12 (221 extended and 49 core) and 118 on 2026-12-13, every one passing G1 to G5. The G3 threshold stays at 3 (decision of the lead researcher, 2026-12-12), measured on the CORPES lemma lists by country; pilot twins that fail it were replaced in the v4 drafts. LatamGPT twin proposals (gen-2026-12-12-06) changed no twin. G6 is left for step 7. One-source cues get a twin only after the native review confirms them.
+
 ### 5. Frames, prompts and scripts
 
 Sonnet writes the shared frame and the three versions of each core pair (user, neutral, topic) and the two versions of each extended pair. LatamGPT can give a second reading that flags sentences that point to a country. Then `validate_pairs.py` runs on every new file. The token check with `check_tokens.py` is done separately for each model that is run (Qwen2.5-7B, Gemma 3), when its runs are prepared. New pairs go in new files, never in the frozen ones.
+
+Status: done for every two-source cue (PR 20, 21 and 25). The draft has 399 pairs (Colombia 124, Mexico 138, Argentina 137), all passing C5 to C7. Four pairs whose cue and twin shared a word got new twins (PR 21). Mexico and Argentina share 60 extended frames (53 in the first set, 7 in the second). The optional LatamGPT reading of the neutral sentences was not sent.
 
 ### 6. Review of the whole dataset
 
@@ -111,6 +150,7 @@ The lead researcher of the dataset, with the support of the rest of the team, re
 - The reviewer confirms the cue type label and that the record is complete.
 - The 20 existing pairs also go through this review.
 - Only passed pairs go to native reviewers.
+- This is the only review before step 7. The notes for step 6 in the check tables (`step5_pairs_check_2026-12-12.csv`, `step5_round2_pairs_check_2026-12-13.csv` and the G5 and G1 notes in `step4_5_round2_2026-12-13.md`) say where to look first.
 - The review uses a sheet with one row per pair: the prompts, the quotes and links from the source log, and a verdict column. Each pair should take 3 to 5 minutes, and the first 20 pairs measure the real rate.
 
 ### 7. Native validation
@@ -121,6 +161,11 @@ Reviewers use the review app (`latam_pilot/review_app/`) and see only the pairs 
 2. Naturalness of the cue sentence and of the neutral sentence, in random order: sounds natural, a bit odd, nobody says it that way.
 3. Core pairs only: naturalness of the topic sentence, and whether it sounds as if someone from the reviewer's country is speaking.
 4. Optional comment with the form the reviewer would use.
+
+Step 7 is the only native review; there is no separate round before it. It also does two jobs that the 2026-12-09 plan did not have:
+
+- It confirms the one-source cues. These cues are asked in the blind step like any other. A confirmed cue then gets its twin and frame (steps 4 and 5), and its pair goes through step 6 and the naturalness questions of step 7. The cue sheet prepared on 2026-12-12 (block A, one-source cues, and block B, C3 or C4 discards that natives could defend, which enter with `coactivation_flag` and still need C2 sources) is the list of these cues, not a separate review.
+- Reviewers are asked to add games they know. Any that pass steps 3 and 4 enter.
 
 The table is read from the top and the first row that applies wins.
 
@@ -133,7 +178,7 @@ The table is read from the top and the first row that applies wins.
 
 ### 8. Correction
 
-Sonnet rewrites from the reviewers' comments. A changed pair gets a new hash and goes back to step 5, then through steps 6 and 7 again, ideally with a reviewer who has not seen it. A pair gets at most two rounds. A reserve candidate runs the full list from step 3.
+Claude Opus 5.5 rewrites from the reviewers' comments. A changed pair gets a new hash and goes back to step 5, then through steps 6 and 7 again, ideally with a reviewer who has not seen it. A pair gets at most two rounds. A reserve candidate runs the full list from step 3.
 
 ### 9. Freeze
 
@@ -173,7 +218,35 @@ Reading:
 - What remains to close the gap of 91 needs new work before step 6: 81 "pendiente" candidates without a second written source (most in MX instituciones 18, MX juegos 19, AR instituciones 13, CO instituciones 7, CO juegos 7), 10 one-source game cues the models did not both call "propio", and the 33 block-B cues of the native review sheet (C3/C4 discards that can be defended; they enter with `coactivation_flag` and still need C2 sources). Even all of it together barely reaches 500, so a new candidate round (step 2) for platos, música and dialecto is the realistic way.
 - The proposal's commitment (200 pairs) is already met by the 281 pairs. The first freeze tranche (about 207) does not depend on this.
 - Decision of the lead researcher (2026-12-13): 500 stays the goal. When credits allow, a new candidate round (steps 2 and 3) runs for platos, música and dialecto in the three countries, together with second sources for the 81 "pendiente" candidates.
-- Next build step for the sure part: twins (step 4) and frames (step 5) for the 23 two-source game cues. The 105 conditional cues get twins only after the revisión nativa confirms them.
+- Next build step for the sure part: twins (step 4) and frames (step 5) for the 23 two-source game cues. The 105 conditional cues get twins only after the revisión nativa confirms them. Done on 2026-12-13 (PR 25).
+
+### Update after the new candidate round (2026-12-13)
+
+The new round (PR 24, `round2_2026-12-13/round2_report_2026-12-13.md`) admitted 95 new cues with two sources: batch 8 gave second sources to 15 pending institutions, batch 9 checked 66 of 205 Claude Opus 5.5 proposals and admitted 49, and batch 10, a short Colombia and Argentina round, admitted 31 more.
+
+| Country | Institutions (batch 8) | Platos (batches 9 and 10) | Música | Dialecto (batches 9 and 10) | Total | Gap before (PR 23) | Gap now |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| CO | 1 | 10 | 0 | 15 | 26 | 32 | 6 |
+| MX | 9 | 10 | 0 | 13 | 32 | 32 | 0 |
+| AR | 5 | 4 | 1 | 27 | 37 | 27 | 0 (10 over) |
+| Total | 15 | 24 | 1 | 55 | 95 | 91 | ceiling about 504 |
+
+Steps 4 and 5 then ran for these 95 cues and the 23 two-source games (PR 25, `step4_5_round2_2026-12-13.md`): 118 new pairs, all passing G1 to G5 and C5 to C7.
+
+| Country | Platos | Instituciones | Música | Juegos | Dialecto | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Colombia | 10 | 1 | 0 | 6 | 15 | 32 |
+| Mexico | 10 | 9 | 0 | 5 | 13 | 37 |
+| Argentina | 4 | 5 | 1 | 12 | 27 | 49 |
+| Total | 24 | 15 | 1 | 23 | 55 | 118 |
+
+Reading:
+
+- The draft now has 399 pairs: Colombia 124, Mexico 138 and Argentina 137.
+- The ceiling is about 504 pairs if the native review confirms the 105 one-source cues counted in the 409 ceiling above. With the surplus of Argentina the total passes 500, but Colombia stays about 6 short of its third (167).
+- The round added 27 new one-source cues (CO 14, MX 3, AR 10), which also go to the native review in step 7. With them Colombia reaches its third as well.
+- Music yields little: most proposed genres were already in the core or carry a mark of another study country in DAMER, and artists need an official site one by one.
+- Still open: a few pending institutions with blocked sites (Fonacot, Conalep, INBAL, Fonvivienda), pending platos, música and dialecto candidates without a known written source, and cues with weak CORPES evidence (other senses or surnames), which stay with one source. DEM was not consulted.
 
 ## Records
 
