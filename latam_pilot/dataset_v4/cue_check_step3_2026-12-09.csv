@@ -728,3 +728,44 @@ S3-725,AR/dialecto,posta,posta,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-20
 S3-726,AR/dialecto,piola,piola,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)","admitido, una fuente",1,Una sola fuente escrita. 'Piola' es también 'cuerda delgada' en español general.,claude-opus-5.5,2026-12-13,lote9
 S3-727,AR/dialecto,changa,changa,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)","admitido, una fuente",2,"Una sola fuente escrita. CORPES no tiene casos en Argentina (sí en Colombia, 17).",claude-opus-5.5,2026-12-13,lote9
 S3-728,AR/dialecto,sánguche,sánguche,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-08)","admitido, una fuente",1,Una sola fuente escrita. Sin consulta de CORPES en este lote.,claude-opus-5.5,2026-12-13,lote9
+S3-729,CO/platos,pandeyuca,pandeyuca,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-09)",admitido,2,Dos fuentes escritas o más. CHOCLO lo pone también bajo Ecuador.,claude-opus-5.5,2026-12-13,lote10
+S3-730,CO/platos,ponqué,ponqué,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-09)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote10
+S3-731,CO/platos,curuba,curuba,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-09)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote10
+S3-732,CO/platos,tapetusa,tapetusa,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-09)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote10
+S3-733,CO/platos,maduro,maduro,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-09)",admitido,2,Dos fuentes escritas o más. 'Maduro' es adjetivo general: el marco tiene que forzar el sustantivo (el plátano maduro frito).,claude-opus-5.5,2026-12-13,lote10
+S3-734,CO/platos,casabe,casabe,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-09)",admitido,2,"Dos fuentes escritas o más. CHOCLO: entidad 'casabe de yuca', también bajo Perú.",claude-opus-5.5,2026-12-13,lote10
+S3-735,CO/platos,roscón,roscón,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-09)","admitido, una fuente",1,"Una sola fuente escrita. El DLE no lo marca; CHOCLO solo tiene 'roscón de reyes' (México, Argentina), otro producto: la revisión nativa decide. El DAMER tiene también una acepción despectiva.",claude-opus-5.5,2026-12-13,lote10
+S3-736,CO/platos,liberal,liberal,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-09)","admitido, una fuente",1,Una sola fuente escrita. Sin marca en el DLE. 'Liberal' es palabra general (política): poco útil para un marco.,claude-opus-5.5,2026-12-13,lote10
+S3-737,CO/platos,uchuva,uchuva,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-09)","admitido, una fuente",1,Una sola fuente escrita. Sin entrada en el DLE ni fila en CHOCLO.,claude-opus-5.5,2026-12-13,lote10
+S3-738,CO/platos,arracacha,arracacha,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-09)","admitido, una fuente",1,"Una sola fuente escrita. El DLE marca Colombia solo en la acepción 'sandio, torpe', no en la planta.",claude-opus-5.5,2026-12-13,lote10
+S3-739,CO/dialecto,toche,toche,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-09)",admitido,2,"Dos fuentes escritas o más. El DAMER tiene también 'toche', pájaro (Co, Ve).",claude-opus-5.5,2026-12-13,lote10
+S3-740,CO/dialecto,pecueca,pecueca,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-09)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote10
+S3-741,CO/dialecto,embolador,embolador,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-09)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote10
+S3-742,CO/dialecto,chirrete,chirrete,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-09)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote10
+S3-743,CO/dialecto,achantado,achantado,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-09)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote10
+S3-744,CO/dialecto,parqueadero,parqueadero,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-09)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote10
+S3-745,CO/dialecto,chepa,chepa,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-09)","admitido, una fuente",1,"Una sola fuente escrita. CORPES da 63 casos en México (Chepa, hipocorístico de Josefa).",claude-opus-5.5,2026-12-13,lote10
+S3-746,CO/dialecto,trancón,trancón,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-09)","admitido, una fuente",1,Una sola fuente escrita. CORPES sin casos del lema.,claude-opus-5.5,2026-12-13,lote10
+S3-747,CO/dialecto,sumercé,sumercé,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-09)","admitido, una fuente",1,Una sola fuente escrita. CORPES sin casos del lema.,claude-opus-5.5,2026-12-13,lote10
+S3-748,AR/platos,peceto,peceto,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-09)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote10
+S3-749,AR/platos,zapallito,zapallito,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-09)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote10
+S3-750,AR/platos,tostado,tostado,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-09)",admitido,2,Dos fuentes escritas o más. CHOCLO lo pone también bajo Uruguay. 'Tostado' es participio general: el marco tiene que forzar el sándwich.,claude-opus-5.5,2026-12-13,lote10
+S3-751,AR/platos,sambayón,sambayón,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-09)","admitido, una fuente",1,Una sola fuente escrita. Sin entrada en el DLE ni fila en CHOCLO.,claude-opus-5.5,2026-12-13,lote10
+S3-752,AR/dialecto,garpar,garpar,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-09)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote10
+S3-753,AR/dialecto,yeta,yeta,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-09)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote10
+S3-754,AR/dialecto,telo,telo,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-09)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote10
+S3-755,AR/dialecto,embole,embole,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-09)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote10
+S3-756,AR/dialecto,yuta,yuta,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-09)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote10
+S3-757,AR/dialecto,subte,subte,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-09)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote10
+S3-758,AR/dialecto,gauchada,gauchada,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-09)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote10
+S3-759,AR/dialecto,otario,otario,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-09)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote10
+S3-760,AR/dialecto,bulín,bulín,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-09)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote10
+S3-761,AR/dialecto,pilcha,pilcha,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-09)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote10
+S3-762,AR/dialecto,gomía,gomía,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-09)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote10
+S3-763,AR/dialecto,atorrante,atorrante,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-09)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote10
+S3-764,AR/dialecto,chusmear,chusmear,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-09)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote10
+S3-765,AR/dialecto,abrochadora,abrochadora,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-09)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote10
+S3-766,AR/dialecto,bombacha,bombacha,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-09)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote10
+S3-767,AR/dialecto,macanudo,macanudo,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-09)",admitido,2,Dos fuentes escritas o más.,claude-opus-5.5,2026-12-13,lote10
+S3-768,AR/dialecto,faso,faso,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-09)","admitido, una fuente",1,Una sola fuente escrita. CORPES mezcla 'Burkina Faso'.,claude-opus-5.5,2026-12-13,lote10
+S3-769,AR/dialecto,changuito,changuito,claude-opus-5.5,"paso 2, ronda 2026-12-13 (gen-2026-12-13-09)","admitido, una fuente",1,"Una sola fuente escrita. CORPES mezcla el diminutivo de 'chango' (mono, muchacho).",claude-opus-5.5,2026-12-13,lote10
