@@ -172,6 +172,7 @@ Reading:
 - The 500 cannot be reached with the candidates already checked. Every non-game slot already uses all its two-source cues (221 extended pairs; `matambre` repeats AR08). The other types only have more cues if the one-source cues are confirmed, and even then the total is 409.
 - What remains to close the gap of 91 needs new work before step 6: 81 "pendiente" candidates without a second written source (most in MX instituciones 18, MX juegos 19, AR instituciones 13, CO instituciones 7, CO juegos 7), 10 one-source game cues the models did not both call "propio", and the 33 block-B cues of the native review sheet (C3/C4 discards that can be defended; they enter with `coactivation_flag` and still need C2 sources). Even all of it together barely reaches 500, so a new candidate round (step 2) for platos, música and dialecto is the realistic way.
 - The proposal's commitment (200 pairs) is already met by the 281 pairs. The first freeze tranche (about 207) does not depend on this.
+- Decision of the lead researcher (2026-12-13): 500 stays the goal. When credits allow, a new candidate round (steps 2 and 3) runs for platos, música and dialecto in the three countries, together with second sources for the 81 "pendiente" candidates.
 - Next build step for the sure part: twins (step 4) and frames (step 5) for the 23 two-source game cues. The 105 conditional cues get twins only after the revisión nativa confirms them.
 
 ## Records
