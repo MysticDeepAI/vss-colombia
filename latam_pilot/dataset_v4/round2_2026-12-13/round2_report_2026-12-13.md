@@ -8,7 +8,7 @@ Decisión del investigador (2026-12-12): repetir los pasos 2 y 3 para platos, m�
 2. **Paso 2, ronda nueva.** 205 propuestas de Claude Opus 5.5 con la plantilla fija (`gen-2026-12-13-08.md`). Tras quitar las que ya estaban en la lista maestra quedaron 190 palabras.
 3. **Barrido del DAMER** de las 190 (`damer_scan_2026-12-13.txt`). Siguen solo las que tienen marca del país propuesto y ninguna marca de los otros dos países del estudio en ninguna acepción. Después se quitaron 20 que ya están en el núcleo (por ejemplo, tlayuda, chamamé y birome).
 4. **Lote 9 (paso 3).** Las 66 que quedan, con DLE y CHOCLO como segunda fuente para platos y música y CORPES para dialecto. `step3_build/decisions_lote9.py` y filas 663 a 728 de `master_list.csv`.
-5. **Lote 10, ronda corta CO y AR** (decisión del investigador, 2026-12-13). 94 propuestas más de dialecto y platos (gen-2026-12-13-09, al final del mismo archivo de generación), el mismo barrido y las mismas fuentes. Se comprobaron 41, en `step3_build/decisions_lote10.py` y las filas 729 a 769.
+5. **Lote 10, ronda corta CO y AR** (decisión del investigador, 2026-12-13). 93 propuestas más de dialecto y platos (gen-2026-12-13-09, al final del mismo archivo de generación), el mismo barrido y las mismas fuentes. Se comprobaron 41, en `step3_build/decisions_lote10.py` y las filas 729 a 769.
 
 ## Resultado
 
