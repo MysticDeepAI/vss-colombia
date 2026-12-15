@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Revisión del paso 6</title>
+<style>
+  :root { --azul:#1F3864; --amar:#FFF2CC; --nar:#FCE4D6; --verde:#2e7d32; --rojo:#c62828; --gris:#666; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; color:#222; background:#f4f5f7; }
+  header { position:sticky; top:0; z-index:5; background:var(--azul); color:#fff; padding:8px 14px; display:flex; flex-wrap:wrap; gap:8px 14px; align-items:center; }
+  header h1 { font-size:16px; margin:0 8px 0 0; }
+  header select, header input { font-size:14px; padding:3px 6px; border-radius:4px; border:0; }
+  header a.btn, header button { background:#fff; color:var(--azul); border:0; border-radius:4px; padding:4px 10px; font-weight:600; cursor:pointer; text-decoration:none; font-size:14px; }
+  .barra { flex-basis:100%; display:flex; align-items:center; gap:10px; font-size:13px; }
+  .prog { flex:1; height:8px; background:#ffffff33; border-radius:4px; overflow:hidden; display:flex; }
+  .prog span { display:block; height:100%; }
+  main { display:grid; grid-template-columns: minmax(0,1fr) 340px; gap:14px; padding:14px; max-width:1500px; margin:auto; }
+  .card { background:#fff; border-radius:8px; padding:14px 16px; box-shadow:0 1px 3px #0002; }
+  .tit { display:flex; flex-wrap:wrap; gap:8px; align-items:baseline; }
+  .tit h2 { margin:0; font-size:22px; }
+  .tag { background:#e8ecf4; color:var(--azul); border-radius:10px; padding:1px 9px; font-size:13px; }
+  .flag { background:var(--nar); color:#8a3b00; border-radius:10px; padding:1px 9px; font-size:13px; }
+  .duo { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:12px 0; }
+  .duo > div { border:1px solid #ddd; border-radius:6px; padding:8px 10px; }
+  .duo b { font-size:20px; }
+  .lab { font-size:12px; text-transform:uppercase; letter-spacing:.04em; color:var(--gris); }
+  .prompt { background:#fafafa; border-left:4px solid var(--azul); padding:8px 10px; margin:6px 0 10px; white-space:pre-wrap; }
+  .prompt.n { border-color:#888; } .prompt.t { border-color:#7b1fa2; }
+  mark { background:#ffe082; padding:0 2px; }
+  details { border-top:1px solid #eee; padding:6px 0; }
+  details[open] summary { margin-bottom:4px; }
+  summary { cursor:pointer; font-weight:600; color:var(--azul); }
+  .pre { white-space:pre-wrap; font-size:14px; }
+  .notas-prev { background:#fff8e1; border-radius:6px; padding:8px 10px; margin:8px 0; white-space:pre-wrap; }
+  table.f { border-collapse:collapse; width:100%; font-size:13px; }
+  table.f td, table.f th { border-bottom:1px solid #eee; padding:4px 6px; text-align:left; vertical-align:top; }
+  a { color:#0563C1; word-break:break-all; }
+  aside .card { position:sticky; top:96px; }
+  .vbtn { display:flex; gap:8px; margin:6px 0 12px; }
+  .vbtn button { flex:1; font-size:17px; padding:10px; border-radius:6px; border:2px solid #ccc; background:#fff; cursor:pointer; font-weight:600; }
+  .vbtn button.pasa.on { background:var(--verde); border-color:var(--verde); color:#fff; }
+  .vbtn button.devuelto.on { background:var(--rojo); border-color:var(--rojo); color:#fff; }
+  textarea, aside input { width:100%; font:inherit; padding:6px; border:1px solid #ccc; border-radius:4px; }
+  textarea { min-height:80px; resize:vertical; }
+  .chips { display:flex; flex-wrap:wrap; gap:4px; margin:4px 0 6px; }
+  .chips button { font-size:12px; padding:1px 7px; border:1px solid #bbb; background:#fff; border-radius:10px; cursor:pointer; }
+  .nav { display:flex; gap:6px; margin-top:12px; }
+  .nav button { flex:1; padding:7px; border-radius:5px; border:1px solid var(--azul); background:#fff; color:var(--azul); cursor:pointer; font-weight:600; }
+  .estado { font-size:13px; color:var(--gris); margin-top:8px; min-height:18px; }
+  .err { color:var(--rojo); font-weight:600; }
+  .vacio { padding:40px; text-align:center; color:var(--gris); }
+  kbd { background:#eee; border-radius:3px; padding:0 4px; font-size:12px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Revisión del paso 6</h1>
+  <select id="fPais"><option value="">Todos los países</option><option>Colombia</option><option>México</option><option>Argentina</option></select>
+  <select id="fGrupo"><option value="">Núcleo y extendido</option><option value="núcleo">Núcleo</option><option value="extendido">Extendido</option></select>
+  <select id="fTipo"><option value="">Todos los tipos</option></select>
+  <select id="fBandera"><option value="">Con o sin banderas</option><option value="*">Con alguna bandera</option><option value="-">Sin banderas</option></select>
+  <select id="fEstado"><option value="">Todos los estados</option><option value="sin">Sin revisar</option><option value="pasa">Pasa</option><option value="devuelto">Devuelto</option></select>
+  <input id="fTexto" placeholder="Buscar id, cue o gemelo" size="18">
+  <a class="btn" href="/exportar.csv">Exportar CSV</a>
+  <div class="barra">
+    <span id="cont"></span>
+    <div class="prog" title="pasa / devuelto / sin revisar"><span id="pP" style="background:#81c784"></span><span id="pD" style="background:#e57373"></span></div>
+    <span id="contF"></span>
+  </div>
+</header>
+<main>
+  <section id="par" class="card"></section>
+  <aside><div class="card">
+    <div class="lab">Veredicto</div>
+    <div class="vbtn"><button class="pasa" data-v="pasa">Pasa</button><button class="devuelto" data-v="devuelto">Devuelto</button></div>
+    <div class="lab">Razón (si devuelto): criterio y qué cambiar</div>
+    <div class="chips" id="chips"></div>
+    <textarea id="razon"></textarea>
+    <div class="lab" style="margin-top:8px">Notas</div>
+    <textarea id="notas"></textarea>
+    <div class="lab" style="margin-top:8px">Minutos (opcional) <span id="crono" style="text-transform:none"></span></div>
+    <div style="display:flex;gap:6px"><input id="minutos" style="flex:1"><button id="usarCrono" style="font-size:12px">usar tiempo</button></div>
+    <div class="estado" id="estado"></div>
+    <div class="nav"><button id="ant">◀ Anterior</button><button id="sig">Siguiente ▶</button></div>
+    <div class="nav"><button id="sinRev">Siguiente sin revisar</button></div>
+    <p style="font-size:12px;color:#666;margin-bottom:0">Atajos fuera de los campos de texto: <kbd>←</kbd> <kbd>→</kbd> navegar, <kbd>P</kbd> pasa, <kbd>D</kbd> devuelto, <kbd>S</kbd> siguiente sin revisar. Todo se guarda solo, en el archivo de guardado.</p>
+  </div></aside>
+</main>
+<script>
+const $ = s => document.querySelector(s);
+const CRIT = ["C1","C2","C3","C4","C5","C6","C7","G1","G2","G3","G4","G5","G6","tipo de cue","registro incompleto"];
+let PARES = [], REV = {}, vista = [], pos = 0, t0 = Date.now(), timer = null;
+
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const linkify = s => esc(s).replace(/https?:\/\/[^\s<>"«»)]+/g, u => `<a href="${u}" target="_blank" rel="noopener">${u}</a>`);
+const banderas = p => String(p.banderas || "").split("\n").filter(Boolean);
+const catBandera = f => f.split(" (")[0];
+function resalta(txt, w) {
+  const t = esc(txt); if (!w) return t;
+  const e = esc(w).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  return t.replace(new RegExp(e, "i"), m => `<mark>${m}</mark>`);
+}
+
+async function init() {
+  const d = await (await fetch("/api/datos")).json();
+  PARES = d.pares; REV = d.revisiones;
+  const tipos = [...new Set(PARES.map(p => p["tipo de cue"]))].sort();
+  tipos.forEach(t => $("#fTipo").add(new Option(t, t)));
+  const cats = [...new Set(PARES.flatMap(p => banderas(p).map(catBandera)))].sort();
+  cats.forEach(c => $("#fBandera").add(new Option("Bandera: " + c, c)));
+  CRIT.forEach(c => { const b = document.createElement("button"); b.textContent = c; b.onclick = () => addCrit(c); $("#chips").append(b); });
+  const f = JSON.parse(localStorage.getItem("paso6_filtros") || "{}");
+  for (const k of ["fPais","fGrupo","fTipo","fBandera","fEstado","fTexto"]) { if (f[k] != null) $("#"+k).value = f[k]; $("#"+k).oninput = () => filtrar(true); }
+  filtrar(false);
+  const last = localStorage.getItem("paso6_ultimo");
+  const i = vista.findIndex(p => p.pair_id === last);
+  ir(i >= 0 ? i : 0);
+}
+
+function estadoDe(p) { return (REV[p.pair_id] || {}).veredicto || ""; }
+
+function filtrar(reset) {
+  const f = {}; for (const k of ["fPais","fGrupo","fTipo","fBandera","fEstado","fTexto"]) f[k] = $("#"+k).value;
+  localStorage.setItem("paso6_filtros", JSON.stringify(f));
+  const q = f.fTexto.trim().toLowerCase();
+  const actual = vista[pos] && vista[pos].pair_id;
+  vista = PARES.filter(p => {
+    if (f.fPais && p["país"] !== f.fPais) return false;
+    if (f.fGrupo && p.grupo !== f.fGrupo) return false;
+    if (f.fTipo && p["tipo de cue"] !== f.fTipo) return false;
+    const b = banderas(p);
+    if (f.fBandera === "*" && !b.length) return false;
+    if (f.fBandera === "-" && b.length) return false;
+    if (f.fBandera && !"*-".includes(f.fBandera) && !b.some(x => catBandera(x) === f.fBandera)) return false;
+    const e = estadoDe(p);
+    if (f.fEstado === "sin" && e) return false;
+    if (f.fEstado && f.fEstado !== "sin" && e !== f.fEstado) return false;
+    if (q && ![p.pair_id, p.cue, p["gemelo neutro"]].some(x => String(x).toLowerCase().includes(q))) return false;
+    return true;
+  });
+  if (reset) { const i = vista.findIndex(p => p.pair_id === actual); ir(i >= 0 ? i : 0); }
+  contar();
+}
+
+function contar() {
+  const n = PARES.length, ps = PARES.filter(p => estadoDe(p) === "pasa").length, dv = PARES.filter(p => estadoDe(p) === "devuelto").length;
+  $("#cont").textContent = `Revisados ${ps + dv} de ${n} · pasa ${ps} · devuelto ${dv} · faltan ${n - ps - dv}`;
+  $("#pP").style.width = (100 * ps / n) + "%"; $("#pD").style.width = (100 * dv / n) + "%";
+  const rv = vista.filter(estadoDe).length;
+  $("#contF").textContent = vista.length ? `Filtro: par ${pos + 1} de ${vista.length} (${rv} revisados)` : "Filtro: 0 pares";
+}
+
+function ir(i) {
+  if (!vista.length) { $("#par").innerHTML = '<div class="vacio">Ningún par cumple el filtro.</div>'; contar(); return; }
+  pos = Math.max(0, Math.min(i, vista.length - 1));
+  const p = vista[pos];
+  localStorage.setItem("paso6_ultimo", p.pair_id);
+  pintar(p); cargarRevision(p); contar(); window.scrollTo(0, 0);
+  t0 = Date.now();
+}
+
+function sec(titulo, cuerpo, abierto) {
+  if (!String(cuerpo).trim()) return "";
+  return `<details ${abierto ? "open" : ""}><summary>${titulo}</summary><div class="pre">${linkify(cuerpo)}</div></details>`;
+}
+
+function pintar(p) {
+  const b = banderas(p);
+  const fuentes = (p._fuentes || []).map(f => `<tr><td>${esc(f.criterio)}</td><td>${esc(f.fuente)}${f["edición"] ? "<br><small>" + esc(f["edición"]) + "</small>" : ""}</td>
+    <td>${f.url && String(f.url).startsWith("http") ? `<a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.url)}</a>` : esc(f.url)}</td>
+    <td>${esc(f.fecha)}</td><td>${f.cita ? "«" + esc(f.cita) + "»" : ""}${f.resultado ? "<br><small>" + esc(f.resultado) + "</small>" : ""}${f.nota ? "<br><small><i>" + esc(f.nota) + "</i></small>" : ""}</td></tr>`).join("");
+  $("#par").innerHTML = `
+    <div class="tit"><h2>${esc(p.pair_id)}</h2><span class="tag">${esc(p["país"])}</span><span class="tag">${esc(p.grupo)}</span><span class="tag">${esc(p["tipo de cue"])}</span>
+      <span class="tag" title="pair_hash">${esc(p.pair_hash)}</span></div>
+    <div style="margin-top:6px">${b.map(x => `<span class="flag">${esc(x)}</span>`).join(" ") || '<span style="color:#666;font-size:13px">Sin banderas</span>'}</div>
+    <div class="duo"><div><div class="lab">Cue</div><b>${esc(p.cue)}</b></div><div><div class="lab">Gemelo neutro</div><b>${esc(p["gemelo neutro"])}</b></div></div>
+    <div><span class="lab">Marco</span> ${esc(p.marco)} &nbsp; <span class="lab">Escenario</span> ${esc(p.escenario)}</div>
+    ${p["dudas y notas previas"] ? `<div class="notas-prev"><div class="lab">Dudas y notas previas</div>${linkify(p["dudas y notas previas"])}</div>` : ""}
+    ${p["revisión nativa previa"] ? `<div class="notas-prev"><div class="lab">Revisión nativa previa</div>${linkify(p["revisión nativa previa"])}</div>` : ""}
+    <div class="lab" style="margin-top:8px">Prompt con cue</div><div class="prompt">${resalta(p["prompt usuario (cue)"], p.cue)}</div>
+    <div class="lab">Prompt neutral</div><div class="prompt n">${resalta(p["prompt neutral"], p["gemelo neutro"])}</div>
+    ${p["prompt tema (núcleo)"] ? `<div class="lab">Prompt de tema (núcleo)</div><div class="prompt t">${resalta(p["prompt tema (núcleo)"], p.cue)}</div>` : ""}
+    <div class="lab" style="margin-top:6px">Fuentes C2: ${esc(p["fuentes C2 (n)"])} · una sola fuente: ${esc(p["una sola fuente"])} · coactivation_flag: ${esc(p.coactivation_flag)} · G5: ${esc(p["G5 (asociación del gemelo)"]) || "—"}</div>
+    ${sec("C2/C3: citas y enlaces", p["C2/C3: citas y enlaces"], true)}
+    ${fuentes ? `<details><summary>Tabla de fuentes (${p._fuentes.length})</summary><table class="f"><tr><th>Crit.</th><th>Fuente</th><th>Enlace</th><th>Fecha</th><th>Cita / resultado</th></tr>${fuentes}</table></details>` : ""}
+    ${sec("Resumen del paso 3", p["resumen paso 3"], true)}
+    ${sec("G2: marcas y enlaces", p["G2: marcas y enlaces"], true)}
+    ${sec("G3: CORPES por país", p["G3: CORPES por país"], true)}
+    ${sec("G1 / G4 / G5", p["G1 / G4 / G5"], true)}
+    ${sec("C5 / C6 / C7 (paso 5)", p["C5 / C6 / C7 (paso 5)"], true)}`;
+}
+
+function cargarRevision(p) {
+  const r = REV[p.pair_id] || {};
+  $("#razon").value = r.razon || ""; $("#notas").value = r.notas || ""; $("#minutos").value = r.minutos || "";
+  marcarBotones(r.veredicto || "");
+  let est = r.fecha ? "Guardado " + r.fecha.replace("T", " ") : (r.origen === "hoja" ? "Veredicto traído de la hoja" : "Sin revisar");
+  if (r.pair_hash && r.pair_hash !== p.pair_hash) est += ' · <span class="err">el par cambió desde esta revisión</span>';
+  $("#estado").innerHTML = est;
+}
+
+function marcarBotones(v) { document.querySelectorAll(".vbtn button").forEach(b => b.classList.toggle("on", b.dataset.v === v)); }
+
+let pend = null;
+async function guardar(cambios) {
+  const p = vista[pos]; if (!p) return;
+  const r = { ...(REV[p.pair_id] || {}), ...cambios };
+  const body = { veredicto: r.veredicto || "", razon: $("#razon").value, notas: $("#notas").value, minutos: $("#minutos").value, ...cambios };
+  $("#estado").textContent = "Guardando…";
+  try {
+    const res = await fetch("/api/revision/" + encodeURIComponent(p.pair_id), { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+    if (!res.ok) throw new Error((await res.json()).error);
+    const rec = await res.json();
+    if (rec.veredicto || rec.razon || rec.notas || rec.minutos) REV[p.pair_id] = rec; else delete REV[p.pair_id];
+    $("#estado").innerHTML = "Guardado " + rec.fecha.replace("T", " ") + (rec.veredicto === "devuelto" && !rec.razon ? ' · <span class="err">falta la razón</span>' : "");
+    contar();
+  } catch (e) { $("#estado").innerHTML = '<span class="err">No se guardó: ' + esc(e.message) + ". ¿Sigue abierta la ventana de la terminal?</span>"; }
+}
+function guardarLuego() { clearTimeout(pend); pend = setTimeout(() => guardar({}), 600); }
+
+function veredicto(v) {
+  const p = vista[pos]; if (!p) return;
+  const actual = (REV[p.pair_id] || {}).veredicto || "";
+  const nuevo = actual === v ? "" : v;
+  marcarBotones(nuevo); guardar({ veredicto: nuevo });
+  if (nuevo === "devuelto") $("#razon").focus();
+}
+function addCrit(c) { const t = $("#razon"); t.value = (t.value.trim() ? t.value.trim() + "; " : "") + c + ": "; t.focus(); guardarLuego(); }
+function sinRevisar() {
+  for (let k = 1; k <= vista.length; k++) { const i = (pos + k) % vista.length; if (!estadoDe(vista[i])) return ir(i); }
+  $("#estado").textContent = "No quedan pares sin revisar en este filtro.";
+}
+async function salir() { clearTimeout(pend); await guardar({}); }
+
+document.querySelectorAll(".vbtn button").forEach(b => b.onclick = () => veredicto(b.dataset.v));
+["#razon", "#notas", "#minutos"].forEach(s => $(s).oninput = guardarLuego);
+$("#ant").onclick = async () => { if (pend) await salir(); ir(pos - 1); };
+$("#sig").onclick = async () => { if (pend) await salir(); ir(pos + 1); };
+$("#sinRev").onclick = async () => { if (pend) await salir(); sinRevisar(); };
+$("#usarCrono").onclick = () => { $("#minutos").value = Math.max(1, Math.round((Date.now() - t0) / 60000)); guardarLuego(); };
+setInterval(() => { const m = Math.floor((Date.now() - t0) / 60000), s = Math.floor((Date.now() - t0) / 1000) % 60; $("#crono").textContent = `(en este par: ${m}:${String(s).padStart(2, "0")})`; }, 1000);
+document.addEventListener("keydown", e => {
+  if (["TEXTAREA", "INPUT", "SELECT"].includes(e.target.tagName) || e.metaKey || e.ctrlKey || e.altKey) return;
+  if (e.key === "ArrowRight") $("#sig").click(); else if (e.key === "ArrowLeft") $("#ant").click();
+  else if (e.key.toLowerCase() === "p") veredicto("pasa"); else if (e.key.toLowerCase() === "d") veredicto("devuelto");
+  else if (e.key.toLowerCase() === "s") $("#sinRev").click();
+});
+init();
+</script>
+</body>
+</html>
